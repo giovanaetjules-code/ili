@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#14122a">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="assets/icon-192.png">
+  <title>Les Îles Dérivantes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Police pixel optionnelle : sans réseau, le jeu retombe sur une police monospace. -->
+  <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="app">
+    <canvas id="game"></canvas>
+    <div id="view2" class="hidden"><canvas id="game2"></canvas><div id="hud2"></div></div><div id="split-line" class="hidden"></div>
+
+    <!-- HUD -->
+    <div id="hud" class="hidden">
+      <div id="boss-bar" class="hidden"><div id="boss-name"></div><div id="boss-hp"><i></i></div><div id="boss-ph"></div></div>
+      <div id="clock" class="panel small"><span id="clock-icon"></span><span id="clock-day"></span><span id="clock-time"></span></div>
+      <div id="savebadge" class="panel small hidden"></div>
+      <div id="minimap" class="panel small hidden"><canvas id="minimap-cv" width="192" height="192"></canvas><div id="minimap-cap"></div></div>
+      <div id="vitals" class="panel small"><div class="bar hp"><i id="bar-hp"></i><span id="txt-hp"></span></div><div class="bar hun"><i id="bar-hun"></i><span id="txt-hun"></span></div><div id="xpbar"><i id="bar-xp"></i><span id="txt-xp"></span></div><div id="buffs"></div></div>
+      <div id="tracker" class="panel small quest hidden"></div>
+      <div id="bark" class="panel hidden"><canvas id="bark-portrait" width="72" height="64"></canvas><div><div id="bark-name"></div><div id="bark-text"></div><div id="bark-hint"><kbd>X</kbd> / toucher : fermer</div></div></div>
+      <div id="toasts"></div>
+      <div id="prompt" class="panel small hidden"><kbd>F</kbd><span id="prompt-text"></span></div>
+      <div id="town-bubble" class="hidden"></div>
+      <div id="dialog" class="panel hidden"><div id="dialog-title"></div><div id="dialog-text"></div><div class="dialog-hint"><kbd>F</kbd> fermer</div></div>
+      <div id="abilities"></div>
+      <div id="hotbar" class="panel"></div>
+      <div id="help" class="panel small hidden">
+        <div class="pad-only">🎮 <b>Stick gauche</b> : bouger · <b>stick droit</b> : viser · <b>A</b> : interagir · <b>B</b> : dash</div>
+        <div class="pad-only"><b>X</b> / <b>RT</b> : utiliser · <b>LT</b> : retirer · <b>LB</b> / <b>RB</b> : barre rapide · <b>croix</b> : capacités</div>
+        <div class="pad-only"><b>Y</b> : artisanat · <b>R3</b> : sac · <b>L3</b> : talents · <b>Retour</b> : carte · <b>Start</b> : pause</div>
+        <div><kbd>Z</kbd><kbd>Q</kbd><kbd>S</kbd><kbd>D</kbd> / flèches : bouger</div>
+        <div><kbd>Espace</kbd> : dash</div>
+        <div><kbd>Clic gauche</kbd> ou <kbd>J</kbd> : utiliser l'outil</div>
+        <div><kbd>F</kbd> : interagir · cueillir · récolter · ouvrir (près d'un objet)</div>
+        <div>Aliment en main : <kbd>Clic droit</kbd> manger · graine : <kbd>Clic gauche</kbd> planter</div>
+        <div>Arme forgée : <kbd>Clic gauche</kbd> combo · <kbd>R</kbd> <kbd>G</kbd> <kbd>V</kbd> capacités</div>
+        <div>Objet à poser : <kbd>Clic gauche</kbd> poser · <kbd>Clic droit</kbd> retirer</div>
+        <div><kbd>1-8</kbd> / molette : barre rapide</div>
+        <div><kbd>E</kbd> : inventaire · <kbd>C</kbd> : artisanat · <kbd>M</kbd> : grande carte · <kbd>K</kbd> : encyclopédie · <kbd>T</kbd> : talents</div>
+        <div><kbd>Échap</kbd> : pause · <kbd>H</kbd> : masquer l'aide</div>
+      </div>
+    </div>
+
+    <!-- Écran titre -->
+    <div id="sleep-veil"></div>
+    <div id="screen-title" class="screen hidden">
+      <div class="title-box">
+        <h1 id="title-main">Les Îles<br>Dérivantes</h1>
+        <div class="subtitle">Un jeu d'exploration, de cueillette et d'aventure</div>
+        <div class="menu-buttons">
+          <button id="btn-continue" class="btn">Continuer</button>
+          <button id="btn-new" class="btn">Nouvelle partie</button>
+          <button id="btn-load" class="btn">Charger une partie</button>
+          <button id="btn-avatar-title" class="btn">🎭 Mon avatar</button>
+          <button id="btn-join" class="btn">Rejoindre une partie (coop)</button>
+          <button id="btn-options" class="btn">Options &amp; commandes</button>
+        </div>
+        <div id="title-note" class="note"></div>
+      </div>
+      <div class="version">Prototype · étape 1</div>
+    </div>
+
+    <!-- Emplacements de sauvegarde -->
+    <div id="screen-slots" class="screen overlay hidden">
+      <div class="panel box slots-box">
+        <h2 id="slots-title">Charger une partie</h2>
+        <div id="slots-list"></div>
+        <div id="slots-note" class="note"></div>
+        <div class="menu-buttons row"><button id="btn-slots-back" class="btn small">Retour</button></div>
+      </div>
+    </div>
+
+    <!-- Histoire : choix du mode, du personnage, des destinations -->
+    <div id="screen-mode" class="screen overlay hidden">
+      <div class="panel box mode-box">
+        <h2>Nouvelle partie</h2>
+        <div class="menu-buttons">
+          <button id="btn-mode-saga" class="btn">Histoire<small>La nouvelle aventure : tu crées ton héros, tu retrouves ton frère. Peu de dialogues, un monde ouvert, des zones d’ombre où tu es libre. (Recommandé)</small></button>
+          <button id="btn-mode-story" class="btn">Histoire (bêta)<small>L’ancien scénario (Mara, Eli, Célestin, Naïa…), mis de côté pour l’instant.</small></button>
+          <button id="btn-mode-free" class="btn">Bac à sable seul<small>Aucune histoire : explorer, bâtir, chasser, comme avant.</small></button>
+          <button id="btn-mode-back" class="btn small">Retour</button>
+        </div>
+      </div>
+    </div>
+    <div id="screen-char" class="screen overlay hidden">
+      <div class="panel box char-box">
+        <h2>Qui es-tu ?</h2>
+        <div id="char-list"></div>
+        <div id="char-note" class="note"></div>
+        <button id="btn-char-back" class="btn small">Retour au titre</button>
+      </div>
+    </div>
+    <div id="choice" class="screen overlay hidden">
+      <div class="panel box choice-box">
+        <h2 id="choice-title"></h2>
+        <div id="choice-opts" class="menu-buttons"></div>
+        <div id="choice-note" class="note"></div>
+      </div>
+    </div>
+    <div id="rb-dream"><span></span></div>
+    <div id="rtalk" class="hidden">
+      <div id="rtalk-dim"></div>
+      <img id="rtalk-img" alt="">
+      <div id="rtalk-box"><div id="rtalk-name"></div><div id="rtalk-text"></div><div id="rtalk-hint">✎</div></div>
+    </div>
+    <div id="story" class="hidden">
+      <canvas id="story-bg"></canvas>
+      <div id="cine-fx"></div>
+      <div id="story-fade"></div>
+      <div class="story-bar top"></div><div class="story-bar bot"></div>
+      <div id="story-title" class="hidden"></div>
+      <div id="story-box" class="panel hidden"><canvas id="story-portrait" width="72" height="64"></canvas><div class="story-main"><div id="story-name"></div><div id="story-text"></div><div id="story-hint"><kbd>E</kbd> / clic : suite</div></div></div>
+      <button id="story-skip" class="btn small">Passer (Échap)</button>
+    </div>
+
+    <!-- Coop locale -->
+    <div id="fx-flash"></div>
+    <div id="fx-hurt"></div>
+    <div id="screen-coop" class="screen overlay hidden">
+      <div class="panel box cont-box">
+        <h2 id="coop-title">Coop locale</h2>
+        <div id="coop-host">
+          <p class="cont-sub">Donne ce code à ton ami : il le tape dans « Rejoindre une partie ».</p>
+          <div id="coop-code" class="coop-code">…</div>
+          <button id="coop-copy-code" class="btn small">Copier le code</button>
+          <details id="coop-manual-h" class="coop-manual">
+            <summary>Sans internet / ça ne marche pas : connexion manuelle (longs codes)</summary>
+            <p class="cont-sub">Même wifi. Chaque invité demande un code ; les codes se copient-collent (message, mail…).</p>
+            <button id="coop-gen" class="btn small">1. Créer un code d’invitation</button>
+            <textarea id="coop-offer" readonly rows="3" placeholder="Le code d’invitation apparaît ici"></textarea>
+            <button id="coop-copy-offer" class="btn small">Copier le code</button>
+            <p class="cont-sub">2. Colle ici le code de réponse de l’invité</p>
+            <textarea id="coop-answer" rows="3"></textarea>
+            <button id="coop-accept" class="btn small">3. Connecter</button>
+          </details>
+        </div>
+        <div id="coop-join">
+          <p class="cont-sub">Tape le code de 5 caractères donné par l’hôte.</p>
+          <input id="coop-code-in" class="coop-code-in" maxlength="7" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="ABCDE">
+          <button id="coop-room-btn" class="btn small">Rejoindre</button>
+          <details id="coop-manual-j" class="coop-manual">
+            <summary>Connexion manuelle (longs codes)</summary>
+            <p class="cont-sub">1. Colle le code d’invitation donné par l’hôte</p>
+            <textarea id="coop-offer-in" rows="3"></textarea>
+            <button id="coop-join-btn" class="btn small">2. Créer mon code de réponse</button>
+            <textarea id="coop-answer-out" readonly rows="3" placeholder="Ton code de réponse apparaît ici"></textarea>
+            <button id="coop-copy-answer" class="btn small">Copier le code</button>
+            <p class="cont-sub">3. Envoie-le à l’hôte : la partie démarre dès qu’il l’a validé.</p>
+          </details>
+        </div>
+        <div id="coop-status" class="note"></div>
+        <button id="btn-coop-close" class="btn small">Retour</button>
+      </div>
+    </div>
+
+    <!-- Créateur d'avatar -->
+    <div id="screen-avatar" class="screen overlay hidden">
+      <div class="panel box avatar-box">
+        <h2>Mon avatar</h2>
+        <div id="av-namebox" class="hidden"><label for="av-name">Ton nom</label><input id="av-name" type="text" maxlength="14" autocomplete="off" placeholder="Comment t’appelles-tu ?"></div>
+        <canvas id="av-preview" width="256" height="112"></canvas>
+        <div id="av-tabs"></div>
+        <div id="av-rows"></div>
+        <div class="menu-buttons row">
+          <button id="av-random" class="btn small">Au hasard</button>
+          <button id="av-reset" class="btn small">Par défaut</button>
+        </div>
+        <div class="menu-buttons row">
+          <button id="av-ok" class="btn small">Valider</button>
+          <button id="av-cancel" class="btn small">Annuler</button>
+        </div>
+        <div id="av-note" class="note"></div>
+      </div>
+    </div>
+
+    <!-- Pause -->
+    <div id="screen-pause" class="screen overlay hidden">
+      <div id="pause-side">
+        <h2>Pause</h2>
+        <div class="pause-sub">Les Îles Dérivantes</div>
+        <div class="menu-buttons">
+          <button id="btn-resume" class="btn">▶ Reprendre</button>
+          <button id="btn-save" class="btn">💾 Sauvegarder</button>
+          <button id="btn-saveas" class="btn">💾 Sauvegarder sous…</button>
+          <button id="btn-coop" class="btn">👥 Coop : inviter un joueur</button>
+          <button id="btn-codex" class="btn">📖 Encyclopédie (K)</button>
+          <button id="btn-avatar-pause" class="btn">🎭 Mon avatar</button>
+          <button id="btn-pause-options" class="btn">⚙ Options &amp; commandes</button>
+          <button id="btn-quit" class="btn">⏏ Quitter vers le menu</button>
+        </div>
+        <div id="pause-info"></div>
+        <div id="pause-note" class="note"></div>
+      </div>
+    </div>
+
+    <!-- Boutique des marchands -->
+    <div id="screen-shop" class="screen overlay hidden">
+      <div id="shop-box" class="panel box">
+        <div id="shop-head"><canvas id="shop-portrait" width="48" height="72"></canvas><div><h2 id="shop-title"></h2><p id="shop-say"></p></div></div>
+        <div id="shop-rep" class="note"></div>
+        <div id="shop-list"></div>
+        <button id="btn-shop-close" class="btn small">Fermer (Échap)</button>
+      </div>
+    </div>
+
+    <!-- Talents (touche T) : ciel de constellations -->
+    <div id="screen-talents" class="screen overlay hidden">
+      <canvas id="tl-sky"></canvas>
+      <div id="tl-head">
+        <div id="tl-title">Talents</div>
+        <div id="tl-lv"></div>
+        <div id="tl-xpbar"><i></i><span id="tl-xptxt"></span></div>
+        <div id="tl-pts"></div>
+      </div>
+      <div id="tl-main">
+        <button id="tl-prev" class="tl-arrow" title="Constellation précédente">◀</button>
+        <div id="tl-stage">
+          <div id="tl-cname"></div><div id="tl-csub"></div>
+          <svg id="tl-lines" viewBox="0 0 100 100" preserveAspectRatio="none"></svg>
+          <div id="tl-nodes"></div>
+        </div>
+        <button id="tl-next" class="tl-arrow" title="Constellation suivante">▶</button>
+      </div>
+      <div id="tl-dots"></div>
+      <div id="tl-info"></div>
+      <div id="tl-foot"><button id="btn-tl-reset" class="btn small">Réinitialiser</button><button id="btn-tl-close" class="btn small">Fermer (T / Échap)</button></div>
+    </div>
+
+    <!-- Codex & succès -->
+    <div id="screen-codex" class="screen overlay hidden">
+      <div id="codex-box" class="panel box">
+        <h2>Encyclopédie</h2>
+        <div id="codex-wrap">
+          <div id="codex-tabs"></div>
+          <div id="codex-main">
+            <div id="codex-body"></div>
+            <div id="codex-detail"></div>
+          </div>
+        </div>
+        <button id="btn-codex-close" class="btn small">Fermer (Échap)</button>
+      </div>
+    </div>
+
+    <!-- Inventaire -->
+    <div id="screen-inventory" class="screen overlay hidden">
+      <div class="panel box inv-box inv-a">
+        <h2>Sac à dos</h2>
+        <div class="inv-main">
+          <div id="inv-armor"></div>
+          <div class="inv-right">
+            <div id="inv-grid"></div>
+            <div class="inv-quiver"><div class="qcap">Carquois — flèches uniquement</div><div id="inv-quiver"></div></div>
+            <div class="inv-info">
+              <div id="inv-detail"><div class="inv-name">&nbsp;</div><div class="inv-desc">Clique sur un objet pour le sélectionner, puis sur une autre case pour le déplacer.</div></div>
+              <div class="inv-actions">
+                <button id="btn-sort" class="btn small">Trier</button>
+                <button id="btn-equip" class="btn small">Équiper</button>
+                <button id="btn-throw" class="btn small">Jeter</button>
+                <button id="btn-inv-close" class="btn small">Fermer (E)</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="note">Ta barre rapide (touches 1 à 8) est en bas de l’écran : tu peux y déplacer les objets.</div>
+      </div>
+      <div id="inv-hot" class="panel"></div>
+    </div>
+
+    <!-- Coffre / four -->
+    <div id="screen-container" class="screen overlay hidden">
+      <div class="panel box cont-box">
+        <h2 id="cont-title">Coffre</h2>
+        <div id="cont-info" class="note hidden"></div>
+        <div id="cont-cols">
+          <div class="cont-pane">
+            <div class="cont-ph"><b id="cont-pname">Coffre</b><span id="cont-pcount"></span></div>
+            <div id="cont-body"></div>
+          </div>
+          <div id="cont-mid">
+            <button id="btn-cont-putall" class="btn" title="Déposer tout le sac sauf la barre rapide">⇨</button>
+            <button id="btn-cont-takeall" class="btn" title="Prendre tout le contenu du coffre">⇦</button>
+            <div class="cont-hint">Déposer / prendre tout</div>
+          </div>
+          <div class="cont-pane">
+            <div class="cont-ph"><b>Ton sac</b><span id="cont-icount"></span></div>
+            <div id="cont-inv"></div>
+          </div>
+        </div>
+        <div id="cont-note" class="note"></div>
+        <div class="menu-buttons row"><button id="btn-cont-close" class="btn small">Fermer (Échap)</button></div>
+      </div>
+    </div>
+
+    <!-- Étable : animaux, auge, production -->
+    <div id="screen-calc" class="screen overlay hidden">
+      <div class="panel box calc-box">
+        <h2>Calculateur de portail</h2>
+        <div class="note">Choisis une couleur et/ou un minerai : la prochaine dimension lancée par le bouton rouge a plus de chances de les avoir.</div>
+        <div class="cont-ph"><b>Couleur</b></div><div id="calc-colors"></div>
+        <div class="cont-ph"><b>Minerai</b></div><div id="calc-ores"></div>
+        <div id="calc-state" class="note"></div><div id="calc-note" class="note"></div>
+        <div class="menu-buttons row"><button id="btn-calc-close" class="btn small">Fermer (Échap)</button></div>
+      </div>
+    </div>
+    <div id="screen-hand" class="screen overlay hidden">
+      <div class="panel box hand-box">
+        <h2>La Main de Dieu</h2>
+        <div class="note">Choisis la prochaine dimension. Ce que tu laisses vide est tiré au hasard.</div>
+        <div class="cont-ph"><b>Type de monde</b> (1 ou 2)</div><div id="hand-types"></div>
+        <div class="cont-ph"><b>Couleurs</b> (jusqu’à 3)</div><div id="hand-colors"></div>
+        <div class="cont-ph"><b>Minerais</b> (jusqu’à 3)</div><div id="hand-ores"></div>
+        <div class="cont-ph"><b>Donjons</b></div><div id="hand-dg"></div>
+        <div id="hand-state" class="note"></div><div id="hand-note" class="note"></div>
+        <div class="menu-buttons row"><button id="hand-go" class="btn">Ouvrir ce monde</button><button id="hand-random" class="btn small">Au hasard</button><button id="hand-cyber" class="btn small">La Cybercité (an 3000)</button><button id="hand-shadow" class="btn small hidden">Le Monde de l’ombre</button><button id="btn-hand-close" class="btn small">Fermer (Échap)</button></div>
+      </div>
+    </div>
+    <div id="screen-barn" class="screen overlay hidden">
+      <div class="panel box barn-box">
+        <h2>Étable</h2>
+        <div id="barn-info" class="note"></div>
+        <div id="barn-cols">
+          <div class="barn-pane"><div class="cont-ph"><b>Animaux</b><span id="barn-acount"></span></div><div id="barn-animals"></div>
+            <div class="cont-ph"><b>Tes compagnons</b></div><div id="barn-pets"></div></div>
+          <div class="barn-pane"><div class="cont-ph"><b>Auge</b><span id="barn-feed"></span></div><div id="barn-trough"></div>
+            <div class="cont-ph"><b>Produits</b><button id="btn-barn-all" class="btn small">Tout récupérer</button></div><div id="barn-stock"></div>
+            <div class="cont-ph"><b>Ton sac</b></div><div id="barn-inv"></div></div>
+        </div>
+        <div id="barn-note" class="note"></div>
+        <div class="menu-buttons row"><button id="btn-barn-close" class="btn small">Fermer (Échap)</button></div>
+      </div>
+    </div>
+
+    <!-- Table du Forgeron : liste des armes à gauche, fiche de fabrication à droite -->
+    <div id="screen-forge" class="screen overlay hidden">
+      <div class="panel box forge-box forge-a">
+        <h2>Table du Forgeron</h2>
+        <div class="fa-main">
+          <div id="forge-models"></div>
+          <div class="fa-sheet">
+            <div class="fa-head">
+              <div id="forge-prev"></div>
+              <div id="forge-info"></div>
+            </div>
+            <div class="fa-recipe">
+              <div id="forge-slots"></div>
+              <button id="btn-forge-make" class="btn">Forger</button>
+            </div>
+            <div id="forge-note" class="note"></div>
+          </div>
+        </div>
+        <div class="cont-sub">Ton sac (clique un matériau pour le placer, un emplacement pour le viser ou le vider)</div>
+        <div id="forge-inv"></div>
+        <div class="menu-buttons row"><button id="btn-forge-clear" class="btn small">Tout retirer</button><button id="btn-forge-close" class="btn small">Fermer (Échap)</button></div>
+      </div>
+    </div>
+
+    <!-- Table de maison : assistant en 4 étapes -->
+    <div id="screen-house" class="screen overlay hidden">
+      <div class="panel box forge-box house-box">
+        <h2>Table de maison</h2>
+        <div id="hw-steps"></div>
+        <div class="hw-body">
+          <div class="hw-main">
+            <div class="hw-step" data-step="0">
+              <div class="cont-sub">Choisis le modèle de maison</div>
+              <div id="house-models"></div>
+            </div>
+            <div class="hw-step" data-step="1">
+              <div class="cont-sub">Place un matériau dans chaque emplacement : sa couleur colore les murs, le toit et l’intérieur</div>
+              <div id="house-slots"></div>
+              <div class="cont-sub">Ton sac (clique un matériau pour le placer ; il n’est pas consommé ici)</div>
+              <div id="house-inv"></div>
+            </div>
+            <div class="hw-step" data-step="2">
+              <div class="cont-sub">Dessine l’intérieur : clique ou glisse sur les cases (le sol de ta maison aura cette forme)</div>
+              <div id="house-grid"></div>
+              <div class="menu-buttons row"><button id="btn-house-clear" class="btn small">Effacer l’intérieur</button><button id="btn-house-walls" class="btn small">Cloisons, portes, fenêtres…</button></div>
+            </div>
+            <div class="hw-step" data-step="3">
+              <div class="cont-sub">Vérifie ton plan</div>
+              <div id="house-info"></div>
+              <button id="btn-house-make" class="btn">Dessiner le plan</button>
+            </div>
+          </div>
+          <div class="hw-side"><div class="cap">Aperçu</div><div id="house-prev"></div></div>
+        </div>
+        <div id="house-note" class="note"></div>
+        <div class="menu-buttons row"><button id="btn-house-prev" class="btn small">← Précédent</button><button id="btn-house-next" class="btn small">Suivant →</button><button id="btn-house-close" class="btn small">Fermer (Échap)</button></div>
+      </div>
+    </div>
+
+    <!-- Tables d'enchantement / de désenchantement -->
+    <div id="screen-enchant" class="screen overlay hidden">
+      <div class="panel box ench-box">
+        <h2 id="ench-title">Table d’enchantement</h2>
+        <div id="ench-sub" class="note sub"></div>
+        <div id="ench-main">
+          <div id="ench-left">
+            <div id="ench-stage">
+              <canvas id="ench-cv" width="140" height="100"></canvas>
+              <div id="es-a" class="eslot"></div><div id="es-w" class="eslot weapon"></div><div id="es-b" class="eslot"></div>
+            </div>
+            <div id="ench-info"></div>
+          </div>
+          <div id="ench-right">
+            <div class="cont-sub">Ton sac (clique pour poser ; clique un emplacement pour retirer)</div>
+            <div id="ench-inv"></div>
+            <div id="ench-note" class="note"></div>
+            <button id="btn-ench-go" class="btn go">Enchanter</button>
+            <div class="menu-buttons row"><button id="btn-ench-clear" class="btn small">Tout retirer</button><button id="btn-ench-close" class="btn small">Fermer (Échap)</button></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Astrolabe des Dimensions -->
+    <div id="screen-astro" class="screen overlay hidden">
+      <div id="astro-box">
+        <canvas id="astro-cv"></canvas>
+        <div id="astro-head"><h2>Astrolabe des Dimensions</h2><div id="astro-count"></div></div>
+        <div id="astro-main">
+          <div id="astro-side">
+            <input id="astro-search" type="search" placeholder="Chercher une dimension…" autocomplete="off" spellcheck="false">
+            <div id="astro-list"></div>
+          </div>
+          <div id="astro-view">
+            <canvas id="astro-planet" width="48" height="48"></canvas>
+            <div id="astro-name"></div>
+            <div id="astro-type"></div>
+            <div id="astro-pal"></div>
+            <div id="astro-here"></div>
+            <button id="btn-astro-go" class="btn" disabled>Voyager</button>
+          </div>
+        </div>
+        <div id="astro-note" class="note"></div>
+        <button id="btn-astro-close" class="btn small">Fermer (Échap)</button>
+      </div>
+    </div>
+
+    <!-- Grande carte -->
+    <div id="screen-map" class="screen hidden">
+      <canvas id="map-cv"></canvas>
+      <div id="map-top" class="panel"><b id="map-name">L’île</b> <span id="map-coords"></span></div>
+      <div id="map-btns"><button id="map-zin" class="btn small" title="Zoom +">+</button><button id="map-zout" class="btn small" title="Zoom -">−</button><button id="map-center" class="btn small">Me centrer</button><button id="map-close" class="btn small">Fermer</button></div>
+      <div id="map-help" class="panel small"><kbd>Glisser</kbd> / <kbd>Z</kbd><kbd>Q</kbd><kbd>S</kbd><kbd>D</kbd> / flèches : se déplacer · <kbd>Molette</kbd> / <kbd>+</kbd> <kbd>−</kbd> : zoom · <kbd>Espace</kbd> : me centrer · <kbd>M</kbd> / <kbd>Échap</kbd> : fermer</div>
+    </div>
+
+    <!-- Cuisine -->
+    <div id="screen-cook" class="screen overlay hidden">
+      <div id="ckw">
+        <div id="ck-title" class="ck-banner">TABLE DE CUISINE ALCHIMIQUE</div>
+        <button id="btn-cook-close" class="ck-x" title="Fermer (Échap)">✕</button>
+        <div id="cook-stations"></div>
+        <div id="cook-shelf"></div>
+        <div id="cook-dough">
+          <div class="dg-left">
+            <div class="ck-slot" id="dg-flour"></div><div class="ck-slot" id="dg-wheat"></div>
+            <div class="ck-slot jug" id="dg-jug"></div>
+          </div>
+          <div id="dg-label" class="dg-label"></div>
+        </div>
+        <div id="cook-inv-panel"><div class="ck-head">INGRÉDIENTS</div><div id="cook-inv"></div></div>
+        <div id="cook-res-panel">
+          <div class="ck-head">RÉSULTAT</div>
+          <div id="cook-prev"></div>
+          <div id="cook-namerow" class="hidden"><input id="cook-name" maxlength="26" placeholder="Nom du plat" autocomplete="off" spellcheck="false"></div>
+          <div id="cook-note" class="note"></div>
+          <div class="ck-btns"><button id="btn-cook-name" class="ck-btn">NOMMER LE PLAT</button><button id="btn-cook-make" class="ck-btn go">PRÉPARER</button><button id="btn-cook-clear" class="ck-btn">VIDER</button></div>
+        </div>
+        <div id="cook-bookpage">
+          <div class="bk-title">LIVRE DE RECETTES</div>
+          <div id="cook-book"></div>
+          <div id="cook-miss"></div>
+          <button id="btn-cook-repro" class="ck-btn go">REFAIRE LA RECETTE</button>
+        </div>
+        <div id="cook-info"></div>
+      </div>
+    </div>
+
+    <!-- Artisanat -->
+    <div id="screen-crafting" class="screen overlay hidden">
+      <div class="panel box craft-box">
+        <h2 id="craft-title">Artisanat</h2>
+        <div id="craft-sub" class="note sub"></div>
+        <div id="craft-main">
+          <div id="craft-bar">
+            <input id="craft-search" type="search" placeholder="Chercher une recette…" autocomplete="off" spellcheck="false">
+            <button id="craft-can" class="cchip" type="button">✓ Fabricables</button>
+          </div>
+          <div id="craft-left">
+            <div id="craft-tabs"></div>
+            <div id="craft-list"></div>
+            <div id="craft-pager"></div>
+            <div id="craft-colors" class="hidden"></div>
+          </div>
+          <div id="craft-dim"></div>
+          <div id="craft-detail"></div>
+        </div>
+        <div id="craft-note" class="note"></div>
+        <div class="menu-buttons row"><button id="btn-craft-close" class="btn small">Fermer (Échap)</button></div>
+      </div>
+    </div>
+
+    <!-- Options -->
+    <div id="screen-options" class="screen overlay hidden">
+      <div class="panel box options-box">
+        <h2>Options &amp; commandes</h2>
+        <div class="opt-card"><div class="opt-cap">Image</div>
+          <div class="opt-row"><label for="opt-zoom">Taille de l'image</label>
+            <select id="opt-zoom"><option value="0">Automatique</option><option value="2">×2</option><option value="3">×3</option><option value="4">×4</option><option value="5">×5</option><option value="6">×6</option></select></div>
+          <div class="opt-row"><label for="opt-shader">Shaders (lumières, ombres, effets)</label>
+            <select id="opt-shader"><option value="high">Complets</option><option value="low">Légers</option><option value="off">Désactivés</option></select></div>
+        </div>
+        <div class="opt-card"><div class="opt-cap">Son</div>
+          <div class="opt-row"><label for="opt-music">Musique</label><input type="range" id="opt-music" min="0" max="100" step="5"></div>
+          <div class="opt-row"><label for="opt-sfx">Bruitages</label><input type="range" id="opt-sfx" min="0" max="100" step="5"></div>
+          <div class="opt-row"><label for="opt-voice">Voix (histoire)</label><input type="range" id="opt-voice" min="0" max="100" step="5"></div>
+        </div>
+        <div class="opt-card"><div class="opt-cap">Manette et tactile</div>
+          <div class="opt-row"><label for="opt-haptic">Vibrations (manette, téléphone)</label><input type="checkbox" id="opt-haptic"></div>
+          <div class="opt-row"><label for="opt-assist">Aide à la visée (manette, tactile)</label><input type="checkbox" id="opt-assist"></div>
+          <div class="opt-row tch"><label for="opt-joy">Joystick tactile</label><select id="opt-joy"><option value="float">Flottant</option><option value="fixed">Fixe</option></select></div>
+          <div class="opt-row tch"><label for="opt-tsize">Taille des boutons tactiles</label><select id="opt-tsize"><option value="0.85">Petits</option><option value="1">Moyens</option><option value="1.2">Grands</option></select></div>
+          <div class="opt-row tch"><label for="opt-lefty">Mode gaucher (boutons inversés)</label><input type="checkbox" id="opt-lefty"></div>
+        </div>
+        <div class="opt-card"><div class="opt-cap">Jeu</div>
+          <div class="opt-row"><label for="opt-autosave">Sauvegarde automatique</label><input type="checkbox" id="opt-autosave"></div>
+          <div class="opt-row"><label for="opt-help">Aide des commandes en jeu</label><input type="checkbox" id="opt-help"></div>
+          <div class="opt-row"><label for="opt-split">Écran partagé (2 joueurs, même écran)</label>
+            <select id="opt-split"><option value="off">Non</option><option value="v">Oui — vertical (côte à côte)</option><option value="h">Oui — horizontal (l'un au-dessus de l'autre)</option></select></div>
+          <div class="opt-row"><label>Mon personnage</label><button id="btn-avatar" class="btn small">Créer mon avatar</button></div>
+        </div>
+        <button id="btn-controls" class="btn small" type="button">Voir les commandes ▾</button>
+        <div id="controls-list" class="controls-list hidden">
+          <div><kbd>Z</kbd><kbd>Q</kbd><kbd>S</kbd><kbd>D</kbd> ou <kbd>W</kbd><kbd>A</kbd> ou flèches : déplacement</div>
+          <div><kbd>Espace</kbd> : dash · <kbd>F</kbd> : interagir / cueillir / récolter</div>
+          <div><kbd>Clic gauche</kbd> ou <kbd>J</kbd> : utiliser l'outil sélectionné</div>
+          <div><kbd>1</kbd>–<kbd>8</kbd> ou molette : choisir dans la barre rapide</div>
+          <div><kbd>E</kbd> : inventaire · <kbd>C</kbd> : artisanat (à la main) · <kbd>M</kbd> : grande carte · <kbd>K</kbd> : encyclopédie · <kbd>T</kbd> : talents</div>
+          <div>Aliment en main : <kbd>Clic droit</kbd> manger · graine en main : <kbd>Clic gauche</kbd> planter sur une parcelle</div>
+          <div>Objet à poser : <kbd>Clic gauche</kbd> poser · <kbd>Clic droit</kbd> retirer (clic gauche ou <kbd>J</kbd> : devant soi)</div>
+          <div><kbd>F</kbd> devant l'établi : recettes avancées · <kbd>Échap</kbd> : pause · <kbd>H</kbd> : aide</div>
+          <div class="ctl-h">Manette (Xbox, PlayStation, Switch… branchée avant d'appuyer sur un bouton)</div>
+          <div>Stick gauche : déplacement · stick droit : viser · <kbd>A</kbd> : interagir · <kbd>clic du stick droit</kbd> : inventaire · <kbd>B</kbd> : dash · <kbd>X</kbd> ou <kbd>RT</kbd> : utiliser l'outil · <kbd>LT</kbd> : retirer / manger</div>
+          <div><kbd>LB</kbd> <kbd>RB</kbd> : barre rapide · croix haut / gauche / droite : capacités de l'arme (R / G / V) · <kbd>Y</kbd> : artisanat · <kbd>Retour</kbd> : carte · <kbd>Start</kbd> : pause</div>
+          <div>Dans les menus : stick gauche = curseur (<kbd>RB</kbd> = plus vite), <kbd>A</kbd> = clic, <kbd>X</kbd> = clic droit, <kbd>B</kbd> = retour, stick droit = défilement</div>
+          <div class="ctl-h">Écran partagé (option « Écran partagé »)</div>
+          <div>Joueur 1 : <kbd>Z</kbd><kbd>Q</kbd><kbd>S</kbd><kbd>D</kbd> (ou <kbd>W</kbd><kbd>A</kbd>), souris ou <kbd>J</kbd>, <kbd>Espace</kbd>, <kbd>E</kbd> sac, <kbd>F</kbd> interagir, <kbd>C</kbd>, <kbd>1</kbd>–<kbd>8</kbd>, <kbd>R</kbd><kbd>G</kbd><kbd>V</kbd></div>
+          <div>Joueur 2 : flèches, <kbd>Entrée</kbd> utiliser, <kbd>Maj droite</kbd> dash, <kbd>/</kbd> interagir / inventaire, <kbd>.</kbd> artisanat, <kbd>9</kbd> <kbd>0</kbd> barre rapide (ou pavé num. 1–8), <kbd>U</kbd><kbd>I</kbd><kbd>O</kbd> capacités, <kbd>Retour arrière</kbd> retirer</div>
+          <div>Avec une seule manette, elle commande le joueur 2 ; avec deux, une chacun.</div>
+        </div>
+        <div class="menu-buttons row">
+          <button id="btn-erase" class="btn danger small">Effacer la sauvegarde</button>
+          <button id="btn-options-close" class="btn small">Retour</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Confirmation -->
+    <div id="screen-confirm" class="screen overlay hidden">
+      <div class="panel box">
+        <h2 id="confirm-title">Confirmer</h2>
+        <p id="confirm-text"></p>
+        <div class="menu-buttons row">
+          <button id="btn-confirm-no" class="btn small">Annuler</button>
+          <button id="btn-confirm-yes" class="btn danger small">Confirmer</button>
+        </div>
+      </div>
+    </div>
+
+    <noscript><div class="screen"><div class="panel box">Ce jeu a besoin de JavaScript.</div></div></noscript>
+  </div>
+
+  <script src="src/config.js"></script>
+  <script src="src/rendering/tint.js"></script>
+  <script src="src/engine/rng.js"></script>
+  <script src="src/world/tiles.js"></script>
+  <script src="src/systems/items.js"></script>
+  <script src="src/systems/inventory.js"></script>
+  <script src="src/systems/time.js"></script>
+  <script src="src/systems/weather.js"></script>
+  <script src="src/world/resources.js"></script>
+  <script src="src/content/decor.js"></script>
+  <script src="src/content/nature.js"></script>
+  <script src="src/content/food.js"></script>
+  <script src="src/content/farm-data.js"></script>
+  <script src="src/content/ores.js"></script>
+  <script src="src/content/forge-data.js"></script>
+  <script src="src/content/house-data.js"></script>
+  <script src="src/content/fish-data.js"></script>
+  <script src="src/content/boat-data.js"></script>
+  <script src="src/content/armor.js"></script>
+  <script src="src/content/arrow-data.js"></script>
+  <script src="src/content/enchant-data.js"></script>
+  <script src="src/content/dungeon-data.js"></script>
+  <script src="src/content/calc-data.js"></script>
+  <script src="src/content/multiverse-data.js"></script>
+  <script src="src/content/real-data.js"></script>
+  <script src="src/content/collector-data.js"></script>
+  <script src="src/content/cyber-data.js"></script>
+  <script src="src/content/materials.js"></script>
+  <script src="src/content/lobby.js"></script>
+  <script src="src/content/avatar.js"></script>
+  <script src="src/content/dimobjects.js"></script>
+  <script src="src/content/creature-gen.js"></script>
+  <script src="src/content/mob-gen.js"></script>
+  <script src="src/content/combat-data.js"></script>
+  <script src="src/content/talent-data.js"></script>
+  <script src="src/content/story-data.js"></script>
+  <script src="src/content/quest-data.js"></script>
+  <script src="src/content/saga-data.js"></script>
+  <script src="src/content/town-lines.js"></script>
+  <script src="src/content/town-props.js"></script>
+  <script src="src/content/town.js"></script>
+  <script src="src/world/map.js"></script>
+  <script src="src/world/world.js"></script>
+  <script src="src/world/dimgen.js"></script>
+  <script src="src/world/dungeon.js"></script>
+  <script src="src/world/house-world.js"></script>
+  <script src="src/world/town-inside.js"></script>
+  <script src="src/world/real-world.js"></script>
+  <script src="src/world/collector-world.js"></script>
+  <script src="src/world/cyber-world.js"></script>
+  <script src="src/engine/collision.js"></script>
+  <script src="src/engine/camera.js"></script>
+  <script src="src/engine/input.js"></script>
+  <script src="src/engine/gamepad.js"></script>
+  <script src="src/engine/loop.js"></script>
+  <script src="src/systems/harvest.js"></script>
+  <script src="src/systems/crafting.js"></script>
+  <script src="src/systems/containers.js"></script>
+  <script src="src/systems/house.js"></script>
+  <script src="src/systems/farming.js"></script>
+  <script src="src/systems/vitals.js"></script>
+  <script src="src/systems/cooking.js"></script>
+  <script src="src/systems/building.js"></script>
+  <script src="src/systems/explore.js"></script>
+  <script src="src/systems/dimension.js"></script>
+  <script src="src/systems/real.js"></script>
+  <script src="src/systems/collector.js"></script>
+  <script src="src/systems/cyber.js"></script>
+  <script src="src/systems/dungeon.js"></script>
+  <script src="src/systems/calc.js"></script>
+  <script src="src/systems/hand.js"></script>
+  <script src="src/systems/multiverse.js"></script>
+  <script src="src/systems/creatures.js"></script>
+  <script src="src/systems/mobs.js"></script>
+  <script src="src/systems/reelboss.js"></script>
+  <script src="src/systems/boss.js"></script>
+  <script src="src/systems/mirror.js"></script>
+  <script src="src/systems/talents.js"></script>
+  <script src="src/systems/artifacts.js"></script>
+  <script src="src/systems/pets.js"></script>
+  <script src="src/systems/barn.js"></script>
+  <script src="src/systems/cosmic.js"></script>
+  <script src="src/systems/codex.js"></script>
+  <script src="src/systems/story.js"></script>
+  <script src="src/systems/quest.js"></script>
+  <script src="src/systems/saga-actors.js"></script>
+  <script src="src/systems/sleep.js"></script>
+  <script src="src/systems/saga.js"></script>
+  <script src="src/systems/sagaboss.js"></script>
+  <script src="src/systems/forge-geometry.js"></script>
+  <script src="src/systems/forge.js"></script>
+  <script src="src/systems/houses.js"></script>
+  <script src="src/systems/fishing.js"></script>
+  <script src="src/systems/boat.js"></script>
+  <script src="src/systems/enchant.js"></script>
+  <script src="src/systems/powers.js"></script>
+  <script src="src/systems/combat.js"></script>
+  <script src="src/entities/player.js"></script>
+  <script src="src/systems/commands.js"></script>
+  <script src="src/engine/game.js"></script>
+  <script src="src/vendor/peerjs.min.js"></script>
+  <script src="src/net/net.js"></script>
+  <script src="src/persistence/save-manager.js"></script>
+  <script src="src/rendering/forge-art.js"></script>
+  <script src="src/rendering/house-art.js"></script>
+  <script src="src/rendering/creature-art.js"></script>
+  <script src="src/rendering/mob-art.js"></script>
+  <script src="src/rendering/food-art.js"></script>
+  <script src="src/rendering/fish-art.js"></script>
+  <script src="src/rendering/boat-art.js"></script>
+  <script src="src/rendering/armor-art.js"></script>
+  <script src="src/rendering/enchant-art.js"></script>
+  <script src="src/rendering/dungeon-art.js"></script>
+  <script src="src/rendering/mirror-art.js"></script>
+  <script src="src/rendering/textures-v2.js"></script>
+  <script src="src/rendering/sprites.js"></script>
+  <script src="src/rendering/sky.js"></script>
+  <script src="src/rendering/effects.js"></script>
+  <script src="src/rendering/weather-fx.js"></script>
+  <script src="src/rendering/cosmic-fx.js"></script>
+  <script src="src/rendering/shader.js"></script>
+  <script src="src/rendering/renderer.js"></script>
+  <script src="src/rendering/real-art.js"></script>
+  <script src="src/rendering/collector-art.js"></script>
+  <script src="src/rendering/cyber-art.js"></script>
+  <script src="src/rendering/real-boss-art.js"></script>
+  <script src="src/ui/hud.js"></script>
+  <script src="src/ui/hud2.js"></script>
+  <script src="src/ui/fishing-ui.js"></script>
+  <script src="src/ui/boat-ui.js"></script>
+  <script src="src/ui/minimap.js"></script>
+  <script src="src/ui/touch.js"></script>
+  <script src="src/ui/bigmap.js"></script>
+  <script src="src/audio/music.js"></script>
+  <script src="src/audio/sfx.js"></script>
+  <script src="src/audio/voice.js"></script>
+  <script src="src/ui/inventory-ui.js"></script>
+  <script src="src/ui/crafting-ui.js"></script>
+  <script src="src/ui/container-ui.js"></script>
+  <script src="src/ui/barn-ui.js"></script>
+  <script src="src/ui/calc-ui.js"></script>
+  <script src="src/ui/hand-ui.js"></script>
+  <script src="src/ui/forge-ui.js"></script>
+  <script src="src/ui/house-ui.js"></script>
+  <script src="src/ui/enchant-ui.js"></script>
+  <script src="src/ui/astro-ui.js"></script>
+  <script src="src/ui/talents-ui.js"></script>
+  <script src="src/ui/shop-ui.js"></script>
+  <script src="src/ui/codex-ui.js"></script>
+  <script src="src/ui/encyclopedia.js"></script>
+  <script src="src/ui/cook-ui.js"></script>
+  <script src="src/ui/coop-ui.js"></script>
+  <script src="src/ui/avatar-ui.js"></script>
+  <script src="src/ui/story-anim.js"></script>
+  <script src="src/ui/cine.js"></script>
+  <script src="src/ui/story-ui.js"></script>
+  <script src="src/ui/saga-anim.js"></script>
+  <script src="src/ui/quest-ui.js"></script>
+  <script src="src/ui/real-talk.js"></script>
+  <script src="src/ui/menu.js"></script>
+  <script src="src/ui/debug-ui.js"></script>
+  <script src="src/content/textes-perso.js"></script>
+  <script src="src/main.js"></script>
+</body>
+</html>

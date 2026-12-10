@@ -1,0 +1,4793 @@
+{
+ "story": [
+  {
+   "id": "prologue_01",
+   "scene": "prologue",
+   "short": false,
+   "who": "Ilya",
+   "whoId": "ilya",
+   "text": "C’est pour toi, papa. Pour quand on aura un chez-nous."
+  },
+  {
+   "id": "prologue_02",
+   "scene": "prologue",
+   "short": false,
+   "who": "L’Hôte",
+   "whoId": "orrin",
+   "text": "On en aura un, je te le promets."
+  },
+  {
+   "id": "wake_01",
+   "scene": "wake",
+   "short": false,
+   "who": "Mara",
+   "whoId": "mara",
+   "text": "(elle crache de l’eau) Mes mains… pourquoi elles sont brûlées ?"
+  },
+  {
+   "id": "wake_02",
+   "scene": "wake",
+   "short": false,
+   "who": "Eli",
+   "whoId": "eli",
+   "text": "Moi c’est Eli. Je crois. Et ce carnet… je sais pas d’où il sort."
+  },
+  {
+   "id": "wake_03",
+   "scene": "wake",
+   "short": false,
+   "who": "Naïa",
+   "whoId": "naia",
+   "text": "Naïa. Je m’appelle Naïa. C’est bizarre, on se présente chacun son tour, comme si quelqu’un nous avait soufflé les noms."
+  },
+  {
+   "id": "wake_04",
+   "scene": "wake",
+   "short": false,
+   "who": "Célestin",
+   "whoId": "celestin",
+   "text": "Célestin. (il regarde sa boussole) Elle montre jamais le nord, celle-là. Elle montre… par là."
+  },
+  {
+   "id": "camp_01",
+   "scene": "camp",
+   "short": false,
+   "who": "Mara",
+   "whoId": "mara",
+   "text": "On va pas rester sur la plage. Du bois, des pierres, un feu : on commence par ça."
+  },
+  {
+   "id": "camp_02",
+   "scene": "camp",
+   "short": false,
+   "who": "Eli",
+   "whoId": "eli",
+   "text": "Je sais cuisiner, je crois. Je saurais pas dire comment je le sais."
+  },
+  {
+   "id": "camp_03",
+   "scene": "camp",
+   "short": false,
+   "who": "Célestin",
+   "whoId": "celestin",
+   "text": "Méfiez-vous de ce qu’on sait sans l’avoir appris."
+  },
+  {
+   "id": "tarte_01",
+   "scene": "tarte",
+   "short": false,
+   "who": "Naïa",
+   "whoId": "naia",
+   "text": "Tu sais faire ça ?"
+  },
+  {
+   "id": "tarte_02",
+   "scene": "tarte",
+   "short": false,
+   "who": "Eli",
+   "whoId": "eli",
+   "text": "Je… oui, je crois. (il ouvre son carnet) Une page s’est remplie toute seule. Et l’écriture, c’est pas la mienne."
+  },
+  {
+   "id": "tarte_03",
+   "scene": "tarte",
+   "short": false,
+   "who": "Célestin",
+   "whoId": "celestin",
+   "text": "Un carnet, ça s’écrit pas tout seul."
+  },
+  {
+   "id": "dessin_01",
+   "scene": "dessin",
+   "short": false,
+   "who": "Mara",
+   "whoId": "mara",
+   "text": "Une maison, un ponton, un étang. Quelqu’un a dessiné ce qu’il voulait qu’on trouve."
+  },
+  {
+   "id": "dessin_02",
+   "scene": "dessin",
+   "short": false,
+   "who": "Célestin",
+   "whoId": "celestin",
+   "text": "Les enfants dessinent ce qu’ils voient."
+  },
+  {
+   "id": "portail_indice_01",
+   "scene": "portail_indice",
+   "short": false,
+   "who": "Naïa",
+   "whoId": "naia",
+   "text": "« Cinq clefs de cinq natures. »"
+  },
+  {
+   "id": "portail_indice_02",
+   "scene": "portail_indice",
+   "short": false,
+   "who": "Mara",
+   "whoId": "mara",
+   "text": "Cuivre, bois, pierre, eau, braise. Chacun va trouver la sienne."
+  },
+  {
+   "id": "portail_ouvert_01",
+   "scene": "portail_ouvert",
+   "short": false,
+   "who": "Naïa",
+   "whoId": "naia",
+   "text": "Alors, qui a peur ?"
+  },
+  {
+   "id": "portail_ouvert_02",
+   "scene": "portail_ouvert",
+   "short": false,
+   "who": "Célestin",
+   "whoId": "celestin",
+   "text": "Moi. Mais ça change rien."
+  },
+  {
+   "id": "hall_01",
+   "scene": "hall",
+   "short": false,
+   "who": "L’Hôte",
+   "whoId": "orrin",
+   "text": "Bienvenue. Je n’espérais plus de visiteurs."
+  },
+  {
+   "id": "hall_02",
+   "scene": "hall",
+   "short": false,
+   "who": "L’Hôte",
+   "whoId": "orrin",
+   "text": "Je suis l’Hôte. Ici, c’est chez vous autant que chez moi. Ça, c’est le bouton : il vous envoie dans un monde au hasard. Et ce monde-là, c’est celui de quelqu’un d’autre, alors soyez respectueux."
+  },
+  {
+   "id": "hall_03",
+   "scene": "hall",
+   "short": false,
+   "who": "Naïa",
+   "whoId": "naia",
+   "text": "Et pourquoi on irait ?"
+  },
+  {
+   "id": "hall_04",
+   "scene": "hall",
+   "short": false,
+   "who": "L’Hôte",
+   "whoId": "orrin",
+   "text": "Parce que vous cherchez votre maison. Et vous ne la retrouverez qu’en me rapportant six souvenirs, un par gardien : les reliques. Dès que je les aurai, ce Portail vous ramènera."
+  },
+  {
+   "id": "hall_05",
+   "scene": "hall",
+   "short": false,
+   "who": "L’Hôte",
+   "whoId": "orrin",
+   "text": "Vous, vous êtes forgeronne, ça se voit à vos mains. La table est à vous."
+  },
+  {
+   "id": "forge_01",
+   "scene": "forge",
+   "short": false,
+   "who": "Eli",
+   "whoId": "eli",
+   "text": "Pourquoi ce matériau en premier ?"
+  },
+  {
+   "id": "forge_02",
+   "scene": "forge",
+   "short": false,
+   "who": "Mara",
+   "whoId": "mara",
+   "text": "Parce que ce qu’on met en premier, c’est ce qui reste."
+  },
+  {
+   "id": "forge_03",
+   "scene": "forge",
+   "short": false,
+   "who": "L’Hôte",
+   "whoId": "orrin",
+   "text": "Le bouton rouge vous attend. Un monde au hasard. Ne traînez pas trop."
+  },
+  {
+   "id": "verdanse_01",
+   "scene": "verdanse",
+   "short": false,
+   "who": "Mara",
+   "whoId": "mara",
+   "text": "Dash ! Esquivez, l’attaque s’annonce au sol !"
+  },
+  {
+   "id": "clairiere_01",
+   "scene": "clairiere",
+   "short": false,
+   "who": "Mara",
+   "whoId": "mara",
+   "text": "Qu’est-ce que tu fais ?"
+  },
+  {
+   "id": "clairiere_02",
+   "scene": "clairiere",
+   "short": false,
+   "who": "Eli",
+   "whoId": "eli",
+   "text": "Il a faim."
+  },
+  {
+   "id": "clairiere_03",
+   "scene": "clairiere",
+   "short": false,
+   "who": "Célestin",
+   "whoId": "celestin",
+   "text": "Elle faisait pareil."
+  },
+  {
+   "id": "clairiere_04",
+   "scene": "clairiere",
+   "short": false,
+   "who": "Mara",
+   "whoId": "mara",
+   "text": "Qui ça ?"
+  },
+  {
+   "id": "clairiere_05",
+   "scene": "clairiere",
+   "short": false,
+   "who": "Célestin",
+   "whoId": "celestin",
+   "text": "Personne."
+  },
+  {
+   "id": "routes_01",
+   "scene": "routes",
+   "short": false,
+   "who": "L’Hôte",
+   "whoId": "orrin",
+   "text": "Le bouton emmène ceux qui sont à côté. Mais le Vide aime la solitude : dès que l’un de vous passe un portail, les autres doivent se débrouiller pour suivre."
+  },
+  {
+   "id": "routes_02",
+   "scene": "routes",
+   "short": false,
+   "who": "Naïa",
+   "whoId": "naia",
+   "text": "On se sépare ?"
+  },
+  {
+   "id": "routes_03",
+   "scene": "routes",
+   "short": false,
+   "who": "L’Hôte",
+   "whoId": "orrin",
+   "text": "On ne se sépare jamais vraiment, ici. Quatre mondes vous attendent : Khara, Aurel, Ysale et Grana. Un gardien dort au fond de chacun."
+  },
+  {
+   "id": "g_calix_intro_01",
+   "scene": "g_calix_intro",
+   "short": true,
+   "who": "Calix",
+   "whoId": "calix",
+   "text": "Tu as encore les mains de Vesper."
+  },
+  {
+   "id": "g_calix_intro_02",
+   "scene": "g_calix_intro",
+   "short": true,
+   "who": "Mara",
+   "whoId": "mara",
+   "text": "Je connais pas ce nom."
+  },
+  {
+   "id": "g_calix_intro_03",
+   "scene": "g_calix_intro",
+   "short": true,
+   "who": "Calix",
+   "whoId": "calix",
+   "text": "C’est elle qui forgeait les chaînes qui nous retiennent. Elles te ressemblent."
+  },
+  {
+   "id": "g_calix_slain_01",
+   "scene": "g_calix_slain",
+   "short": true,
+   "who": "Calix",
+   "whoId": "calix",
+   "text": "Elle t’a faite pour ça. Pour finir ce qu’elle n’a pas pu finir."
+  },
+  {
+   "id": "g_calix_fed_01",
+   "scene": "g_calix_fed",
+   "short": true,
+   "who": "Calix",
+   "whoId": "calix",
+   "text": "Chaud… j’avais oublié ce que c’était, la chaleur. Prends ces sandales. Elles ont assez couru pour moi."
+  },
+  {
+   "id": "g_zephyrin_intro_01",
+   "scene": "g_zephyrin_intro",
+   "short": true,
+   "who": "Zéphyrin",
+   "whoId": "zephyrin",
+   "text": "Tu cours bien, petite. Comme quelqu’un qui fuit depuis longtemps."
+  },
+  {
+   "id": "g_zephyrin_intro_02",
+   "scene": "g_zephyrin_intro",
+   "short": true,
+   "who": "Naïa",
+   "whoId": "naia",
+   "text": "Qui ça ?"
+  },
+  {
+   "id": "g_zephyrin_intro_03",
+   "scene": "g_zephyrin_intro",
+   "short": true,
+   "who": "Zéphyrin",
+   "whoId": "zephyrin",
+   "text": "Toi. Tu fuis depuis cinquante-deux fois. Tu ne le sais pas ? Tu es déjà venue."
+  },
+  {
+   "id": "g_zephyrin_slain_01",
+   "scene": "g_zephyrin_slain",
+   "short": true,
+   "who": "Zéphyrin",
+   "whoId": "zephyrin",
+   "text": "Beau combat, courrière. Toujours aussi rapide."
+  },
+  {
+   "id": "g_zephyrin_fed_01",
+   "scene": "g_zephyrin_fed",
+   "short": true,
+   "who": "Zéphyrin",
+   "whoId": "zephyrin",
+   "text": "Un repas… personne ne m’en avait offert depuis la fin du monde. Merci, petite."
+  },
+  {
+   "id": "g_zephyrin_end_01",
+   "scene": "g_zephyrin_end",
+   "short": true,
+   "who": "Zéphyrin",
+   "whoId": "zephyrin",
+   "text": "Prends cette plume. Et demande à l’Hôte ce qu’est devenue la petite."
+  },
+  {
+   "id": "g_zephyrin_end_02",
+   "scene": "g_zephyrin_end",
+   "short": true,
+   "who": "Naïa",
+   "whoId": "naia",
+   "text": "Quelle petite ?"
+  },
+  {
+   "id": "g_zephyrin_end_03",
+   "scene": "g_zephyrin_end",
+   "short": true,
+   "who": "Zéphyrin",
+   "whoId": "zephyrin",
+   "text": "Ah. Tu l’as déjà oubliée."
+  },
+  {
+   "id": "g_ysolde_intro_01",
+   "scene": "g_ysolde_intro",
+   "short": true,
+   "who": "Ysolde",
+   "whoId": "ysolde",
+   "text": "Cael."
+  },
+  {
+   "id": "g_ysolde_intro_02",
+   "scene": "g_ysolde_intro",
+   "short": true,
+   "who": "Célestin",
+   "whoId": "celestin",
+   "text": "Plus personne m’appelle comme ça."
+  },
+  {
+   "id": "g_ysolde_intro_03",
+   "scene": "g_ysolde_intro",
+   "short": true,
+   "who": "Ysolde",
+   "whoId": "ysolde",
+   "text": "Plus personne ne t’appelait Célestin non plus. Tu t’es trouvé ce nom pour te cacher de toi-même."
+  },
+  {
+   "id": "g_ysolde_intro_04",
+   "scene": "g_ysolde_intro",
+   "short": true,
+   "who": "Célestin",
+   "whoId": "celestin",
+   "text": "Je suis venu chercher la Sève."
+  },
+  {
+   "id": "g_ysolde_intro_05",
+   "scene": "g_ysolde_intro",
+   "short": true,
+   "who": "Ysolde",
+   "whoId": "ysolde",
+   "text": "Pour lui ?"
+  },
+  {
+   "id": "g_ysolde_intro_06",
+   "scene": "g_ysolde_intro",
+   "short": true,
+   "who": "Célestin",
+   "whoId": "celestin",
+   "text": "Pour elle."
+  },
+  {
+   "id": "g_ysolde_intro_07",
+   "scene": "g_ysolde_intro",
+   "short": true,
+   "who": "Ysolde",
+   "whoId": "ysolde",
+   "text": "Il ne vous a pas dit ce que coûte la Recomposition."
+  },
+  {
+   "id": "g_ysolde_intro_08",
+   "scene": "g_ysolde_intro",
+   "short": true,
+   "who": "Célestin",
+   "whoId": "celestin",
+   "text": "Je sais ce qu’elle coûte."
+  },
+  {
+   "id": "g_ysolde_intro_09",
+   "scene": "g_ysolde_intro",
+   "short": true,
+   "who": "Ysolde",
+   "whoId": "ysolde",
+   "text": "Et tu les envoies quand même ?"
+  },
+  {
+   "id": "g_ysolde_slain_01",
+   "scene": "g_ysolde_slain",
+   "short": true,
+   "who": "Ysolde",
+   "whoId": "ysolde",
+   "text": "Tu ne m’as pas répondu, Cael. Ça aussi, c’est une réponse."
+  },
+  {
+   "id": "g_ysolde_fed_01",
+   "scene": "g_ysolde_fed",
+   "short": true,
+   "who": "Ysolde",
+   "whoId": "ysolde",
+   "text": "À ma table, enfin… Que c’est bon de manger avec quelqu’un."
+  },
+  {
+   "id": "g_ysolde_end_01",
+   "scene": "g_ysolde_end",
+   "short": true,
+   "who": "Ysolde",
+   "whoId": "ysolde",
+   "text": "Prends. Ça pousse seulement chez ceux qui savent mentir."
+  },
+  {
+   "id": "g_oressa_intro_01",
+   "scene": "g_oressa_intro",
+   "short": true,
+   "who": "Oressa",
+   "whoId": "oressa",
+   "text": "Qui vient me réveiller ?"
+  },
+  {
+   "id": "g_oressa_intro_02",
+   "scene": "g_oressa_intro",
+   "short": true,
+   "who": "Eli",
+   "whoId": "eli",
+   "text": "Pardon. Je suis venu avec mes plats."
+  },
+  {
+   "id": "g_oressa_slain_01",
+   "scene": "g_oressa_slain",
+   "short": true,
+   "who": "Oressa",
+   "whoId": "oressa",
+   "text": "Tu as bien tapé, petit. Même les montagnes finissent par tomber."
+  },
+  {
+   "id": "g_oressa_fed_01",
+   "scene": "g_oressa_fed",
+   "short": true,
+   "who": "Oressa",
+   "whoId": "oressa",
+   "text": "(un rire, comme un éboulement) Je n’ai plus faim depuis la fin du monde. Garde-le, petit."
+  },
+  {
+   "id": "g_oressa_end_01",
+   "scene": "g_oressa_end",
+   "short": true,
+   "who": "Oressa",
+   "whoId": "oressa",
+   "text": "Il y en a un autre, dehors, qui l’attend."
+  },
+  {
+   "id": "g_oressa_end_02",
+   "scene": "g_oressa_end",
+   "short": true,
+   "who": "Eli",
+   "whoId": "eli",
+   "text": "Un autre quoi ?"
+  },
+  {
+   "id": "g_oressa_end_03",
+   "scene": "g_oressa_end",
+   "short": true,
+   "who": "Oressa",
+   "whoId": "oressa",
+   "text": "Un autre repas."
+  },
+  {
+   "id": "g_thane_intro_01",
+   "scene": "g_thane_intro",
+   "short": true,
+   "who": "Thane",
+   "whoId": "thane",
+   "text": "Vous avez la chaleur de ceux qui ont déjà tout perdu. Venez la perdre encore."
+  },
+  {
+   "id": "g_thane_slain_01",
+   "scene": "g_thane_slain",
+   "short": true,
+   "who": "Thane",
+   "whoId": "thane",
+   "text": "Ma reine… je n’ai pas su te garder."
+  },
+  {
+   "id": "g_thane_fed_01",
+   "scene": "g_thane_fed",
+   "short": true,
+   "who": "Thane",
+   "whoId": "thane",
+   "text": "(très bas) Elle faisait le même ragoût."
+  },
+  {
+   "id": "g_thane_fed_02",
+   "scene": "g_thane_fed",
+   "short": true,
+   "who": "Mara",
+   "whoId": "mara",
+   "text": "Qui ?"
+  },
+  {
+   "id": "g_thane_fed_03",
+   "scene": "g_thane_fed",
+   "short": true,
+   "who": "Thane",
+   "whoId": "thane",
+   "text": "Ma reine. Ilya."
+  },
+  {
+   "id": "g_ardane_pre_01",
+   "scene": "g_ardane_pre",
+   "short": false,
+   "who": "Ardane",
+   "whoId": "ardane",
+   "text": "Mon enfant."
+  },
+  {
+   "id": "g_ardane_pre_02",
+   "scene": "g_ardane_pre",
+   "short": false,
+   "who": "Eli",
+   "whoId": "eli",
+   "text": "Je suis l’enfant de personne."
+  },
+  {
+   "id": "g_ardane_pre_03",
+   "scene": "g_ardane_pre",
+   "short": false,
+   "who": "Ardane",
+   "whoId": "ardane",
+   "text": "Tu es l’enfant de tout ce qui reste. (elle lui prend les mains) Ces mains ont fait cent mille tartes. Ces mains ont dessiné une maison, un matin d’été, en tirant la langue. Tu tires la langue quand tu te concentres. Elle aussi."
+  },
+  {
+   "id": "g_ardane_pre_04",
+   "scene": "g_ardane_pre",
+   "short": false,
+   "who": "Eli",
+   "whoId": "eli",
+   "text": "Qui, elle ?"
+  },
+  {
+   "id": "g_ardane_pre_05",
+   "scene": "g_ardane_pre",
+   "short": false,
+   "who": "Ardane",
+   "whoId": "ardane",
+   "text": "Ma fille. Quand le monde s’est brisé, Orrin a pris notre enfant et l’a plantée comme une graine, pour qu’elle pousse à l’abri, loin de la mort. Et elle a poussé. Elle est devenue un endroit sûr, une île. Une île qui n’a qu’un dessin pour toute mémoire, et un cœur d’enfant."
+  },
+  {
+   "id": "g_ardane_pre_06",
+   "scene": "g_ardane_pre",
+   "short": false,
+   "who": "Ardane",
+   "whoId": "ardane",
+   "text": "L’île, c’est elle. Et le garçon qui fait des tartes, c’est son visage."
+  },
+  {
+   "id": "g_ardane_pre_07",
+   "scene": "g_ardane_pre",
+   "short": false,
+   "who": "Eli",
+   "whoId": "eli",
+   "text": "Je suis pas… je suis…"
+  },
+  {
+   "id": "g_ardane_pre_08",
+   "scene": "g_ardane_pre",
+   "short": false,
+   "who": "Ardane",
+   "whoId": "ardane",
+   "text": "Tu es ce qu’elle a trouvé pour continuer à aider. Mais ma Braise est liée à ma chaîne, mon enfant : il faut que tu la gagnes."
+  },
+  {
+   "id": "g_ardane_intro_01",
+   "scene": "g_ardane_intro",
+   "short": true,
+   "who": "Ardane",
+   "whoId": "ardane",
+   "text": "Pardonne-moi, mon enfant. Je suis faite pour garder, pas pour céder."
+  },
+  {
+   "id": "g_ardane_slain_01",
+   "scene": "g_ardane_slain",
+   "short": true,
+   "who": "Ardane",
+   "whoId": "ardane",
+   "text": "Ce que tu as fait est juste. Et ce que tu es le sera encore plus."
+  },
+  {
+   "id": "g_ardane_fed_01",
+   "scene": "g_ardane_fed",
+   "short": true,
+   "who": "Ardane",
+   "whoId": "ardane",
+   "text": "Un plat de tes mains… Tu ne sais pas ce que ça me fait."
+  },
+  {
+   "id": "g_ardane_end_01",
+   "scene": "g_ardane_end",
+   "short": true,
+   "who": "Ardane",
+   "whoId": "ardane",
+   "text": "Prends. Mon mari te dira qu’il faut me tuer pour sauver le monde. Ne l’écoute pas. Il n’écoute plus personne depuis longtemps."
+  },
+  {
+   "id": "astrolabe_01",
+   "scene": "astrolabe",
+   "short": false,
+   "who": "L’Hôte",
+   "whoId": "orrin",
+   "text": "En quelques jours, vous avez fait ce que d’autres ont mis des années à faire. Il en reste deux."
+  },
+  {
+   "id": "astrolabe_02",
+   "scene": "astrolabe",
+   "short": false,
+   "who": "Mara",
+   "whoId": "mara",
+   "text": "D’autres ?"
+  },
+  {
+   "id": "astrolabe_03",
+   "scene": "astrolabe",
+   "short": false,
+   "who": "L’Hôte",
+   "whoId": "orrin",
+   "text": "Une façon de parler."
+  },
+  {
+   "id": "astrolabe_04",
+   "scene": "astrolabe",
+   "short": false,
+   "who": "Naïa",
+   "whoId": "naia",
+   "text": "Verdanse, lilas. Khara, orange. Aurel, cristal. Ysale, vert sombre. Grana, gris… Et tout en bas, un orbe doré, tout doux : l’île. Joueurs présents : un."
+  },
+  {
+   "id": "astrolabe_05",
+   "scene": "astrolabe",
+   "short": false,
+   "who": "Naïa",
+   "whoId": "naia",
+   "text": "On est quatre. Mara est là. Célestin est là. Moi aussi. Et Eli… Alors c’est qui, sur l’île ?"
+  },
+  {
+   "id": "astrolabe_06",
+   "scene": "astrolabe",
+   "short": false,
+   "who": "Eli",
+   "whoId": "eli",
+   "text": "Je sais pas."
+  },
+  {
+   "id": "astrolabe_07",
+   "scene": "astrolabe",
+   "short": false,
+   "who": "Naïa",
+   "whoId": "naia",
+   "text": "Zéphyrin avait raison."
+  },
+  {
+   "id": "carnet_01",
+   "scene": "carnet",
+   "short": false,
+   "who": "Eli",
+   "whoId": "eli",
+   "text": "« Premier cycle : tarte. Deuxième : tarte. Troisième : tarte, pas assez cuite. »"
+  },
+  {
+   "id": "carnet_02",
+   "scene": "carnet",
+   "short": false,
+   "who": "Eli",
+   "whoId": "eli",
+   "text": "« Fais-lui pas confiance. Il t’a déjà perdue cinquante-deux fois. »"
+  },
+  {
+   "id": "carnet_03",
+   "scene": "carnet",
+   "short": false,
+   "who": "Mara",
+   "whoId": "mara",
+   "text": "C’est ton écriture ?"
+  },
+  {
+   "id": "carnet_04",
+   "scene": "carnet",
+   "short": false,
+   "who": "Eli",
+   "whoId": "eli",
+   "text": "C’est l’écriture de quelqu’un qui s’appelle comme moi."
+  },
+  {
+   "id": "cycle_01",
+   "scene": "cycle",
+   "short": false,
+   "who": "Mara",
+   "whoId": "mara",
+   "text": "Combien de fois ?"
+  },
+  {
+   "id": "cycle_02",
+   "scene": "cycle",
+   "short": false,
+   "who": "L’Hôte",
+   "whoId": "orrin",
+   "text": "Cinquante-deux. À chaque fois, vous vous réveillez sur la plage. À chaque fois, vous traversez les mondes et vous rapportez presque tout. Et à chaque fois, à la dernière étape, quelque chose casse, et tout recommence sur le rivage. Je n’ai jamais compris pourquoi."
+  },
+  {
+   "id": "cycle_03",
+   "scene": "cycle",
+   "short": false,
+   "who": "Naïa",
+   "whoId": "naia",
+   "text": "Qu’est-ce qui casse ?"
+  },
+  {
+   "id": "cycle_04",
+   "scene": "cycle",
+   "short": false,
+   "who": "L’Hôte",
+   "whoId": "orrin",
+   "text": "Vous."
+  },
+  {
+   "id": "cycle_05",
+   "scene": "cycle",
+   "short": false,
+   "who": "Mara",
+   "whoId": "mara",
+   "text": "Et cette fois ?"
+  },
+  {
+   "id": "cycle_06",
+   "scene": "cycle",
+   "short": false,
+   "who": "L’Hôte",
+   "whoId": "orrin",
+   "text": "Cette fois, j’ai quelque chose que je n’ai jamais eu : une cuisinière qui sait faire à manger aux monstres."
+  },
+  {
+   "id": "vesper_01",
+   "scene": "vesper",
+   "short": false,
+   "who": "Mara",
+   "whoId": "mara",
+   "text": "Pardon. Pardon. Pardon."
+  },
+  {
+   "id": "vesper_02",
+   "scene": "vesper",
+   "short": false,
+   "who": "Mara",
+   "whoId": "mara",
+   "text": "C’est moi qui ai fait les chaînes."
+  },
+  {
+   "id": "vesper_03",
+   "scene": "vesper",
+   "short": false,
+   "who": "Eli",
+   "whoId": "eli",
+   "text": "Quelles chaînes ?"
+  },
+  {
+   "id": "vesper_04",
+   "scene": "vesper",
+   "short": false,
+   "who": "Mara",
+   "whoId": "mara",
+   "text": "Celles des Gardiens. Je suis pas Mara. Je suis ce qu’il reste de Vesper."
+  },
+  {
+   "id": "naia_perd_01",
+   "scene": "naia_perd",
+   "short": false,
+   "who": "Naïa",
+   "whoId": "naia",
+   "text": "Merci. D’habitude je mange pas chez des gens que je connais pas."
+  },
+  {
+   "id": "naia_perd_02",
+   "scene": "naia_perd",
+   "short": false,
+   "who": "Eli",
+   "whoId": "eli",
+   "text": "Goûte quand même."
+  },
+  {
+   "id": "naia_perd_03",
+   "scene": "naia_perd",
+   "short": false,
+   "who": "Naïa",
+   "whoId": "naia",
+   "text": "Ça a le goût de quelque chose."
+  },
+  {
+   "id": "naia_perd_04",
+   "scene": "naia_perd",
+   "short": false,
+   "who": "Eli",
+   "whoId": "eli",
+   "text": "Oui."
+  },
+  {
+   "id": "trahison_01",
+   "scene": "trahison",
+   "short": false,
+   "who": "Mara",
+   "whoId": "mara",
+   "text": "Cael."
+  },
+  {
+   "id": "trahison_02",
+   "scene": "trahison",
+   "short": false,
+   "who": "Célestin",
+   "whoId": "celestin",
+   "text": "Je suis désolé."
+  },
+  {
+   "id": "trahison_03",
+   "scene": "trahison",
+   "short": false,
+   "who": "Mara",
+   "whoId": "mara",
+   "text": "Tu le savais. Depuis le début."
+  },
+  {
+   "id": "trahison_04",
+   "scene": "trahison",
+   "short": false,
+   "who": "Célestin",
+   "whoId": "celestin",
+   "text": "Je le sais depuis mille ans."
+  },
+  {
+   "id": "trahison_05",
+   "scene": "trahison",
+   "short": false,
+   "who": "L’Hôte",
+   "whoId": "orrin",
+   "text": "Ma chérie. Donne-moi la Braise."
+  },
+  {
+   "id": "trahison_06",
+   "scene": "trahison",
+   "short": false,
+   "who": "L’Hôte",
+   "whoId": "orrin",
+   "text": "Ilya. Mon amour. Donne-moi la Braise. Je vais te rendre ton corps."
+  },
+  {
+   "id": "recomposition_01",
+   "scene": "recomposition",
+   "short": false,
+   "who": "L’Hôte",
+   "whoId": "orrin",
+   "text": "N’ayez pas peur. Ce que vous voyez, c’est un commencement."
+  },
+  {
+   "id": "recomposition_02",
+   "scene": "recomposition",
+   "short": false,
+   "who": "Mara",
+   "whoId": "mara",
+   "text": "C’est une fin."
+  },
+  {
+   "id": "recomposition_03",
+   "scene": "recomposition",
+   "short": false,
+   "who": "L’Hôte",
+   "whoId": "orrin",
+   "text": "C’est une recomposition. Les mondes brisés vont se recoller. Les Gardiens dormiront enfin. Et ma fille aura un corps, des cheveux qui poussent, des genoux écorchés. Elle courra dans un jardin."
+  },
+  {
+   "id": "recomposition_04",
+   "scene": "recomposition",
+   "short": false,
+   "who": "Naïa",
+   "whoId": "naia",
+   "text": "Et les créatures ? Les biches de lumière ? Les monstres qu’on a nourris ?"
+  },
+  {
+   "id": "recomposition_05",
+   "scene": "recomposition",
+   "short": false,
+   "who": "L’Hôte",
+   "whoId": "orrin",
+   "text": "Elles se dissoudront. Ce n’étaient que des souvenirs."
+  },
+  {
+   "id": "recomposition_06",
+   "scene": "recomposition",
+   "short": false,
+   "who": "Eli",
+   "whoId": "eli",
+   "text": "Moi aussi, alors ?"
+  },
+  {
+   "id": "recomposition_07",
+   "scene": "recomposition",
+   "short": false,
+   "who": "Célestin",
+   "whoId": "celestin",
+   "text": "J’ai appuyé cinquante-deux fois, Orrin. Sur le bouton rouge. À chaque cycle, quand tu étais enfin sur le point de réussir, quand Ilya commençait à s’éteindre… j’ai appuyé. J’ai remis les enfants sur la plage. Je leur ai laissé une tarte et un dessin."
+  },
+  {
+   "id": "recomposition_08",
+   "scene": "recomposition",
+   "short": false,
+   "who": "L’Hôte",
+   "whoId": "orrin",
+   "text": "Toi."
+  },
+  {
+   "id": "recomposition_09",
+   "scene": "recomposition",
+   "short": false,
+   "who": "Célestin",
+   "whoId": "celestin",
+   "text": "Toi, t’as jamais eu le courage. C’est moi qui pouvais pas la laisser partir."
+  },
+  {
+   "id": "recomposition_10",
+   "scene": "recomposition",
+   "short": false,
+   "who": "L’Hôte",
+   "whoId": "orrin",
+   "text": "Tu m’as volé mille ans."
+  },
+  {
+   "id": "recomposition_11",
+   "scene": "recomposition",
+   "short": false,
+   "who": "Célestin",
+   "whoId": "celestin",
+   "text": "Je t’ai gardé ta fille."
+  },
+  {
+   "id": "recomposition_12",
+   "scene": "recomposition",
+   "short": false,
+   "who": "L’Hôte",
+   "whoId": "orrin",
+   "text": "Tu m’as gardé un fantôme."
+  },
+  {
+   "id": "recomposition_13",
+   "scene": "recomposition",
+   "short": false,
+   "who": "Célestin",
+   "whoId": "celestin",
+   "text": "C’est pas à nous de décider. C’est à elle."
+  },
+  {
+   "id": "recomposition_14",
+   "scene": "recomposition",
+   "short": false,
+   "who": "Eli",
+   "whoId": "eli",
+   "text": "Il me faut du temps. Juste le temps d’une tarte. Retenez-les."
+  },
+  {
+   "id": "recomposition_15",
+   "scene": "recomposition",
+   "short": false,
+   "who": "Mara",
+   "whoId": "mara",
+   "text": "Tenez bon ! Eli, on les retient. Naïa !"
+  },
+  {
+   "id": "recomposition_16",
+   "scene": "recomposition",
+   "short": false,
+   "who": "Naïa",
+   "whoId": "naia",
+   "text": "Il paraît que je cours vite."
+  },
+  {
+   "id": "festin_01",
+   "scene": "festin",
+   "short": false,
+   "who": "Eli",
+   "whoId": "eli",
+   "text": "Vous avez faim ?"
+  },
+  {
+   "id": "festin_02",
+   "scene": "festin",
+   "short": false,
+   "who": "L’Hôte",
+   "whoId": "orrin",
+   "text": "Qu’est-ce que vous faites ?! Rendormez-vous ! Le monde ne tiendra pas !"
+  },
+  {
+   "id": "festin_03",
+   "scene": "festin",
+   "short": false,
+   "who": "Ardane",
+   "whoId": "ardane",
+   "text": "Il a déjà tenu assez longtemps, mon amour."
+  },
+  {
+   "id": "gouvernail_01",
+   "scene": "gouvernail",
+   "short": false,
+   "who": "Mara",
+   "whoId": "mara",
+   "text": "Ce qu’on met en premier, c’est ce qui reste."
+  },
+  {
+   "id": "ilya_01",
+   "scene": "ilya",
+   "short": false,
+   "who": "Ilya",
+   "whoId": "ilya",
+   "text": "Papa. Regarde-moi."
+  },
+  {
+   "id": "ilya_02",
+   "scene": "ilya",
+   "short": false,
+   "who": "L’Hôte",
+   "whoId": "orrin",
+   "text": "Ilya."
+  },
+  {
+   "id": "ilya_03",
+   "scene": "ilya",
+   "short": false,
+   "who": "Ilya",
+   "whoId": "ilya",
+   "text": "Je suis déjà là. Tu m’as pas vue parce que tu regardais derrière toi."
+  },
+  {
+   "id": "ilya_04",
+   "scene": "ilya",
+   "short": false,
+   "who": "L’Hôte",
+   "whoId": "orrin",
+   "text": "Je ne peux pas te perdre encore."
+  },
+  {
+   "id": "ilya_05",
+   "scene": "ilya",
+   "short": false,
+   "who": "Ilya",
+   "whoId": "ilya",
+   "text": "Tu me perds pas. Tu m’as fait pousser. Je suis une île, papa. Les îles, c’est pas fait pour qu’on les recolle. C’est fait pour dériver."
+  },
+  {
+   "id": "ilya_06",
+   "scene": "ilya",
+   "short": false,
+   "who": "Ilya",
+   "whoId": "ilya",
+   "text": "Je veux pas qu’on répare le monde. Je veux qu’il soit libre."
+  },
+  {
+   "id": "ilya_07",
+   "scene": "ilya",
+   "short": false,
+   "who": "L’Hôte",
+   "whoId": "orrin",
+   "text": "Mais alors… ça fait un deuxième monde. Une nouvelle Aurëa."
+  },
+  {
+   "id": "ilya_08",
+   "scene": "ilya",
+   "short": false,
+   "who": "Ilya",
+   "whoId": "ilya",
+   "text": "Ça en fait mille, papa. Ils ont plus besoin d’être un seul."
+  },
+  {
+   "id": "sacrifice_01",
+   "scene": "sacrifice",
+   "short": false,
+   "who": "Célestin",
+   "whoId": "celestin",
+   "text": "Il faut que ça s’arrête ici."
+  },
+  {
+   "id": "sacrifice_02",
+   "scene": "sacrifice",
+   "short": false,
+   "who": "Mara",
+   "whoId": "mara",
+   "text": "Cael…"
+  },
+  {
+   "id": "sacrifice_03",
+   "scene": "sacrifice",
+   "short": false,
+   "who": "Célestin",
+   "whoId": "celestin",
+   "text": "Vesper. Pardon pour les chaînes. Pardon pour les cycles. J’ai rien d’autre à te donner."
+  },
+  {
+   "id": "sacrifice_04",
+   "scene": "sacrifice",
+   "short": false,
+   "who": "Célestin",
+   "whoId": "celestin",
+   "text": "(un murmure, un rire) C’était donc là."
+  },
+  {
+   "id": "epilogue_hall_01",
+   "scene": "epilogue_hall",
+   "short": false,
+   "who": "L’Hôte",
+   "whoId": "orrin",
+   "text": "Comment tu veux que je t’appelle ?"
+  },
+  {
+   "id": "epilogue_hall_02",
+   "scene": "epilogue_hall",
+   "short": false,
+   "who": "Ilya",
+   "whoId": "ilya",
+   "text": "Comme tu veux. Je suis les deux."
+  },
+  {
+   "id": "epilogue_hall_03",
+   "scene": "epilogue_hall",
+   "short": false,
+   "who": "L’Hôte",
+   "whoId": "orrin",
+   "text": "Alors… Eli. J’aime bien Eli. Un nom court, ça te va bien."
+  },
+  {
+   "id": "epilogue_ponton_01",
+   "scene": "epilogue_ponton",
+   "short": false,
+   "who": "Mara",
+   "whoId": "mara",
+   "text": "Direction : où on veut."
+  },
+  {
+   "id": "epilogue_ponton_02",
+   "scene": "epilogue_ponton",
+   "short": false,
+   "who": "Naïa",
+   "whoId": "naia",
+   "text": "Je me souviens de rien. Mais je crois qu’il y avait quelqu’un. Quelqu’un que j’aimais beaucoup."
+  },
+  {
+   "id": "epilogue_ponton_03",
+   "scene": "epilogue_ponton",
+   "short": false,
+   "who": "Eli",
+   "whoId": "eli",
+   "text": "Oui."
+  },
+  {
+   "id": "epilogue_ponton_04",
+   "scene": "epilogue_ponton",
+   "short": false,
+   "who": "Naïa",
+   "whoId": "naia",
+   "text": "C’est quoi, ça ?"
+  },
+  {
+   "id": "epilogue_ponton_05",
+   "scene": "epilogue_ponton",
+   "short": false,
+   "who": "Eli",
+   "whoId": "eli",
+   "text": "Une chanson qu’on chantait."
+  },
+  {
+   "id": "epilogue_ponton_06",
+   "scene": "epilogue_ponton",
+   "short": false,
+   "who": "Naïa",
+   "whoId": "naia",
+   "text": "Alors apprends-la-moi."
+  },
+  {
+   "id": "epilogue_plage_01",
+   "scene": "epilogue_plage",
+   "short": false,
+   "who": "Eli",
+   "whoId": "eli",
+   "text": "Vous avez faim ?"
+  },
+  {
+   "id": "epilogue_plage_02",
+   "scene": "epilogue_plage",
+   "short": false,
+   "who": "Célestin",
+   "whoId": "celestin",
+   "text": "Je sais pas qui je suis."
+  },
+  {
+   "id": "epilogue_plage_03",
+   "scene": "epilogue_plage",
+   "short": false,
+   "who": "Eli",
+   "whoId": "eli",
+   "text": "C’est pas grave. On a de la tarte."
+  },
+  {
+   "id": "epilogue_plage_04",
+   "scene": "epilogue_plage",
+   "short": false,
+   "who": "Célestin",
+   "whoId": "celestin",
+   "text": "(il regarde l’aiguille, puis l’enfant) Je crois que je suis déjà passé par là."
+  },
+  {
+   "id": "epilogue_plage_05",
+   "scene": "epilogue_plage",
+   "short": false,
+   "who": "Mara",
+   "whoId": "mara",
+   "text": "Bienvenue à bord."
+  },
+  {
+   "id": "vide_01",
+   "scene": "vide",
+   "short": false,
+   "who": "Eli",
+   "whoId": "eli",
+   "text": "On croit toujours que les mondes sont faits pour être recollés. Mais y a des choses qui sont faites pour dériver."
+  },
+  {
+   "id": "postgen_01",
+   "scene": "postgen",
+   "short": false,
+   "who": "Eli",
+   "whoId": "eli",
+   "text": "Ah, te voilà ! On t’attendait. Tu as faim ?"
+  },
+  {
+   "id": "talk_mara_a_01",
+   "scene": "talk_mara_a",
+   "short": true,
+   "who": "Mara",
+   "whoId": "mara",
+   "text": "Du bois, des pierres, un four. Après, on verra."
+  },
+  {
+   "id": "talk_mara_b_01",
+   "scene": "talk_mara_b",
+   "short": true,
+   "who": "Mara",
+   "whoId": "mara",
+   "text": "Ce portail me fait peur. Et pourtant j’arrive pas à le quitter des yeux."
+  },
+  {
+   "id": "talk_mara_c_01",
+   "scene": "talk_mara_c",
+   "short": true,
+   "who": "Mara",
+   "whoId": "mara",
+   "text": "Ce que tu forges, ça dit qui tu es. Choisis bien l’ordre."
+  },
+  {
+   "id": "talk_mara_d_01",
+   "scene": "talk_mara_d",
+   "short": true,
+   "who": "Mara",
+   "whoId": "mara",
+   "text": "Il en reste. Y a toujours des chaînes quelque part."
+  },
+  {
+   "id": "talk_mara_e_01",
+   "scene": "talk_mara_e",
+   "short": true,
+   "who": "Mara",
+   "whoId": "mara",
+   "text": "Direction : où on veut. Je m’en lasse pas."
+  },
+  {
+   "id": "talk_eli_a_01",
+   "scene": "talk_eli_a",
+   "short": true,
+   "who": "Eli",
+   "whoId": "eli",
+   "text": "Je sais pas d’où elles me viennent, ces recettes. Mais elles sont bonnes, non ?"
+  },
+  {
+   "id": "talk_eli_b_01",
+   "scene": "talk_eli_b",
+   "short": true,
+   "who": "Eli",
+   "whoId": "eli",
+   "text": "Tu aimes la tarte ? Moi je crois que j’adore ça."
+  },
+  {
+   "id": "talk_eli_c_01",
+   "scene": "talk_eli_c",
+   "short": true,
+   "who": "Eli",
+   "whoId": "eli",
+   "text": "Les monstres ont faim, tu sais. C’est tout, ils ont juste faim."
+  },
+  {
+   "id": "talk_eli_d_01",
+   "scene": "talk_eli_d",
+   "short": true,
+   "who": "Eli",
+   "whoId": "eli",
+   "text": "Y a un truc qui va pas avec mes mains. Elles se souviennent de trop de choses."
+  },
+  {
+   "id": "talk_eli_e_01",
+   "scene": "talk_eli_e",
+   "short": true,
+   "who": "Eli",
+   "whoId": "eli",
+   "text": "Il reste de la tarte, si tu veux."
+  },
+  {
+   "id": "talk_celestin_a_01",
+   "scene": "talk_celestin_a",
+   "short": true,
+   "who": "Célestin",
+   "whoId": "celestin",
+   "text": "Je regarde l’horizon. Y a toujours quelque chose derrière."
+  },
+  {
+   "id": "talk_celestin_b_01",
+   "scene": "talk_celestin_b",
+   "short": true,
+   "who": "Célestin",
+   "whoId": "celestin",
+   "text": "Cette boussole me montre toujours là-bas. J’aime pas ça."
+  },
+  {
+   "id": "talk_celestin_c_01",
+   "scene": "talk_celestin_c",
+   "short": true,
+   "who": "Célestin",
+   "whoId": "celestin",
+   "text": "Fais attention à ce qu’on te promet, petit."
+  },
+  {
+   "id": "talk_celestin_d_01",
+   "scene": "talk_celestin_d",
+   "short": true,
+   "who": "Célestin",
+   "whoId": "celestin",
+   "text": "Pardon. J’aurais pas dû."
+  },
+  {
+   "id": "talk_celestin_e_01",
+   "scene": "talk_celestin_e",
+   "short": true,
+   "who": "Célestin",
+   "whoId": "celestin",
+   "text": "Je sais toujours pas qui je suis, mais l’aiguille a l’air contente."
+  },
+  {
+   "id": "talk_naia_a_01",
+   "scene": "talk_naia_a",
+   "short": true,
+   "who": "Naïa",
+   "whoId": "naia",
+   "text": "T’as vu les étoiles, cette nuit ? Y en a qui bougent."
+  },
+  {
+   "id": "talk_naia_b_01",
+   "scene": "talk_naia_b",
+   "short": true,
+   "who": "Naïa",
+   "whoId": "naia",
+   "text": "Un jour j’irai jusqu’au bout de ces portails."
+  },
+  {
+   "id": "talk_naia_c_01",
+   "scene": "talk_naia_c",
+   "short": true,
+   "who": "Naïa",
+   "whoId": "naia",
+   "text": "Je l’ai écrit sur mon bras pour pas l’oublier. Tu peux le lire ?"
+  },
+  {
+   "id": "talk_naia_d_01",
+   "scene": "talk_naia_d",
+   "short": true,
+   "who": "Naïa",
+   "whoId": "naia",
+   "text": "On se connaît, non ? Non ? Ça a pas l’air."
+  },
+  {
+   "id": "talk_naia_e_01",
+   "scene": "talk_naia_e",
+   "short": true,
+   "who": "Naïa",
+   "whoId": "naia",
+   "text": "Apprends-moi la chanson, encore une fois."
+  },
+  {
+   "id": "talk_orrin_a_01",
+   "scene": "talk_orrin_a",
+   "short": true,
+   "who": "L’Hôte",
+   "whoId": "orrin",
+   "text": "Prenez votre temps. Le Vide en a de reste."
+  },
+  {
+   "id": "talk_orrin_b_01",
+   "scene": "talk_orrin_b",
+   "short": true,
+   "who": "L’Hôte",
+   "whoId": "orrin",
+   "text": "Rapportez-moi les reliques. Je ne vous demande rien d’autre."
+  },
+  {
+   "id": "talk_orrin_c_01",
+   "scene": "talk_orrin_c",
+   "short": true,
+   "who": "L’Hôte",
+   "whoId": "orrin",
+   "text": "Soyez respectueux du monde où vous entrez. Il est à quelqu’un."
+  },
+  {
+   "id": "talk_orrin_d_01",
+   "scene": "talk_orrin_d",
+   "short": true,
+   "who": "L’Hôte",
+   "whoId": "orrin",
+   "text": "Encore deux reliques, et nous rentrons tous chez nous."
+  },
+  {
+   "id": "talk_orrin_e_01",
+   "scene": "talk_orrin_e",
+   "short": true,
+   "who": "L’Hôte",
+   "whoId": "orrin",
+   "text": "Je dors, enfin. Ne me réveillez pas pour rien."
+  }
+ ],
+ "town": [
+  {
+   "id": "ville_odile_hi_01",
+   "who": "Odile Brisemer",
+   "role": "Maire",
+   "when": "Salutation",
+   "text": "Ah, te voilà ! Alors, ça se passe bien, ici ? Si tu as besoin de quelque chose, c’est moi qu’il faut embêter."
+  },
+  {
+   "id": "ville_odile_hi_02",
+   "who": "Odile Brisemer",
+   "role": "Maire",
+   "when": "Salutation",
+   "text": "Bonjour bonjour ! Regarde-moi cette place, on l’a pavée l’an dernier. Enfin, on est encore en train de la payer, mais bon."
+  },
+  {
+   "id": "ville_odile_hi_03",
+   "who": "Odile Brisemer",
+   "role": "Maire",
+   "when": "Salutation",
+   "text": "Dis-moi, tu as mangé ? Non ? Va voir Pétronille, elle t’en collera une assiette de force."
+  },
+  {
+   "id": "ville_odile_hi_04",
+   "who": "Odile Brisemer",
+   "role": "Maire",
+   "when": "Salutation",
+   "text": "Une ville, ça tient pas tout seul, tu sais. Ça tient parce que tout le monde donne un coup de main."
+  },
+  {
+   "id": "ville_odile_hi_05",
+   "who": "Odile Brisemer",
+   "role": "Maire",
+   "when": "Salutation",
+   "text": "Les marchands rangent leurs étals le soir, et les roulottes dorment au bout de la grand-rue. C’est la règle. Je l’ai inventée, mais c’est la règle."
+  },
+  {
+   "id": "ville_odile_act_01",
+   "who": "Odile Brisemer",
+   "role": "Maire",
+   "when": "Pendant son activité",
+   "text": "(Elle tient un dossier à l’envers.) Chut, je réfléchis à l’avenir de la ville. Enfin, à celui de la fontaine. C’est déjà beaucoup."
+  },
+  {
+   "id": "ville_odile_act_02",
+   "who": "Odile Brisemer",
+   "role": "Maire",
+   "when": "Pendant son activité",
+   "text": "Si tu me vois assise, c’est que je travaille. Si tu me vois debout, c’est que je travaille aussi, mais plus vite."
+  },
+  {
+   "id": "ville_odile_act_03",
+   "who": "Odile Brisemer",
+   "role": "Maire",
+   "when": "Pendant son activité",
+   "text": "Je fais ma tournée : la forge, la cuisine, la bibliothèque. Une maire qui ne se montre pas, c’est une maire qu’on oublie."
+  },
+  {
+   "id": "ville_odile_ask_01",
+   "who": "Odile Brisemer",
+   "role": "Maire",
+   "when": "Demande du jour",
+   "text": "Je voudrais repaver la rue des Artisans, mais il me manque des pierres. Tu pourrais m’en trouver douze ?"
+  },
+  {
+   "id": "ville_odile_ask_02",
+   "who": "Odile Brisemer",
+   "role": "Maire",
+   "when": "Demande du jour",
+   "text": "Les bancs de la place sont complètement bancals. Dix planches, ça nous arrangerait."
+  },
+  {
+   "id": "ville_odile_ask_03",
+   "who": "Odile Brisemer",
+   "role": "Maire",
+   "when": "Demande du jour",
+   "text": "L’hiver arrive, et le poêle de la mairie fume plus qu’il ne chauffe. Quinze bûches, ce serait chouette."
+  },
+  {
+   "id": "ville_odile_ask_04",
+   "who": "Odile Brisemer",
+   "role": "Maire",
+   "when": "Demande du jour",
+   "text": "Le Grand Pont a des cordes qui lâchent, c’est pas très rassurant. Il m’en faut quatre, des bonnes."
+  },
+  {
+   "id": "ville_odile_thx_01",
+   "who": "Odile Brisemer",
+   "role": "Maire",
+   "when": "Remerciement",
+   "text": "Oh, c’est exactement ce qu’il me fallait ! Tu me sauves la mise, vraiment."
+  },
+  {
+   "id": "ville_odile_thx_02",
+   "who": "Odile Brisemer",
+   "role": "Maire",
+   "when": "Remerciement",
+   "text": "Parfait ! Je savais que je pouvais compter sur toi. Tiens, c’est pour te remercier."
+  },
+  {
+   "id": "ville_odile_thx_03",
+   "who": "Odile Brisemer",
+   "role": "Maire",
+   "when": "Remerciement",
+   "text": "Ça, c’est du travail propre. Merci, hein. Je le note dans mon carnet… celui des gens bien."
+  },
+  {
+   "id": "ville_odile_again_01",
+   "who": "Odile Brisemer",
+   "role": "Maire",
+   "when": "Déjà fait aujourd’hui",
+   "text": "Encore toi ! Non non, c’est bon, j’ai plus besoin de rien pour aujourd’hui. Reviens demain, j’aurai trouvé un truc."
+  },
+  {
+   "id": "ville_odile_again_02",
+   "who": "Odile Brisemer",
+   "role": "Maire",
+   "when": "Déjà fait aujourd’hui",
+   "text": "Tu m’as déjà bien aidée aujourd’hui. Va profiter un peu, la fontaine est belle à cette heure-ci."
+  },
+  {
+   "id": "ville_odile_bark_01",
+   "who": "Odile Brisemer",
+   "role": "Maire",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Qui a encore laissé une chèvre sur le pont ?"
+  },
+  {
+   "id": "ville_odile_bark_02",
+   "who": "Odile Brisemer",
+   "role": "Maire",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Il faudrait vraiment que je fasse repeindre cette mairie."
+  },
+  {
+   "id": "ville_odile_bark_03",
+   "who": "Odile Brisemer",
+   "role": "Maire",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Un budget, un budget… on n’en a jamais, de budget, ici."
+  },
+  {
+   "id": "ville_odile_bark_04",
+   "who": "Odile Brisemer",
+   "role": "Maire",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Tout le monde est là ? Bon. Alors tout va bien."
+  },
+  {
+   "id": "ville_odile_night_01",
+   "who": "Odile Brisemer",
+   "role": "Maire",
+   "when": "Derrière la porte, la nuit",
+   "text": "Hmm ? Qui c’est ? Il est tard, reviens demain, je dors !"
+  },
+  {
+   "id": "ville_odile_night_02",
+   "who": "Odile Brisemer",
+   "role": "Maire",
+   "when": "Derrière la porte, la nuit",
+   "text": "Pas maintenant, la mairie est fermée… Oui, même pour toi."
+  },
+  {
+   "id": "ville_tobias_hi_01",
+   "who": "Tobias Quillet",
+   "role": "Colporteur",
+   "when": "Salutation",
+   "text": "Psst. Approche. Non, je vends rien… enfin, pas là, pas maintenant. Mais je peux échanger, si t’as de quoi."
+  },
+  {
+   "id": "ville_tobias_hi_02",
+   "who": "Tobias Quillet",
+   "role": "Colporteur",
+   "when": "Salutation",
+   "text": "Tu sais combien vaut un coquillage, toi ? Moi non plus. C’est ça qui est beau."
+  },
+  {
+   "id": "ville_tobias_hi_03",
+   "who": "Tobias Quillet",
+   "role": "Colporteur",
+   "when": "Salutation",
+   "text": "J’ai croisé un marchand à six bras, une fois. Un cauchemar pour la compta, je te jure."
+  },
+  {
+   "id": "ville_tobias_hi_04",
+   "who": "Tobias Quillet",
+   "role": "Colporteur",
+   "when": "Salutation",
+   "text": "Les dimensions, au fond, c’est juste du commerce avec un meilleur éclairage."
+  },
+  {
+   "id": "ville_tobias_hi_05",
+   "who": "Tobias Quillet",
+   "role": "Colporteur",
+   "when": "Salutation",
+   "text": "Tu as la tête de quelqu’un qui cherche une bonne affaire. Ou une bonne histoire. Je fais les deux."
+  },
+  {
+   "id": "ville_tobias_act_01",
+   "who": "Tobias Quillet",
+   "role": "Colporteur",
+   "when": "Pendant son activité",
+   "text": "Je réfléchis à mon prochain stock. Non, à mon prochain mensonge. Non, à mon prochain stock, c’est bien ça."
+  },
+  {
+   "id": "ville_tobias_act_02",
+   "who": "Tobias Quillet",
+   "role": "Colporteur",
+   "when": "Pendant son activité",
+   "text": "Chaque banc de cette ville m’a déjà entendu marchander. Aucun ne m’a jamais fait de rabais."
+  },
+  {
+   "id": "ville_tobias_act_03",
+   "who": "Tobias Quillet",
+   "role": "Colporteur",
+   "when": "Pendant son activité",
+   "text": "Je flâne, je flâne, mais j’ai l’œil. Un bon colporteur ne dort jamais vraiment."
+  },
+  {
+   "id": "ville_tobias_ask_01",
+   "who": "Tobias Quillet",
+   "role": "Colporteur",
+   "when": "Demande du jour",
+   "text": "Des coquillages, il m’en faudrait six. Je fais des colliers, ça part comme des petits pains."
+  },
+  {
+   "id": "ville_tobias_ask_02",
+   "who": "Tobias Quillet",
+   "role": "Colporteur",
+   "when": "Demande du jour",
+   "text": "Si tu me rapportes trois lingots de cuivre, je te trouve un petit quelque chose. Un truc brillant, promis."
+  },
+  {
+   "id": "ville_tobias_ask_03",
+   "who": "Tobias Quillet",
+   "role": "Colporteur",
+   "when": "Demande du jour",
+   "text": "Deux cristaux lunaires pour ma vitrine. Ils brillent trop bien, les clients ne regardent plus que ça."
+  },
+  {
+   "id": "ville_tobias_ask_04",
+   "who": "Tobias Quillet",
+   "role": "Colporteur",
+   "when": "Demande du jour",
+   "text": "Cinq champignons. Ne pose pas de questions, c’est pour un pari que j’ai fait avec Gaspard."
+  },
+  {
+   "id": "ville_tobias_thx_01",
+   "who": "Tobias Quillet",
+   "role": "Colporteur",
+   "when": "Remerciement",
+   "text": "Ha ! Très bon ! Tu as l’œil, toi. Voilà ta part, mais ne dis à personne que j’ai été généreux."
+  },
+  {
+   "id": "ville_tobias_thx_02",
+   "who": "Tobias Quillet",
+   "role": "Colporteur",
+   "when": "Remerciement",
+   "text": "Magnifique. Je te dois une faveur. Disons… une petite. Tiens."
+  },
+  {
+   "id": "ville_tobias_thx_03",
+   "who": "Tobias Quillet",
+   "role": "Colporteur",
+   "when": "Remerciement",
+   "text": "Marché conclu ! On se serre la main ? Non ? Bon, tant pis. Tiens, voilà."
+  },
+  {
+   "id": "ville_tobias_again_01",
+   "who": "Tobias Quillet",
+   "role": "Colporteur",
+   "when": "Déjà fait aujourd’hui",
+   "text": "On a déjà fait affaire aujourd’hui, mon ami. Je suis un honnête homme, je ne facture pas deux fois."
+  },
+  {
+   "id": "ville_tobias_again_02",
+   "who": "Tobias Quillet",
+   "role": "Colporteur",
+   "when": "Déjà fait aujourd’hui",
+   "text": "Rien de neuf pour toi, repasse demain. Les bonnes affaires, ça se mérite."
+  },
+  {
+   "id": "ville_tobias_bark_01",
+   "who": "Tobias Quillet",
+   "role": "Colporteur",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Mesdames et messieurs, approchez, c’est presque gratuit !"
+  },
+  {
+   "id": "ville_tobias_bark_02",
+   "who": "Tobias Quillet",
+   "role": "Colporteur",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Un coquillage contre un secret. Qui dit mieux ?"
+  },
+  {
+   "id": "ville_tobias_bark_03",
+   "who": "Tobias Quillet",
+   "role": "Colporteur",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Je suis pas un voleur, je suis un… redistributeur."
+  },
+  {
+   "id": "ville_tobias_bark_04",
+   "who": "Tobias Quillet",
+   "role": "Colporteur",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Chut, ne regardez pas mon sac."
+  },
+  {
+   "id": "ville_tobias_night_01",
+   "who": "Tobias Quillet",
+   "role": "Colporteur",
+   "when": "Derrière la porte, la nuit",
+   "text": "Chhht ! Quoi ? Qui frappe à cette heure ? Les affaires reprennent à l’aube."
+  },
+  {
+   "id": "ville_tobias_night_02",
+   "who": "Tobias Quillet",
+   "role": "Colporteur",
+   "when": "Derrière la porte, la nuit",
+   "text": "Il est tard… Reviens quand le soleil est levé, le commerce dort aussi."
+  },
+  {
+   "id": "ville_brunhild_hi_01",
+   "who": "Brunhild Hautecloche",
+   "role": "Forgeronne",
+   "when": "Salutation",
+   "text": "Mh. Quoi ? Ah, tu viens voir l’enclume. Elle est de bonne humeur aujourd’hui, écoute comme elle chante."
+  },
+  {
+   "id": "ville_brunhild_hi_02",
+   "who": "Brunhild Hautecloche",
+   "role": "Forgeronne",
+   "when": "Salutation",
+   "text": "Un bon manche, un bon métal, et après c’est une question de feeling. Le reste, c’est du blabla."
+  },
+  {
+   "id": "ville_brunhild_hi_03",
+   "who": "Brunhild Hautecloche",
+   "role": "Forgeronne",
+   "when": "Salutation",
+   "text": "Si tu forges une arme avec trois couleurs différentes, viens me la montrer. J’aime bien voir ce que les gens osent."
+  },
+  {
+   "id": "ville_brunhild_hi_04",
+   "who": "Brunhild Hautecloche",
+   "role": "Forgeronne",
+   "when": "Salutation",
+   "text": "Fais gaffe, ça chauffe par ici. Non, pas là, là !"
+  },
+  {
+   "id": "ville_brunhild_hi_05",
+   "who": "Brunhild Hautecloche",
+   "role": "Forgeronne",
+   "when": "Salutation",
+   "text": "Je parle pas beaucoup, c’est vrai. Mais je t’écoute. Vas-y."
+  },
+  {
+   "id": "ville_brunhild_act_01",
+   "who": "Brunhild Hautecloche",
+   "role": "Forgeronne",
+   "when": "Pendant son activité",
+   "text": "Attends, attends… Là. Encore un coup, et c’est parfait. Ne bouge pas, ça vole des étincelles."
+  },
+  {
+   "id": "ville_brunhild_act_02",
+   "who": "Brunhild Hautecloche",
+   "role": "Forgeronne",
+   "when": "Pendant son activité",
+   "text": "Frapper à chaud, c’est tout l’art. Frapper à froid, c’est juste du bruit. Regarde-moi ça, tu entends la différence ?"
+  },
+  {
+   "id": "ville_brunhild_act_03",
+   "who": "Brunhild Hautecloche",
+   "role": "Forgeronne",
+   "when": "Pendant son activité",
+   "text": "Si le métal rougit comme ça, c’est qu’il est content. Quand il blanchit, c’est qu’il faut que je me méfie."
+  },
+  {
+   "id": "ville_brunhild_ask_01",
+   "who": "Brunhild Hautecloche",
+   "role": "Forgeronne",
+   "when": "Demande du jour",
+   "text": "Il me manque quatre lingots de cuivre pour terminer une commande. Tu peux m’aider ?"
+  },
+  {
+   "id": "ville_brunhild_ask_02",
+   "who": "Brunhild Hautecloche",
+   "role": "Forgeronne",
+   "when": "Demande du jour",
+   "text": "Trois lingots de fer. Je termine une grille pour le port, et là je suis à sec."
+  },
+  {
+   "id": "ville_brunhild_ask_03",
+   "who": "Brunhild Hautecloche",
+   "role": "Forgeronne",
+   "when": "Demande du jour",
+   "text": "Mon feu a faim. Six charbons, et il retrouve le sourire."
+  },
+  {
+   "id": "ville_brunhild_ask_04",
+   "who": "Brunhild Hautecloche",
+   "role": "Forgeronne",
+   "when": "Demande du jour",
+   "text": "Ma meule est usée. Dix pierres, des bonnes, pas des cailloux."
+  },
+  {
+   "id": "ville_brunhild_thx_01",
+   "who": "Brunhild Hautecloche",
+   "role": "Forgeronne",
+   "when": "Remerciement",
+   "text": "Nickel. Ça fera très bien l’affaire. Prends ça, tu l’as gagné."
+  },
+  {
+   "id": "ville_brunhild_thx_02",
+   "who": "Brunhild Hautecloche",
+   "role": "Forgeronne",
+   "when": "Remerciement",
+   "text": "Beau boulot. Je te dois une faveur. Voilà de quoi payer."
+  },
+  {
+   "id": "ville_brunhild_thx_03",
+   "who": "Brunhild Hautecloche",
+   "role": "Forgeronne",
+   "when": "Remerciement",
+   "text": "Voilà qui me sauve la journée. Merci, hein."
+  },
+  {
+   "id": "ville_brunhild_again_01",
+   "who": "Brunhild Hautecloche",
+   "role": "Forgeronne",
+   "when": "Déjà fait aujourd’hui",
+   "text": "J’ai assez de matériel pour aujourd’hui, merci. Repasse demain."
+  },
+  {
+   "id": "ville_brunhild_again_02",
+   "who": "Brunhild Hautecloche",
+   "role": "Forgeronne",
+   "when": "Déjà fait aujourd’hui",
+   "text": "On a déjà causé affaires aujourd’hui. Mon marteau a besoin de calme."
+  },
+  {
+   "id": "ville_brunhild_buy_01",
+   "who": "Brunhild Hautecloche",
+   "role": "Forgeronne",
+   "when": "Après un échange",
+   "text": "Ça roule. Fais-en bon usage."
+  },
+  {
+   "id": "ville_brunhild_buy_02",
+   "who": "Brunhild Hautecloche",
+   "role": "Forgeronne",
+   "when": "Après un échange",
+   "text": "Le métal, c’est comme les gens : faut savoir le chauffer au bon moment."
+  },
+  {
+   "id": "ville_brunhild_buy_03",
+   "who": "Brunhild Hautecloche",
+   "role": "Forgeronne",
+   "when": "Après un échange",
+   "text": "Reviens quand t’en as besoin. Mais ménage ta pioche, hein."
+  },
+  {
+   "id": "ville_brunhild_bark_01",
+   "who": "Brunhild Hautecloche",
+   "role": "Forgeronne",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Cling, cling, cling… Elle est belle, celle-là."
+  },
+  {
+   "id": "ville_brunhild_bark_02",
+   "who": "Brunhild Hautecloche",
+   "role": "Forgeronne",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Qui a touché à mes tenailles ?"
+  },
+  {
+   "id": "ville_brunhild_bark_03",
+   "who": "Brunhild Hautecloche",
+   "role": "Forgeronne",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Encore trop de fumée. Bah."
+  },
+  {
+   "id": "ville_brunhild_bark_04",
+   "who": "Brunhild Hautecloche",
+   "role": "Forgeronne",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Pas mal du tout. Pas mal du tout."
+  },
+  {
+   "id": "ville_brunhild_night_01",
+   "who": "Brunhild Hautecloche",
+   "role": "Forgeronne",
+   "when": "Derrière la porte, la nuit",
+   "text": "Hein ? Quoi ? … Reviens demain. La forge dort, moi aussi."
+  },
+  {
+   "id": "ville_brunhild_night_02",
+   "who": "Brunhild Hautecloche",
+   "role": "Forgeronne",
+   "when": "Derrière la porte, la nuit",
+   "text": "Va-t’en, je ronfle. Pardon, je réfléchis. À l’horizontale."
+  },
+  {
+   "id": "ville_petronille_hi_01",
+   "who": "Mamie Pétronille",
+   "role": "Cuisinière",
+   "when": "Salutation",
+   "text": "Tu as mangé, mon chou ? Non ? Viens, assieds-toi. Enfin… reste debout, mais écoute-moi quand même."
+  },
+  {
+   "id": "ville_petronille_hi_02",
+   "who": "Mamie Pétronille",
+   "role": "Cuisinière",
+   "when": "Salutation",
+   "text": "Un plat qui a un nom a toujours meilleur goût. Je sais pas pourquoi, mais c’est comme ça."
+  },
+  {
+   "id": "ville_petronille_hi_03",
+   "who": "Mamie Pétronille",
+   "role": "Cuisinière",
+   "when": "Salutation",
+   "text": "La cuisine, c’est de la chimie avec un peu de cœur. Et beaucoup de beurre."
+  },
+  {
+   "id": "ville_petronille_hi_04",
+   "who": "Mamie Pétronille",
+   "role": "Cuisinière",
+   "when": "Salutation",
+   "text": "Tu es trop maigre. Ou alors c’est moi qui rétrécis. Dans les deux cas : mange."
+  },
+  {
+   "id": "ville_petronille_hi_05",
+   "who": "Mamie Pétronille",
+   "role": "Cuisinière",
+   "when": "Salutation",
+   "text": "Hier j’ai raté ma soupe. J’ai dit que c’était voulu. Personne n’a rien dit, c’est bon signe."
+  },
+  {
+   "id": "ville_petronille_act_01",
+   "who": "Mamie Pétronille",
+   "role": "Cuisinière",
+   "when": "Pendant son activité",
+   "text": "Goûte-moi ça ! Non, trop chaud, souffle d’abord. Voilà. Alors ? Dis la vérité, mais gentiment."
+  },
+  {
+   "id": "ville_petronille_act_02",
+   "who": "Mamie Pétronille",
+   "role": "Cuisinière",
+   "when": "Pendant son activité",
+   "text": "Cinquante ans que je tourne la même cuillère. Elle connaît mes secrets, celle-là. Elle ne les dira à personne."
+  },
+  {
+   "id": "ville_petronille_act_03",
+   "who": "Mamie Pétronille",
+   "role": "Cuisinière",
+   "when": "Pendant son activité",
+   "text": "Une soupe, ça ne se brusque pas. Ça mijote, comme les bonnes rancunes et les grandes amitiés."
+  },
+  {
+   "id": "ville_petronille_ask_01",
+   "who": "Mamie Pétronille",
+   "role": "Cuisinière",
+   "when": "Demande du jour",
+   "text": "Huit baies pour ma confiture du jour. Tu en trouves des belles, hein, pas des flétries."
+  },
+  {
+   "id": "ville_petronille_ask_02",
+   "who": "Mamie Pétronille",
+   "role": "Cuisinière",
+   "when": "Demande du jour",
+   "text": "Quatre champignons pour une soupe à réveiller les morts. Enfin, les endormis."
+  },
+  {
+   "id": "ville_petronille_ask_03",
+   "who": "Mamie Pétronille",
+   "role": "Cuisinière",
+   "when": "Demande du jour",
+   "text": "Deux morceaux de viande, pour le ragoût de la place. Tout le monde en mange, alors faut que ça tienne."
+  },
+  {
+   "id": "ville_petronille_ask_04",
+   "who": "Mamie Pétronille",
+   "role": "Cuisinière",
+   "when": "Demande du jour",
+   "text": "Trois fleurs jaunes pour décorer la table de la fête. Les pissenlits, ça ira très bien."
+  },
+  {
+   "id": "ville_petronille_thx_01",
+   "who": "Mamie Pétronille",
+   "role": "Cuisinière",
+   "when": "Remerciement",
+   "text": "Oh, merci, mon chou ! Tu es un amour. Tiens, prends ça, c’est pour toi."
+  },
+  {
+   "id": "ville_petronille_thx_02",
+   "who": "Mamie Pétronille",
+   "role": "Cuisinière",
+   "when": "Remerciement",
+   "text": "Voilà qui va faire une belle soupe. Tu en auras une assiette, c’est promis."
+  },
+  {
+   "id": "ville_petronille_thx_03",
+   "who": "Mamie Pétronille",
+   "role": "Cuisinière",
+   "when": "Remerciement",
+   "text": "Tu as bon cœur, toi. Ça se voit tout de suite. Allez, voilà de quoi te remercier."
+  },
+  {
+   "id": "ville_petronille_again_01",
+   "who": "Mamie Pétronille",
+   "role": "Cuisinière",
+   "when": "Déjà fait aujourd’hui",
+   "text": "Reviens demain, mon petit, aujourd’hui la marmite est pleine. Tu as bien aidé."
+  },
+  {
+   "id": "ville_petronille_again_02",
+   "who": "Mamie Pétronille",
+   "role": "Cuisinière",
+   "when": "Déjà fait aujourd’hui",
+   "text": "Tu as déjà tout apporté ! File vite, avant que je te redonne à manger."
+  },
+  {
+   "id": "ville_petronille_bark_01",
+   "who": "Mamie Pétronille",
+   "role": "Cuisinière",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Hmm, ça sent bon par ici…"
+  },
+  {
+   "id": "ville_petronille_bark_02",
+   "who": "Mamie Pétronille",
+   "role": "Cuisinière",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Un peu de sel… une pincée de poivre… et beaucoup de patience."
+  },
+  {
+   "id": "ville_petronille_bark_03",
+   "who": "Mamie Pétronille",
+   "role": "Cuisinière",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Qui veut goûter ? Personne ? Pfff."
+  },
+  {
+   "id": "ville_petronille_bark_04",
+   "who": "Mamie Pétronille",
+   "role": "Cuisinière",
+   "when": "Phrase spontanée (bulle)",
+   "text": "C’est la recette de ma grand-mère ! Enfin, de ma grand-mère à moi. Pas de la tienne."
+  },
+  {
+   "id": "ville_petronille_night_01",
+   "who": "Mamie Pétronille",
+   "role": "Cuisinière",
+   "when": "Derrière la porte, la nuit",
+   "text": "Qui frappe ? À cette heure ! Allez, rentrez vous coucher, on mangera demain."
+  },
+  {
+   "id": "ville_petronille_night_02",
+   "who": "Mamie Pétronille",
+   "role": "Cuisinière",
+   "when": "Derrière la porte, la nuit",
+   "text": "Chut ! Je viens de m’endormir sur mon tricot. Revenez demain."
+  },
+  {
+   "id": "ville_gaspard_hi_01",
+   "who": "Gaspard Vasebleue",
+   "role": "Pêcheur",
+   "when": "Salutation",
+   "text": "Rien ne mord aujourd’hui. Hier non plus, d’ailleurs. Ça commence à faire long."
+  },
+  {
+   "id": "ville_gaspard_hi_02",
+   "who": "Gaspard Vasebleue",
+   "role": "Pêcheur",
+   "when": "Salutation",
+   "text": "Les îles, elles bougent, tu sais. Je les ai comptées trois fois ce matin, jamais le même nombre."
+  },
+  {
+   "id": "ville_gaspard_hi_03",
+   "who": "Gaspard Vasebleue",
+   "role": "Pêcheur",
+   "when": "Salutation",
+   "text": "Une nuit, j’ai vu la lune se baigner. Je lui ai dit bonsoir. Elle a pas répondu. Impolie."
+  },
+  {
+   "id": "ville_gaspard_hi_04",
+   "who": "Gaspard Vasebleue",
+   "role": "Pêcheur",
+   "when": "Salutation",
+   "text": "Pipo croit que je pêche pour nourrir la ville. Je pêche surtout pour avoir la paix."
+  },
+  {
+   "id": "ville_gaspard_hi_05",
+   "who": "Gaspard Vasebleue",
+   "role": "Pêcheur",
+   "when": "Salutation",
+   "text": "Chut, tu vas faire peur aux poissons. Non, je plaisante, ils s’en fichent."
+  },
+  {
+   "id": "ville_gaspard_act_01",
+   "who": "Gaspard Vasebleue",
+   "role": "Pêcheur",
+   "when": "Pendant son activité",
+   "text": "Chhht ! Plus bas. Je crois qu’il y a quelque chose, là-dessous. Ou alors c’est une algue. Ou mon pied."
+  },
+  {
+   "id": "ville_gaspard_act_02",
+   "who": "Gaspard Vasebleue",
+   "role": "Pêcheur",
+   "when": "Pendant son activité",
+   "text": "Pêcher, c’est apprendre à ne rien faire avec beaucoup de sérieux. Je suis très sérieux."
+  },
+  {
+   "id": "ville_gaspard_act_03",
+   "who": "Gaspard Vasebleue",
+   "role": "Pêcheur",
+   "when": "Pendant son activité",
+   "text": "Mon bouchon bouge ! Non. Le vent. Le vent bouge mon bouchon. Je vais le noter dans le cahier."
+  },
+  {
+   "id": "ville_gaspard_ask_01",
+   "who": "Gaspard Vasebleue",
+   "role": "Pêcheur",
+   "when": "Demande du jour",
+   "text": "Cinq coquillages pour mes appâts. Ne ris pas, ça marche, je te le jure."
+  },
+  {
+   "id": "ville_gaspard_ask_02",
+   "who": "Gaspard Vasebleue",
+   "role": "Pêcheur",
+   "when": "Demande du jour",
+   "text": "Mon filet est en lambeaux. Douze fibres, ça me remettrait d’aplomb."
+  },
+  {
+   "id": "ville_gaspard_ask_03",
+   "who": "Gaspard Vasebleue",
+   "role": "Pêcheur",
+   "when": "Demande du jour",
+   "text": "Huit bûches pour réparer mon ponton. Il commence à pencher méchamment."
+  },
+  {
+   "id": "ville_gaspard_ask_04",
+   "who": "Gaspard Vasebleue",
+   "role": "Pêcheur",
+   "when": "Demande du jour",
+   "text": "Dix bâtons. Des cannes, des cannes, encore des cannes. Pipo me les casse toutes."
+  },
+  {
+   "id": "ville_gaspard_thx_01",
+   "who": "Gaspard Vasebleue",
+   "role": "Pêcheur",
+   "when": "Remerciement",
+   "text": "Ah, voilà. Ça va me servir, ça. Merci. Tiens."
+  },
+  {
+   "id": "ville_gaspard_thx_02",
+   "who": "Gaspard Vasebleue",
+   "role": "Pêcheur",
+   "when": "Remerciement",
+   "text": "Pas mal. Pas mal du tout. Tu sais choisir, toi."
+  },
+  {
+   "id": "ville_gaspard_thx_03",
+   "who": "Gaspard Vasebleue",
+   "role": "Pêcheur",
+   "when": "Remerciement",
+   "text": "Je dirais pas non à d’autres comme ça. Allez, voilà ce que je te dois."
+  },
+  {
+   "id": "ville_gaspard_again_01",
+   "who": "Gaspard Vasebleue",
+   "role": "Pêcheur",
+   "when": "Déjà fait aujourd’hui",
+   "text": "Merci pour tout à l’heure. Ça mord toujours pas, mais au moins j’ai du matériel."
+  },
+  {
+   "id": "ville_gaspard_again_02",
+   "who": "Gaspard Vasebleue",
+   "role": "Pêcheur",
+   "when": "Déjà fait aujourd’hui",
+   "text": "J’ai déjà ce qu’il me faut pour aujourd’hui. Reviens demain, je serai encore là. Je suis toujours là."
+  },
+  {
+   "id": "ville_gaspard_bark_01",
+   "who": "Gaspard Vasebleue",
+   "role": "Pêcheur",
+   "when": "Phrase spontanée (bulle)",
+   "text": "…Mmh. Peut-être. Non."
+  },
+  {
+   "id": "ville_gaspard_bark_02",
+   "who": "Gaspard Vasebleue",
+   "role": "Pêcheur",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Pipo ! Pas dans l’eau !"
+  },
+  {
+   "id": "ville_gaspard_bark_03",
+   "who": "Gaspard Vasebleue",
+   "role": "Pêcheur",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Un poisson, un seul, c’est tout ce que je demande."
+  },
+  {
+   "id": "ville_gaspard_bark_04",
+   "who": "Gaspard Vasebleue",
+   "role": "Pêcheur",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Il fait beau. C’est suspect."
+  },
+  {
+   "id": "ville_gaspard_night_01",
+   "who": "Gaspard Vasebleue",
+   "role": "Pêcheur",
+   "when": "Derrière la porte, la nuit",
+   "text": "Quoi… ? Qui… ? Rendors-toi. Moi je vais le faire."
+  },
+  {
+   "id": "ville_gaspard_night_02",
+   "who": "Gaspard Vasebleue",
+   "role": "Pêcheur",
+   "when": "Derrière la porte, la nuit",
+   "text": "Mmm… demain. Les poissons dorment aussi, de toute façon."
+  },
+  {
+   "id": "ville_lysandre_hi_01",
+   "who": "Lysandre Pervenche",
+   "role": "Botaniste",
+   "when": "Salutation",
+   "text": "Oh, bonjour… tu es arrivé pendant que je leur parlais. Non, rien, c’est juste qu’elles ont des choses à dire."
+  },
+  {
+   "id": "ville_lysandre_hi_02",
+   "who": "Lysandre Pervenche",
+   "role": "Botaniste",
+   "when": "Salutation",
+   "text": "Tu as trouvé des fleurs de couleur, toi ? Moi jamais assez. C’est dingue, la quantité de nuances."
+  },
+  {
+   "id": "ville_lysandre_hi_03",
+   "who": "Lysandre Pervenche",
+   "role": "Botaniste",
+   "when": "Salutation",
+   "text": "Écoute… là. Tu entends ? Les pétales qui bougent. C’est une conversation."
+  },
+  {
+   "id": "ville_lysandre_hi_04",
+   "who": "Lysandre Pervenche",
+   "role": "Botaniste",
+   "when": "Salutation",
+   "text": "Je suis sûr que les fleurs préfèrent certains jours. J’ai pas de preuve, mais j’ai une intuition."
+  },
+  {
+   "id": "ville_lysandre_hi_05",
+   "who": "Lysandre Pervenche",
+   "role": "Botaniste",
+   "when": "Salutation",
+   "text": "Désolé, je suis un peu dans la lune. Ça m’arrive quand je compte les étamines."
+  },
+  {
+   "id": "ville_lysandre_act_01",
+   "who": "Lysandre Pervenche",
+   "role": "Botaniste",
+   "when": "Pendant son activité",
+   "text": "Doucement, doucement… voilà. Elle n’aime pas qu’on la presse, celle-là. Ni les autres, d’ailleurs."
+  },
+  {
+   "id": "ville_lysandre_act_02",
+   "who": "Lysandre Pervenche",
+   "role": "Botaniste",
+   "when": "Pendant son activité",
+   "text": "Regarde de près : la terre est vivante. Chaque motte, c’est une petite ville avec ses habitants."
+  },
+  {
+   "id": "ville_lysandre_act_03",
+   "who": "Lysandre Pervenche",
+   "role": "Botaniste",
+   "when": "Pendant son activité",
+   "text": "J’arrose ici, je désherbe là. Les fleurs ne disent jamais merci, mais elles le pensent très fort."
+  },
+  {
+   "id": "ville_lysandre_ask_01",
+   "who": "Lysandre Pervenche",
+   "role": "Botaniste",
+   "when": "Demande du jour",
+   "text": "Quatre coquelicots pour mon herbier. Des rouges, surtout, les autres j’en ai trop."
+  },
+  {
+   "id": "ville_lysandre_ask_02",
+   "who": "Lysandre Pervenche",
+   "role": "Botaniste",
+   "when": "Demande du jour",
+   "text": "Quatre bleuets. On dit que ça porte chance. Je sais pas si c’est vrai, mais j’aime bien l’idée."
+  },
+  {
+   "id": "ville_lysandre_ask_03",
+   "who": "Lysandre Pervenche",
+   "role": "Botaniste",
+   "when": "Demande du jour",
+   "text": "Six pétales de cerisier pour mon thé du soir. Il paraît que ça apaise."
+  },
+  {
+   "id": "ville_lysandre_ask_04",
+   "who": "Lysandre Pervenche",
+   "role": "Botaniste",
+   "when": "Demande du jour",
+   "text": "Cinq pommes de pin. Ça sent l’hiver et c’est parfait pour mes séchoirs."
+  },
+  {
+   "id": "ville_lysandre_thx_01",
+   "who": "Lysandre Pervenche",
+   "role": "Botaniste",
+   "when": "Remerciement",
+   "text": "Oh, mais elles sont magnifiques ! Elles vont adorer l’herbier. Tiens, pour toi."
+  },
+  {
+   "id": "ville_lysandre_thx_02",
+   "who": "Lysandre Pervenche",
+   "role": "Botaniste",
+   "when": "Remerciement",
+   "text": "Exactement les bonnes ! Merci, vraiment. Voilà de quoi te remercier."
+  },
+  {
+   "id": "ville_lysandre_thx_03",
+   "who": "Lysandre Pervenche",
+   "role": "Botaniste",
+   "when": "Remerciement",
+   "text": "Tu as un œil de botaniste, tu sais. Un peu. Prends ça."
+  },
+  {
+   "id": "ville_lysandre_again_01",
+   "who": "Lysandre Pervenche",
+   "role": "Botaniste",
+   "when": "Déjà fait aujourd’hui",
+   "text": "Merci encore, elles sont très contentes. Reviens demain, on aura sûrement besoin d’autre chose."
+  },
+  {
+   "id": "ville_lysandre_again_02",
+   "who": "Lysandre Pervenche",
+   "role": "Botaniste",
+   "when": "Déjà fait aujourd’hui",
+   "text": "Oh, c’est déjà fait pour aujourd’hui. T’en fais pas, je te dirai si j’ai besoin de toi."
+  },
+  {
+   "id": "ville_lysandre_bark_01",
+   "who": "Lysandre Pervenche",
+   "role": "Botaniste",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Chhht… elle va fleurir, je le sens."
+  },
+  {
+   "id": "ville_lysandre_bark_02",
+   "who": "Lysandre Pervenche",
+   "role": "Botaniste",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Pas le pied, pas le pied !"
+  },
+  {
+   "id": "ville_lysandre_bark_03",
+   "who": "Lysandre Pervenche",
+   "role": "Botaniste",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Quelle couleur… vraiment, quelle couleur."
+  },
+  {
+   "id": "ville_lysandre_bark_04",
+   "who": "Lysandre Pervenche",
+   "role": "Botaniste",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Excusez-moi, vous marchez sur mes ambitions."
+  },
+  {
+   "id": "ville_lysandre_night_01",
+   "who": "Lysandre Pervenche",
+   "role": "Botaniste",
+   "when": "Derrière la porte, la nuit",
+   "text": "Mm… qui… ? Ah, c’est toi. Tout le monde dort, même les fleurs. À demain."
+  },
+  {
+   "id": "ville_lysandre_night_02",
+   "who": "Lysandre Pervenche",
+   "role": "Botaniste",
+   "when": "Derrière la porte, la nuit",
+   "text": "Pardon, je me suis endormi sur mon herbier. Reviens demain, d’accord ?"
+  },
+  {
+   "id": "ville_clemence_hi_01",
+   "who": "Clémence Dufeuillet",
+   "role": "Bibliothécaire",
+   "when": "Salutation",
+   "text": "Bonjour. Silence, s’il vous plaît… non, je plaisante, il n’y a personne. Entrez, entrez."
+  },
+  {
+   "id": "ville_clemence_hi_02",
+   "who": "Clémence Dufeuillet",
+   "role": "Bibliothécaire",
+   "when": "Salutation",
+   "text": "Je tiens le registre de tout ce qui existe. Ou de ce qui existera. La deuxième partie est plus longue."
+  },
+  {
+   "id": "ville_clemence_hi_03",
+   "who": "Clémence Dufeuillet",
+   "role": "Bibliothécaire",
+   "when": "Salutation",
+   "text": "Un codex rempli, c’est un monde qu’on n’oublie pas. Du moins, c’est ce que je me dis le soir."
+  },
+  {
+   "id": "ville_clemence_hi_04",
+   "who": "Clémence Dufeuillet",
+   "role": "Bibliothécaire",
+   "when": "Salutation",
+   "text": "J’ai classé les créatures par ordre alphabétique, puis par humeur. Le deuxième classement marche mieux."
+  },
+  {
+   "id": "ville_clemence_hi_05",
+   "who": "Clémence Dufeuillet",
+   "role": "Bibliothécaire",
+   "when": "Salutation",
+   "text": "Si tu découvres une espèce que je n’ai pas, viens me la décrire. Je prends des notes, discrètement."
+  },
+  {
+   "id": "ville_clemence_act_01",
+   "who": "Clémence Dufeuillet",
+   "role": "Bibliothécaire",
+   "when": "Pendant son activité",
+   "text": "Chut ! Je suis au meilleur passage. Le héros va ouvrir la porte… et là, ah. Non, je ne te le dis pas."
+  },
+  {
+   "id": "ville_clemence_act_02",
+   "who": "Clémence Dufeuillet",
+   "role": "Bibliothécaire",
+   "when": "Pendant son activité",
+   "text": "On croit que la lecture, c’est calme. Pas du tout. Là, il y a une bataille dans ma tête. Je gagne."
+  },
+  {
+   "id": "ville_clemence_act_03",
+   "who": "Clémence Dufeuillet",
+   "role": "Bibliothécaire",
+   "when": "Pendant son activité",
+   "text": "Un livre ouvert, c’est une porte qu’on n’a pas besoin de verrouiller. Entre, mais essuie tes pieds."
+  },
+  {
+   "id": "ville_clemence_ask_01",
+   "who": "Clémence Dufeuillet",
+   "role": "Bibliothécaire",
+   "when": "Demande du jour",
+   "text": "J’aimerais trois cristaux pour éclairer la salle de lecture. La lumière des bougies fatigue les yeux."
+  },
+  {
+   "id": "ville_clemence_ask_02",
+   "who": "Clémence Dufeuillet",
+   "role": "Bibliothécaire",
+   "when": "Demande du jour",
+   "text": "Six bâtons pour fabriquer des marque-pages. Je sais, ça paraît bizarre, mais c’est très original."
+  },
+  {
+   "id": "ville_clemence_ask_03",
+   "who": "Clémence Dufeuillet",
+   "role": "Bibliothécaire",
+   "when": "Demande du jour",
+   "text": "Quatre pétales à presser entre mes pages. Ça sent bon, et ça se conserve."
+  },
+  {
+   "id": "ville_clemence_ask_04",
+   "who": "Clémence Dufeuillet",
+   "role": "Bibliothécaire",
+   "when": "Demande du jour",
+   "text": "Deux cordes pour relier mes carnets. Les vieux fils lâchent tout le temps."
+  },
+  {
+   "id": "ville_clemence_thx_01",
+   "who": "Clémence Dufeuillet",
+   "role": "Bibliothécaire",
+   "when": "Remerciement",
+   "text": "Oh, c’est parfait ! Merci. Je vais pouvoir terminer ma page. Tiens, une petite attention."
+  },
+  {
+   "id": "ville_clemence_thx_02",
+   "who": "Clémence Dufeuillet",
+   "role": "Bibliothécaire",
+   "when": "Remerciement",
+   "text": "Excellent. Ça complète très bien ma collection. Voilà de quoi te remercier."
+  },
+  {
+   "id": "ville_clemence_thx_03",
+   "who": "Clémence Dufeuillet",
+   "role": "Bibliothécaire",
+   "when": "Remerciement",
+   "text": "Très gentil de ta part. Vraiment. Prends ça, c’est mérité."
+  },
+  {
+   "id": "ville_clemence_again_01",
+   "who": "Clémence Dufeuillet",
+   "role": "Bibliothécaire",
+   "when": "Déjà fait aujourd’hui",
+   "text": "Merci, c’est déjà noté dans mon registre. Reviens demain, j’aurai sans doute une nouvelle demande."
+  },
+  {
+   "id": "ville_clemence_again_02",
+   "who": "Clémence Dufeuillet",
+   "role": "Bibliothécaire",
+   "when": "Déjà fait aujourd’hui",
+   "text": "Pour aujourd’hui, j’ai tout ce qu’il faut. Va donc explorer, et raconte-moi après."
+  },
+  {
+   "id": "ville_clemence_bark_01",
+   "who": "Clémence Dufeuillet",
+   "role": "Bibliothécaire",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Chut… j’écoute le silence."
+  },
+  {
+   "id": "ville_clemence_bark_02",
+   "who": "Clémence Dufeuillet",
+   "role": "Bibliothécaire",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Où est-ce que j’ai mis ma plume ? Ah. Derrière l’oreille."
+  },
+  {
+   "id": "ville_clemence_bark_03",
+   "who": "Clémence Dufeuillet",
+   "role": "Bibliothécaire",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Page quarante-deux… ou quarante-trois ?"
+  },
+  {
+   "id": "ville_clemence_bark_04",
+   "who": "Clémence Dufeuillet",
+   "role": "Bibliothécaire",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Un jour, je les ai tous lus. Puis il y en a eu d’autres."
+  },
+  {
+   "id": "ville_clemence_night_01",
+   "who": "Clémence Dufeuillet",
+   "role": "Bibliothécaire",
+   "when": "Derrière la porte, la nuit",
+   "text": "Oui ? Il est très tard, vous savez. La bibliothèque rouvre demain à l’aube."
+  },
+  {
+   "id": "ville_clemence_night_02",
+   "who": "Clémence Dufeuillet",
+   "role": "Bibliothécaire",
+   "when": "Derrière la porte, la nuit",
+   "text": "Shhh… je lis. Demain, s’il vous plaît."
+  },
+  {
+   "id": "ville_hortense_hi_01",
+   "who": "Hortense Pastourelle",
+   "role": "Éleveuse",
+   "when": "Salutation",
+   "text": "Les bêtes, elles comprennent tout. C’est nous qui avons du mal à les écouter."
+  },
+  {
+   "id": "ville_hortense_hi_02",
+   "who": "Hortense Pastourelle",
+   "role": "Éleveuse",
+   "when": "Salutation",
+   "text": "Un truc à savoir : prends une friandise en main (baies, champignons ou fibres), approche-toi d’une bête et appuie sur E, trois fois. Elle te suivra. Chacune a sa friandise préférée, hein."
+  },
+  {
+   "id": "ville_hortense_hi_03",
+   "who": "Hortense Pastourelle",
+   "role": "Éleveuse",
+   "when": "Salutation",
+   "text": "Chaque troupeau a son caractère. Comme les villages, d’ailleurs."
+  },
+  {
+   "id": "ville_hortense_hi_04",
+   "who": "Hortense Pastourelle",
+   "role": "Éleveuse",
+   "when": "Salutation",
+   "text": "Je préfère les animaux aux discours. Ils sont plus sincères, et ils m’interrompent moins."
+  },
+  {
+   "id": "ville_hortense_hi_05",
+   "who": "Hortense Pastourelle",
+   "role": "Éleveuse",
+   "when": "Salutation",
+   "text": "Si tu as un compagnon, prends-en soin. Ça se voit tout de suite, une bête bien traitée."
+  },
+  {
+   "id": "ville_hortense_act_01",
+   "who": "Hortense Pastourelle",
+   "role": "Éleveuse",
+   "when": "Pendant son activité",
+   "text": "Allez, allez, pas par là ! Eh, la tachetée, je t’ai vue ! Elle croit que je ne regarde pas."
+  },
+  {
+   "id": "ville_hortense_act_02",
+   "who": "Hortense Pastourelle",
+   "role": "Éleveuse",
+   "when": "Pendant son activité",
+   "text": "Un bon éleveur, ça se reconnaît à la boue qu’il a sur les genoux. Regarde les miens, je suis excellente."
+  },
+  {
+   "id": "ville_hortense_act_03",
+   "who": "Hortense Pastourelle",
+   "role": "Éleveuse",
+   "when": "Pendant son activité",
+   "text": "Elles ont toutes un caractère, tu sais. Celle-ci boude, celle-là chante. Moi je fais le médiateur."
+  },
+  {
+   "id": "ville_hortense_ask_01",
+   "who": "Hortense Pastourelle",
+   "role": "Éleveuse",
+   "when": "Demande du jour",
+   "text": "Six baies pour le goûter des petits. Ils en raffolent, c’est presque du vol."
+  },
+  {
+   "id": "ville_hortense_ask_02",
+   "who": "Hortense Pastourelle",
+   "role": "Éleveuse",
+   "when": "Demande du jour",
+   "text": "Dix fibres pour la litière de la grange. Le foin, c’est bien, mais ça pique."
+  },
+  {
+   "id": "ville_hortense_ask_03",
+   "who": "Hortense Pastourelle",
+   "role": "Éleveuse",
+   "when": "Demande du jour",
+   "text": "Six bûches pour réparer l’enclos qui penche. Ça fait un moment que je dois le faire."
+  },
+  {
+   "id": "ville_hortense_ask_04",
+   "who": "Hortense Pastourelle",
+   "role": "Éleveuse",
+   "when": "Demande du jour",
+   "text": "Trois champignons. C’est la friandise du jour. Chut, c’est un secret."
+  },
+  {
+   "id": "ville_hortense_thx_01",
+   "who": "Hortense Pastourelle",
+   "role": "Éleveuse",
+   "when": "Remerciement",
+   "text": "Oh, parfait ! Ils vont se régaler. Tiens, c’est pour te remercier."
+  },
+  {
+   "id": "ville_hortense_thx_02",
+   "who": "Hortense Pastourelle",
+   "role": "Éleveuse",
+   "when": "Remerciement",
+   "text": "Merci, vraiment. Les bêtes n’oublient jamais un bon cœur. Moi non plus."
+  },
+  {
+   "id": "ville_hortense_thx_03",
+   "who": "Hortense Pastourelle",
+   "role": "Éleveuse",
+   "when": "Remerciement",
+   "text": "Excellent ! Ça va leur plaire, tu verras. Voilà pour toi."
+  },
+  {
+   "id": "ville_hortense_again_01",
+   "who": "Hortense Pastourelle",
+   "role": "Éleveuse",
+   "when": "Déjà fait aujourd’hui",
+   "text": "Merci, tu as déjà tout apporté. Les petits sont contents. Reviens demain."
+  },
+  {
+   "id": "ville_hortense_again_02",
+   "who": "Hortense Pastourelle",
+   "role": "Éleveuse",
+   "when": "Déjà fait aujourd’hui",
+   "text": "J’ai de quoi faire pour la journée, t’en fais pas. Va donc te promener avec ta bête."
+  },
+  {
+   "id": "ville_hortense_buy_01",
+   "who": "Hortense Pastourelle",
+   "role": "Éleveuse",
+   "when": "Après un échange",
+   "text": "Tiens, elles vont adorer. Mais n’en abuse pas, hein, pas trop de gourmandises !"
+  },
+  {
+   "id": "ville_hortense_buy_02",
+   "who": "Hortense Pastourelle",
+   "role": "Éleveuse",
+   "when": "Après un échange",
+   "text": "Bonne affaire ! Dis-leur que c’est de ma part."
+  },
+  {
+   "id": "ville_hortense_buy_03",
+   "who": "Hortense Pastourelle",
+   "role": "Éleveuse",
+   "when": "Après un échange",
+   "text": "Prends soin d’elle. Ou de lui. Ou des deux."
+  },
+  {
+   "id": "ville_hortense_bark_01",
+   "who": "Hortense Pastourelle",
+   "role": "Éleveuse",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Allez, les petits ! À la maison !"
+  },
+  {
+   "id": "ville_hortense_bark_02",
+   "who": "Hortense Pastourelle",
+   "role": "Éleveuse",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Qui a ouvert l’enclos ? Qui ?"
+  },
+  {
+   "id": "ville_hortense_bark_03",
+   "who": "Hortense Pastourelle",
+   "role": "Éleveuse",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Elle a un peu de fièvre, celle-là. Je la surveille."
+  },
+  {
+   "id": "ville_hortense_bark_04",
+   "who": "Hortense Pastourelle",
+   "role": "Éleveuse",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Quel beau troupeau, quand même."
+  },
+  {
+   "id": "ville_hortense_night_01",
+   "who": "Hortense Pastourelle",
+   "role": "Éleveuse",
+   "when": "Derrière la porte, la nuit",
+   "text": "Hmm… chhh… les bêtes dorment. Moi aussi. Reviens demain, d’accord ?"
+  },
+  {
+   "id": "ville_hortense_night_02",
+   "who": "Hortense Pastourelle",
+   "role": "Éleveuse",
+   "when": "Derrière la porte, la nuit",
+   "text": "Pas si fort, tu vas réveiller tout l’enclos !"
+  },
+  {
+   "id": "ville_rubens_hi_01",
+   "who": "Capitaine Rubens Taillevent",
+   "role": "Garde du Pont",
+   "when": "Salutation",
+   "text": "Halte ! … Non, je plaisante. Passe, passe. Mais tu as entendu ma voix, hein ? Impressionnante."
+  },
+  {
+   "id": "ville_rubens_hi_02",
+   "who": "Capitaine Rubens Taillevent",
+   "role": "Garde du Pont",
+   "when": "Salutation",
+   "text": "Ce pont a vu passer des rois, des chèvres et un fantôme. Le fantôme payait."
+  },
+  {
+   "id": "ville_rubens_hi_03",
+   "who": "Capitaine Rubens Taillevent",
+   "role": "Garde du Pont",
+   "when": "Salutation",
+   "text": "Tant que je suis là, aucune île ne s’éloigne trop. C’est officiel. Enfin, je l’ai décidé."
+  },
+  {
+   "id": "ville_rubens_hi_04",
+   "who": "Capitaine Rubens Taillevent",
+   "role": "Garde du Pont",
+   "when": "Salutation",
+   "text": "J’ai gardé ce pont pendant trois tempêtes. Il est resté debout. Moi aussi. Un peu moins bien."
+  },
+  {
+   "id": "ville_rubens_hi_05",
+   "who": "Capitaine Rubens Taillevent",
+   "role": "Garde du Pont",
+   "when": "Salutation",
+   "text": "Un conseil : ne traverse jamais ce pont en courant. Il le prend mal."
+  },
+  {
+   "id": "ville_rubens_act_01",
+   "who": "Capitaine Rubens Taillevent",
+   "role": "Garde du Pont",
+   "when": "Pendant son activité",
+   "text": "Garde à vous… non, à l’aise. Je m’entraîne à avoir l’air redoutable. Ça marche, hein ? Dis oui."
+  },
+  {
+   "id": "ville_rubens_act_02",
+   "who": "Capitaine Rubens Taillevent",
+   "role": "Garde du Pont",
+   "when": "Pendant son activité",
+   "text": "Rien n’a franchi ce pont depuis ce matin, à part une chèvre et un papillon. Les deux m’ont salué."
+  },
+  {
+   "id": "ville_rubens_act_03",
+   "who": "Capitaine Rubens Taillevent",
+   "role": "Garde du Pont",
+   "when": "Pendant son activité",
+   "text": "Veiller sur un pont, c’est surtout veiller à ne pas s’endormir debout. Je suis très fort à ça."
+  },
+  {
+   "id": "ville_rubens_ask_01",
+   "who": "Capitaine Rubens Taillevent",
+   "role": "Garde du Pont",
+   "when": "Demande du jour",
+   "text": "Une travée du pont est abîmée. Huit planches pour la remettre d’aplomb, ça irait."
+  },
+  {
+   "id": "ville_rubens_ask_02",
+   "who": "Capitaine Rubens Taillevent",
+   "role": "Garde du Pont",
+   "when": "Demande du jour",
+   "text": "Trois torches pour éclairer le pont la nuit. Sinon les gens finissent à l’eau."
+  },
+  {
+   "id": "ville_rubens_ask_03",
+   "who": "Capitaine Rubens Taillevent",
+   "role": "Garde du Pont",
+   "when": "Demande du jour",
+   "text": "Trois cordes pour les rambardes. Elles s’effilochent, ces maudites."
+  },
+  {
+   "id": "ville_rubens_ask_04",
+   "who": "Capitaine Rubens Taillevent",
+   "role": "Garde du Pont",
+   "when": "Demande du jour",
+   "text": "Deux lingots de fer pour les chaînes du pont. Ça tient, mais je préfère être sûr."
+  },
+  {
+   "id": "ville_rubens_thx_01",
+   "who": "Capitaine Rubens Taillevent",
+   "role": "Garde du Pont",
+   "when": "Remerciement",
+   "text": "Excellent ! Voilà qui va tenir un bon moment. Merci, camarade."
+  },
+  {
+   "id": "ville_rubens_thx_02",
+   "who": "Capitaine Rubens Taillevent",
+   "role": "Garde du Pont",
+   "when": "Remerciement",
+   "text": "Bien joué ! Le pont te doit une fière chandelle. Tiens, voici ta solde."
+  },
+  {
+   "id": "ville_rubens_thx_03",
+   "who": "Capitaine Rubens Taillevent",
+   "role": "Garde du Pont",
+   "when": "Remerciement",
+   "text": "À la bonne heure ! Je ferai un rapport élogieux. À personne, mais élogieux."
+  },
+  {
+   "id": "ville_rubens_again_01",
+   "who": "Capitaine Rubens Taillevent",
+   "role": "Garde du Pont",
+   "when": "Déjà fait aujourd’hui",
+   "text": "Ça va, ça va, le pont est en forme pour aujourd’hui. Reviens demain, je revérifie."
+  },
+  {
+   "id": "ville_rubens_again_02",
+   "who": "Capitaine Rubens Taillevent",
+   "role": "Garde du Pont",
+   "when": "Déjà fait aujourd’hui",
+   "text": "Rien d’autre pour toi, camarade. Vas-y, circule. C’est mon boulot de dire ça."
+  },
+  {
+   "id": "ville_rubens_bark_01",
+   "who": "Capitaine Rubens Taillevent",
+   "role": "Garde du Pont",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Rien à signaler ! Comme d’habitude."
+  },
+  {
+   "id": "ville_rubens_bark_02",
+   "who": "Capitaine Rubens Taillevent",
+   "role": "Garde du Pont",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Un, deux, trois, quatre planches… et la cinquième ?"
+  },
+  {
+   "id": "ville_rubens_bark_03",
+   "who": "Capitaine Rubens Taillevent",
+   "role": "Garde du Pont",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Qui va là ? Ah, c’est toi. Passe."
+  },
+  {
+   "id": "ville_rubens_bark_04",
+   "who": "Capitaine Rubens Taillevent",
+   "role": "Garde du Pont",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Garde à vous ! … Repos."
+  },
+  {
+   "id": "ville_rubens_night_01",
+   "who": "Capitaine Rubens Taillevent",
+   "role": "Garde du Pont",
+   "when": "Derrière la porte, la nuit",
+   "text": "Qui va là ?! … Ah, c’est toi. Passe. Moi, je veille."
+  },
+  {
+   "id": "ville_rubens_night_02",
+   "who": "Capitaine Rubens Taillevent",
+   "role": "Garde du Pont",
+   "when": "Derrière la porte, la nuit",
+   "text": "Halte ! Ah non, pardon, bonsoir. La nuit, le pont est calme. Chhh."
+  },
+  {
+   "id": "ville_pipo_hi_01",
+   "who": "Pipo Vasebleue",
+   "role": "Gamin",
+   "when": "Salutation",
+   "text": "Tu veux voir un truc ? … Non ? Tant pis, c’est une pierre. Mais elle est trop belle."
+  },
+  {
+   "id": "ville_pipo_hi_02",
+   "who": "Pipo Vasebleue",
+   "role": "Gamin",
+   "when": "Salutation",
+   "text": "Mon papa dit que les dimensions, c’est dangereux. J’y vais quand même. Chut, hein !"
+  },
+  {
+   "id": "ville_pipo_hi_03",
+   "who": "Pipo Vasebleue",
+   "role": "Gamin",
+   "when": "Salutation",
+   "text": "Je joue à cache-cache. Personne me trouve depuis trois jours. Je suis trop fort."
+  },
+  {
+   "id": "ville_pipo_hi_04",
+   "who": "Pipo Vasebleue",
+   "role": "Gamin",
+   "when": "Salutation",
+   "text": "T’as un chien ? Non ? T’as une bête ? Je peux la toucher ? S’il te plaît !"
+  },
+  {
+   "id": "ville_pipo_hi_05",
+   "who": "Pipo Vasebleue",
+   "role": "Gamin",
+   "when": "Salutation",
+   "text": "Maman dit de pas parler aux inconnus. Mais toi t’es pas un inconnu, t’es toi."
+  },
+  {
+   "id": "ville_pipo_act_01",
+   "who": "Pipo Vasebleue",
+   "role": "Gamin",
+   "when": "Pendant son activité",
+   "text": "Chut ! Je suis caché. Non, ne regarde pas dans ma direction. Fais semblant de ne pas me voir !"
+  },
+  {
+   "id": "ville_pipo_act_02",
+   "who": "Pipo Vasebleue",
+   "role": "Gamin",
+   "when": "Pendant son activité",
+   "text": "Regarde mon caillou. Il est plat. Je vais le faire sauter… sept fois. Enfin, trois. Enfin, il coule."
+  },
+  {
+   "id": "ville_pipo_act_03",
+   "who": "Pipo Vasebleue",
+   "role": "Gamin",
+   "when": "Pendant son activité",
+   "text": "Je cours, je cours ! Papa dit que je fais le tour de la ville cinq fois par jour. C’est un record, je crois."
+  },
+  {
+   "id": "ville_pipo_ask_01",
+   "who": "Pipo Vasebleue",
+   "role": "Gamin",
+   "when": "Demande du jour",
+   "text": "Trois coquillages pour faire un collier à Maman ! Mais chut, c’est une surprise."
+  },
+  {
+   "id": "ville_pipo_ask_02",
+   "who": "Pipo Vasebleue",
+   "role": "Gamin",
+   "when": "Demande du jour",
+   "text": "Cinq cailloux plats pour faire des ricochets ! Des plats, hein, pas des ronds, ça marche pas."
+  },
+  {
+   "id": "ville_pipo_ask_03",
+   "who": "Pipo Vasebleue",
+   "role": "Gamin",
+   "when": "Demande du jour",
+   "text": "Deux fleurs rouges, c’est une surprise. Je te dirai pas pour qui."
+  },
+  {
+   "id": "ville_pipo_ask_04",
+   "who": "Pipo Vasebleue",
+   "role": "Gamin",
+   "when": "Demande du jour",
+   "text": "Cinq baies, j’ai trop faim, là. Mamie Pétronille a dit que j’en avais déjà eu, mais c’est pas vrai."
+  },
+  {
+   "id": "ville_pipo_thx_01",
+   "who": "Pipo Vasebleue",
+   "role": "Gamin",
+   "when": "Remerciement",
+   "text": "Oh, génial ! Merci, merci, merci ! Tiens, c’est pour toi !"
+  },
+  {
+   "id": "ville_pipo_thx_02",
+   "who": "Pipo Vasebleue",
+   "role": "Gamin",
+   "when": "Remerciement",
+   "text": "Trop bien ! T’es mon ami, maintenant. Officiel. Prends ça."
+  },
+  {
+   "id": "ville_pipo_thx_03",
+   "who": "Pipo Vasebleue",
+   "role": "Gamin",
+   "when": "Remerciement",
+   "text": "Waouh ! Maman va être trop contente ! Tiens, pour toi."
+  },
+  {
+   "id": "ville_pipo_again_01",
+   "who": "Pipo Vasebleue",
+   "role": "Gamin",
+   "when": "Déjà fait aujourd’hui",
+   "text": "T’as déjà tout donné ! Merci ! Reviens demain, j’aurai un truc à te demander."
+  },
+  {
+   "id": "ville_pipo_again_02",
+   "who": "Pipo Vasebleue",
+   "role": "Gamin",
+   "when": "Déjà fait aujourd’hui",
+   "text": "Chut, je suis occupé. Reviens demain, hein !"
+  },
+  {
+   "id": "ville_pipo_bark_01",
+   "who": "Pipo Vasebleue",
+   "role": "Gamin",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Un, deux, trois… je te vois pas !"
+  },
+  {
+   "id": "ville_pipo_bark_02",
+   "who": "Pipo Vasebleue",
+   "role": "Gamin",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Qui fait le chat ? Pas moi !"
+  },
+  {
+   "id": "ville_pipo_bark_03",
+   "who": "Pipo Vasebleue",
+   "role": "Gamin",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Courir, courir, courir !"
+  },
+  {
+   "id": "ville_pipo_bark_04",
+   "who": "Pipo Vasebleue",
+   "role": "Gamin",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Y’a une grenouille dans mon sac. Chut."
+  },
+  {
+   "id": "ville_pipo_night_01",
+   "who": "Pipo Vasebleue",
+   "role": "Gamin",
+   "when": "Derrière la porte, la nuit",
+   "text": "Zzz… Papa… j’ai pas fini mon château…"
+  },
+  {
+   "id": "ville_pipo_night_02",
+   "who": "Pipo Vasebleue",
+   "role": "Gamin",
+   "when": "Derrière la porte, la nuit",
+   "text": "Chhh… je dors. Pas vrai. Si."
+  },
+  {
+   "id": "ville_anselme_hi_01",
+   "who": "Anselme Papin",
+   "role": "Marchand de graines",
+   "when": "Salutation",
+   "text": "Bonjour ! Des graines, des graines, de toutes les couleurs. Tu les plantes, tu arroses, et surtout, patience."
+  },
+  {
+   "id": "ville_anselme_hi_02",
+   "who": "Anselme Papin",
+   "role": "Marchand de graines",
+   "when": "Salutation",
+   "text": "Une carotte, c’est trois jours de soleil et beaucoup d’amour. Je dis ça, je dis rien."
+  },
+  {
+   "id": "ville_anselme_hi_03",
+   "who": "Anselme Papin",
+   "role": "Marchand de graines",
+   "when": "Salutation",
+   "text": "Tu veux planter quelque chose ? Je te conseille les carottes pour commencer. Même un caillou en ferait pousser."
+  },
+  {
+   "id": "ville_anselme_hi_04",
+   "who": "Anselme Papin",
+   "role": "Marchand de graines",
+   "when": "Salutation",
+   "text": "Les graines rares, je les garde pour les habitués. Reviens souvent, tu verras."
+  },
+  {
+   "id": "ville_anselme_hi_05",
+   "who": "Anselme Papin",
+   "role": "Marchand de graines",
+   "when": "Salutation",
+   "text": "Regarde ce petit paquet, là. Des melons. Si, si. Gros comme ta tête, parole."
+  },
+  {
+   "id": "ville_anselme_act_01",
+   "who": "Anselme Papin",
+   "role": "Marchand de graines",
+   "when": "Pendant son activité",
+   "text": "Une petite graine, ça se met en rang, comme ça, par couleur. Pas de bagarre dans les sachets, s’il vous plaît."
+  },
+  {
+   "id": "ville_anselme_act_02",
+   "who": "Anselme Papin",
+   "role": "Marchand de graines",
+   "when": "Pendant son activité",
+   "text": "Regardez, regardez, ma plus belle poignée ! Elle a l’air de rien, mais d’ici trois jours, elle vous mange la maison."
+  },
+  {
+   "id": "ville_anselme_act_03",
+   "who": "Anselme Papin",
+   "role": "Marchand de graines",
+   "when": "Pendant son activité",
+   "text": "Je les trie chaque matin. Les bleues avec les bleues, les rouges avec les rouges. Les vertes font ce qu’elles veulent."
+  },
+  {
+   "id": "ville_anselme_ask_01",
+   "who": "Anselme Papin",
+   "role": "Marchand de graines",
+   "when": "Demande du jour",
+   "text": "Huit branches pour tuteurer mes plants. Elles se couchent tout le temps, les petites."
+  },
+  {
+   "id": "ville_anselme_ask_02",
+   "who": "Anselme Papin",
+   "role": "Marchand de graines",
+   "when": "Demande du jour",
+   "text": "Huit fibres, c’est pour attacher les tiges. De la ficelle, quoi, mais en mieux."
+  },
+  {
+   "id": "ville_anselme_ask_03",
+   "who": "Anselme Papin",
+   "role": "Marchand de graines",
+   "when": "Demande du jour",
+   "text": "Cinq argiles pour faire des pots. Ça manque, des pots, dans ce métier."
+  },
+  {
+   "id": "ville_anselme_ask_04",
+   "who": "Anselme Papin",
+   "role": "Marchand de graines",
+   "when": "Demande du jour",
+   "text": "Quatre pissenlits. Oui, c’est une mauvaise herbe, mais les abeilles en raffolent."
+  },
+  {
+   "id": "ville_anselme_thx_01",
+   "who": "Anselme Papin",
+   "role": "Marchand de graines",
+   "when": "Remerciement",
+   "text": "Merci beaucoup ! Voilà un petit sachet, plante-le dans un coin ensoleillé."
+  },
+  {
+   "id": "ville_anselme_thx_02",
+   "who": "Anselme Papin",
+   "role": "Marchand de graines",
+   "when": "Remerciement",
+   "text": "Ça tombe bien, j’en avais besoin ! Tiens, prends ça pour ton jardin."
+  },
+  {
+   "id": "ville_anselme_thx_03",
+   "who": "Anselme Papin",
+   "role": "Marchand de graines",
+   "when": "Remerciement",
+   "text": "Parfait ! Les graines, ça se mérite, mais là tu as gagné."
+  },
+  {
+   "id": "ville_anselme_again_01",
+   "who": "Anselme Papin",
+   "role": "Marchand de graines",
+   "when": "Déjà fait aujourd’hui",
+   "text": "C’est bon pour aujourd’hui, merci beaucoup. Mais mon étal est ouvert si tu veux plus de graines !"
+  },
+  {
+   "id": "ville_anselme_again_02",
+   "who": "Anselme Papin",
+   "role": "Marchand de graines",
+   "when": "Déjà fait aujourd’hui",
+   "text": "On a déjà fait affaire, mais je ne dis jamais non à un client."
+  },
+  {
+   "id": "ville_anselme_buy_01",
+   "who": "Anselme Papin",
+   "role": "Marchand de graines",
+   "when": "Après un échange",
+   "text": "Voilà ! Plante-les dans une parcelle labourée et… laisse faire le temps."
+  },
+  {
+   "id": "ville_anselme_buy_02",
+   "who": "Anselme Papin",
+   "role": "Marchand de graines",
+   "when": "Après un échange",
+   "text": "Bon choix ! Celles-là poussent comme des folles."
+  },
+  {
+   "id": "ville_anselme_buy_03",
+   "who": "Anselme Papin",
+   "role": "Marchand de graines",
+   "when": "Après un échange",
+   "text": "Reviens me raconter ce que ça donne, hein !"
+  },
+  {
+   "id": "ville_anselme_bark_01",
+   "who": "Anselme Papin",
+   "role": "Marchand de graines",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Des graines ! Des belles graines !"
+  },
+  {
+   "id": "ville_anselme_bark_02",
+   "who": "Anselme Papin",
+   "role": "Marchand de graines",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Hé là, pas touche aux tomates !"
+  },
+  {
+   "id": "ville_anselme_bark_03",
+   "who": "Anselme Papin",
+   "role": "Marchand de graines",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Si on les plante à l’envers, ça pousse… à l’envers ?"
+  },
+  {
+   "id": "ville_anselme_bark_04",
+   "who": "Anselme Papin",
+   "role": "Marchand de graines",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Le blé, c’est de la patience en grains."
+  },
+  {
+   "id": "ville_bastienne_hi_01",
+   "who": "Bastienne Moulin",
+   "role": "Boulangère",
+   "when": "Salutation",
+   "text": "Ah, un client ! Approche, approche ! Pain frais, fruits, farine, tout est bon, tout est sain !"
+  },
+  {
+   "id": "ville_bastienne_hi_02",
+   "who": "Bastienne Moulin",
+   "role": "Boulangère",
+   "when": "Salutation",
+   "text": "Ça sent bon, hein ? C’est la farine. Et un peu moi, il paraît. Je cuis depuis l’aube."
+  },
+  {
+   "id": "ville_bastienne_hi_03",
+   "who": "Bastienne Moulin",
+   "role": "Boulangère",
+   "when": "Salutation",
+   "text": "Un bon pain, ça demande trois choses : de la farine, de l’eau, et de la mauvaise humeur au réveil."
+  },
+  {
+   "id": "ville_bastienne_hi_04",
+   "who": "Bastienne Moulin",
+   "role": "Boulangère",
+   "when": "Salutation",
+   "text": "Prends ce que tu veux, mais pas les petits pains, ils sont à Pipo. Enfin, il croit."
+  },
+  {
+   "id": "ville_bastienne_hi_05",
+   "who": "Bastienne Moulin",
+   "role": "Boulangère",
+   "when": "Salutation",
+   "text": "La farine, c’est ma vie. Si tu en as besoin, c’est ici. Si tu en as trop, c’est ici aussi."
+  },
+  {
+   "id": "ville_bastienne_act_01",
+   "who": "Bastienne Moulin",
+   "role": "Boulangère",
+   "when": "Pendant son activité",
+   "text": "Vite vite, c’est chaud ! Une miche toute neuve, croûte craquante, mie moelleuse ! Dites-moi que vous avez faim !"
+  },
+  {
+   "id": "ville_bastienne_act_02",
+   "who": "Bastienne Moulin",
+   "role": "Boulangère",
+   "when": "Pendant son activité",
+   "text": "Je me lève à trois heures du matin, mais regardez ces miches : chaque matin, ça vaut le coup."
+  },
+  {
+   "id": "ville_bastienne_act_03",
+   "who": "Bastienne Moulin",
+   "role": "Boulangère",
+   "when": "Pendant son activité",
+   "text": "Un pain, ça se partage. Sauf celui-ci. Celui-ci est pour moi. Bon, d’accord, un morceau."
+  },
+  {
+   "id": "ville_bastienne_ask_01",
+   "who": "Bastienne Moulin",
+   "role": "Boulangère",
+   "when": "Demande du jour",
+   "text": "Dix baies pour ma tarte du jour. J’en ai pas assez, et les clients râlent."
+  },
+  {
+   "id": "ville_bastienne_ask_02",
+   "who": "Bastienne Moulin",
+   "role": "Boulangère",
+   "when": "Demande du jour",
+   "text": "Huit bûches pour le four. Il n’aime pas qu’on le laisse s’éteindre."
+  },
+  {
+   "id": "ville_bastienne_ask_03",
+   "who": "Bastienne Moulin",
+   "role": "Boulangère",
+   "when": "Demande du jour",
+   "text": "Quatre champignons pour des feuilletés salés. Une nouveauté, tu verras, tu vas adorer."
+  },
+  {
+   "id": "ville_bastienne_ask_04",
+   "who": "Bastienne Moulin",
+   "role": "Boulangère",
+   "when": "Demande du jour",
+   "text": "Deux morceaux de viande pour des pâtés. C’est une idée de Mamie Pétronille, lui dis pas que je l’ai copiée."
+  },
+  {
+   "id": "ville_bastienne_thx_01",
+   "who": "Bastienne Moulin",
+   "role": "Boulangère",
+   "when": "Remerciement",
+   "text": "Oh, génial ! Merci ! Tiens, voilà ta part, bien méritée."
+  },
+  {
+   "id": "ville_bastienne_thx_02",
+   "who": "Bastienne Moulin",
+   "role": "Boulangère",
+   "when": "Remerciement",
+   "text": "Parfait ! Ça va faire du bon pain, ça. Prends ça !"
+  },
+  {
+   "id": "ville_bastienne_thx_03",
+   "who": "Bastienne Moulin",
+   "role": "Boulangère",
+   "when": "Remerciement",
+   "text": "Tu es un ange ! Un ange avec de bonnes mains."
+  },
+  {
+   "id": "ville_bastienne_again_01",
+   "who": "Bastienne Moulin",
+   "role": "Boulangère",
+   "when": "Déjà fait aujourd’hui",
+   "text": "C’est déjà réglé pour aujourd’hui, merci ! Mais regarde mon étal, y’a de quoi faire."
+  },
+  {
+   "id": "ville_bastienne_again_02",
+   "who": "Bastienne Moulin",
+   "role": "Boulangère",
+   "when": "Déjà fait aujourd’hui",
+   "text": "Oh, tu m’as déjà bien aidée ! Ça mérite un petit pain. Non ? Bon. Demain, alors."
+  },
+  {
+   "id": "ville_bastienne_buy_01",
+   "who": "Bastienne Moulin",
+   "role": "Boulangère",
+   "when": "Après un échange",
+   "text": "Et voilà ! Bon appétit, ou bon travail, comme tu préfères."
+  },
+  {
+   "id": "ville_bastienne_buy_02",
+   "who": "Bastienne Moulin",
+   "role": "Boulangère",
+   "when": "Après un échange",
+   "text": "Merci, mon grand ! Reviens quand tu veux."
+  },
+  {
+   "id": "ville_bastienne_buy_03",
+   "who": "Bastienne Moulin",
+   "role": "Boulangère",
+   "when": "Après un échange",
+   "text": "Et un de plus pour la bonne cause !"
+  },
+  {
+   "id": "ville_bastienne_bark_01",
+   "who": "Bastienne Moulin",
+   "role": "Boulangère",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Fraîches ! Les miches sont fraîches !"
+  },
+  {
+   "id": "ville_bastienne_bark_02",
+   "who": "Bastienne Moulin",
+   "role": "Boulangère",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Un peu de farine sur le nez, mademoiselle."
+  },
+  {
+   "id": "ville_bastienne_bark_03",
+   "who": "Bastienne Moulin",
+   "role": "Boulangère",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Si ça sent le brûlé, c’est pas moi. C’est le four."
+  },
+  {
+   "id": "ville_bastienne_bark_04",
+   "who": "Bastienne Moulin",
+   "role": "Boulangère",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Qui veut goûter ? C’est gratuit… presque."
+  },
+  {
+   "id": "ville_oswald_hi_01",
+   "who": "Oswald Ferrand",
+   "role": "Quincaillier",
+   "when": "Salutation",
+   "text": "Ouais ? Une corde, un clou, une planche ? J’ai ça. Ce que j’ai pas, je le fabrique. Ou je le trouve."
+  },
+  {
+   "id": "ville_oswald_hi_02",
+   "who": "Oswald Ferrand",
+   "role": "Quincaillier",
+   "when": "Salutation",
+   "text": "Tout se répare. Ou presque. Les chaussettes, non, je laisse ça à d’autres."
+  },
+  {
+   "id": "ville_oswald_hi_03",
+   "who": "Oswald Ferrand",
+   "role": "Quincaillier",
+   "when": "Salutation",
+   "text": "Je vends du solide. Du qui tient. Pas du joli, hein. Le joli, c’est chez Mirabelle."
+  },
+  {
+   "id": "ville_oswald_hi_04",
+   "who": "Oswald Ferrand",
+   "role": "Quincaillier",
+   "when": "Salutation",
+   "text": "Si ça tient pas, ramène-le. Si ça tient trop, ramène-le aussi, je veux comprendre."
+  },
+  {
+   "id": "ville_oswald_hi_05",
+   "who": "Oswald Ferrand",
+   "role": "Quincaillier",
+   "when": "Salutation",
+   "text": "Regarde pas les prix, regarde la qualité. Bon, regarde un peu les prix quand même."
+  },
+  {
+   "id": "ville_oswald_act_01",
+   "who": "Oswald Ferrand",
+   "role": "Quincaillier",
+   "when": "Pendant son activité",
+   "text": "Mmh. Ce clou est tordu. Ce clou est droit. Ce clou… est très tordu. Reviens dans une minute, j’ai du tri à faire."
+  },
+  {
+   "id": "ville_oswald_act_02",
+   "who": "Oswald Ferrand",
+   "role": "Quincaillier",
+   "when": "Pendant son activité",
+   "text": "Regarde cette corde : solide, souple, honnête. Je me méfie des cordes qui promettent trop."
+  },
+  {
+   "id": "ville_oswald_act_03",
+   "who": "Oswald Ferrand",
+   "role": "Quincaillier",
+   "when": "Pendant son activité",
+   "text": "Un outil bien rangé, c’est une demi-journée gagnée. Le reste du temps, je cherche où j’ai posé mon marteau."
+  },
+  {
+   "id": "ville_oswald_ask_01",
+   "who": "Oswald Ferrand",
+   "role": "Quincaillier",
+   "when": "Demande du jour",
+   "text": "Dix pierres pour consolider mon étal. Il bouge, et ça m’énerve."
+  },
+  {
+   "id": "ville_oswald_ask_02",
+   "who": "Oswald Ferrand",
+   "role": "Quincaillier",
+   "when": "Demande du jour",
+   "text": "Deux lingots de fer. Je fabrique des gonds, et le fer, c’est le nerf de la guerre."
+  },
+  {
+   "id": "ville_oswald_ask_03",
+   "who": "Oswald Ferrand",
+   "role": "Quincaillier",
+   "when": "Demande du jour",
+   "text": "Six charbons. Ma petite forge en a plus besoin qu’une cheminée en hiver."
+  },
+  {
+   "id": "ville_oswald_ask_04",
+   "who": "Oswald Ferrand",
+   "role": "Quincaillier",
+   "when": "Demande du jour",
+   "text": "Douze bûches pour des manches d’outils. Le bois, ça casse, mais ça se remplace."
+  },
+  {
+   "id": "ville_oswald_thx_01",
+   "who": "Oswald Ferrand",
+   "role": "Quincaillier",
+   "when": "Remerciement",
+   "text": "Bien. Ça va me servir. Tiens, ta part."
+  },
+  {
+   "id": "ville_oswald_thx_02",
+   "who": "Oswald Ferrand",
+   "role": "Quincaillier",
+   "when": "Remerciement",
+   "text": "Pas mal du tout. Tu sais te débrouiller. Voilà."
+  },
+  {
+   "id": "ville_oswald_thx_03",
+   "who": "Oswald Ferrand",
+   "role": "Quincaillier",
+   "when": "Remerciement",
+   "text": "Merci. C’est pas grand-chose, mais ça m’aide. Prends ça."
+  },
+  {
+   "id": "ville_oswald_again_01",
+   "who": "Oswald Ferrand",
+   "role": "Quincaillier",
+   "when": "Déjà fait aujourd’hui",
+   "text": "Ça va pour aujourd’hui, merci. L’étal est ouvert si tu veux t’équiper."
+  },
+  {
+   "id": "ville_oswald_again_02",
+   "who": "Oswald Ferrand",
+   "role": "Quincaillier",
+   "when": "Déjà fait aujourd’hui",
+   "text": "J’ai déjà ce qu’il faut. Repasse demain, je trouverai bien un truc cassé."
+  },
+  {
+   "id": "ville_oswald_buy_01",
+   "who": "Oswald Ferrand",
+   "role": "Quincaillier",
+   "when": "Après un échange",
+   "text": "Voilà. Ça tiendra plus longtemps que toi."
+  },
+  {
+   "id": "ville_oswald_buy_02",
+   "who": "Oswald Ferrand",
+   "role": "Quincaillier",
+   "when": "Après un échange",
+   "text": "Bon choix. Prends-en soin."
+  },
+  {
+   "id": "ville_oswald_buy_03",
+   "who": "Oswald Ferrand",
+   "role": "Quincaillier",
+   "when": "Après un échange",
+   "text": "Si ça casse, tu me le dis. Mais ça cassera pas."
+  },
+  {
+   "id": "ville_oswald_bark_01",
+   "who": "Oswald Ferrand",
+   "role": "Quincaillier",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Clac, clac, clac. Un coup de marteau et c’est réglé."
+  },
+  {
+   "id": "ville_oswald_bark_02",
+   "who": "Oswald Ferrand",
+   "role": "Quincaillier",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Qui a pris mon tournevis ? Ah, derrière l’oreille."
+  },
+  {
+   "id": "ville_oswald_bark_03",
+   "who": "Oswald Ferrand",
+   "role": "Quincaillier",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Tout se répare. Tout."
+  },
+  {
+   "id": "ville_oswald_bark_04",
+   "who": "Oswald Ferrand",
+   "role": "Quincaillier",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Mmh, trop long de deux centimètres."
+  },
+  {
+   "id": "ville_ysmene_hi_01",
+   "who": "Ysmène Cendrelune",
+   "role": "Apothicaire",
+   "when": "Salutation",
+   "text": "Entre, entre… Ne touche pas aux bocaux jaunes. Ni aux verts. Ni aux autres, en fait."
+  },
+  {
+   "id": "ville_ysmene_hi_02",
+   "who": "Ysmène Cendrelune",
+   "role": "Apothicaire",
+   "when": "Salutation",
+   "text": "J’ai de quoi te guérir, te réveiller, te faire dormir. L’inverse aussi, mais je ne le vends pas."
+  },
+  {
+   "id": "ville_ysmene_hi_03",
+   "who": "Ysmène Cendrelune",
+   "role": "Apothicaire",
+   "when": "Salutation",
+   "text": "Les herbes, c’est comme les gens : faut savoir à quelle heure les cueillir."
+  },
+  {
+   "id": "ville_ysmene_hi_04",
+   "who": "Ysmène Cendrelune",
+   "role": "Apothicaire",
+   "when": "Salutation",
+   "text": "Tu as l’air fatigué. Ou alors c’est juste ton visage. Dans le doute, prends de la sauge."
+  },
+  {
+   "id": "ville_ysmene_hi_05",
+   "who": "Ysmène Cendrelune",
+   "role": "Apothicaire",
+   "when": "Salutation",
+   "text": "Si tu trouves un champignon qui brille, ne le mange pas. Apporte-le-moi. Ensuite, on verra."
+  },
+  {
+   "id": "ville_ysmene_act_01",
+   "who": "Ysmène Cendrelune",
+   "role": "Apothicaire",
+   "when": "Pendant son activité",
+   "text": "Ne respire pas ça. Ni ça. Voilà, mets-toi plutôt de ce côté… oui, là où ça sent la menthe."
+  },
+  {
+   "id": "ville_ysmene_act_02",
+   "who": "Ysmène Cendrelune",
+   "role": "Apothicaire",
+   "when": "Pendant son activité",
+   "text": "Une goutte, une pincée, un murmure. Voilà, c’est prêt. Ne me demande pas de quoi. Tu ne dormirais plus."
+  },
+  {
+   "id": "ville_ysmene_act_03",
+   "who": "Ysmène Cendrelune",
+   "role": "Apothicaire",
+   "when": "Pendant son activité",
+   "text": "Mes bocaux ont chacun leur humeur. Celui-ci est susceptible. Parle-lui doucement."
+  },
+  {
+   "id": "ville_ysmene_ask_01",
+   "who": "Ysmène Cendrelune",
+   "role": "Apothicaire",
+   "when": "Demande du jour",
+   "text": "Trois brins de lavande pour un sirop. Ça calme, ça sent bon, ça fait dormir les gens énervés."
+  },
+  {
+   "id": "ville_ysmene_ask_02",
+   "who": "Ysmène Cendrelune",
+   "role": "Apothicaire",
+   "when": "Demande du jour",
+   "text": "Cinq champignons des bois. Du frais, hein, pas ceux qui ont traîné dans une poche."
+  },
+  {
+   "id": "ville_ysmene_ask_03",
+   "who": "Ysmène Cendrelune",
+   "role": "Apothicaire",
+   "when": "Demande du jour",
+   "text": "Cinq pétales de cerisier. Pour une tisane que personne ne boit. Sauf moi."
+  },
+  {
+   "id": "ville_ysmene_ask_04",
+   "who": "Ysmène Cendrelune",
+   "role": "Apothicaire",
+   "when": "Demande du jour",
+   "text": "Six baies pour un tonique. C’est pas pour moi. C’est pour Rubens. Il en a besoin."
+  },
+  {
+   "id": "ville_ysmene_thx_01",
+   "who": "Ysmène Cendrelune",
+   "role": "Apothicaire",
+   "when": "Remerciement",
+   "text": "Parfait. Ça ira très bien dans mon mélange. Tiens, voilà ta part."
+  },
+  {
+   "id": "ville_ysmene_thx_02",
+   "who": "Ysmène Cendrelune",
+   "role": "Apothicaire",
+   "when": "Remerciement",
+   "text": "Oh, c’est exactement ce qu’il me fallait. Merci. Prends ça, sans en abuser."
+  },
+  {
+   "id": "ville_ysmene_thx_03",
+   "who": "Ysmène Cendrelune",
+   "role": "Apothicaire",
+   "when": "Remerciement",
+   "text": "Tu as bon goût. Pour une herbe, je veux dire. Voilà."
+  },
+  {
+   "id": "ville_ysmene_again_01",
+   "who": "Ysmène Cendrelune",
+   "role": "Apothicaire",
+   "when": "Déjà fait aujourd’hui",
+   "text": "C’est déjà fait pour aujourd’hui. Mais mes bocaux sont ouverts, tu sais."
+  },
+  {
+   "id": "ville_ysmene_again_02",
+   "who": "Ysmène Cendrelune",
+   "role": "Apothicaire",
+   "when": "Déjà fait aujourd’hui",
+   "text": "Merci, mais je n’ai plus besoin de rien. Pour aujourd’hui."
+  },
+  {
+   "id": "ville_ysmene_buy_01",
+   "who": "Ysmène Cendrelune",
+   "role": "Apothicaire",
+   "when": "Après un échange",
+   "text": "Voilà. Pas plus d’une dose à la fois, hein, et pas avec le thé de Pétronille."
+  },
+  {
+   "id": "ville_ysmene_buy_02",
+   "who": "Ysmène Cendrelune",
+   "role": "Apothicaire",
+   "when": "Après un échange",
+   "text": "Bonne affaire. Et si ça tourne mal, tu ne m’as pas vue."
+  },
+  {
+   "id": "ville_ysmene_buy_03",
+   "who": "Ysmène Cendrelune",
+   "role": "Apothicaire",
+   "when": "Après un échange",
+   "text": "Reviens quand tu en as besoin. Ou avant, si tu t’ennuies."
+  },
+  {
+   "id": "ville_ysmene_bark_01",
+   "who": "Ysmène Cendrelune",
+   "role": "Apothicaire",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Une pincée de rien, un souffle de lavande…"
+  },
+  {
+   "id": "ville_ysmene_bark_02",
+   "who": "Ysmène Cendrelune",
+   "role": "Apothicaire",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Hum, trop amer. Beaucoup trop amer."
+  },
+  {
+   "id": "ville_ysmene_bark_03",
+   "who": "Ysmène Cendrelune",
+   "role": "Apothicaire",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Ça marche à tous les coups. Presque."
+  },
+  {
+   "id": "ville_ysmene_bark_04",
+   "who": "Ysmène Cendrelune",
+   "role": "Apothicaire",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Qui a bu ma fiole ? Personne ? Bon."
+  },
+  {
+   "id": "ville_mirabelle_hi_01",
+   "who": "Mirabelle Sablon",
+   "role": "Marchande de curiosités",
+   "when": "Salutation",
+   "text": "Mon chou ! Approche ! Regarde-moi ça… Non, pas ça, ça c’est pas à vendre. Ça, oui."
+  },
+  {
+   "id": "ville_mirabelle_hi_02",
+   "who": "Mirabelle Sablon",
+   "role": "Marchande de curiosités",
+   "when": "Salutation",
+   "text": "J’ai des choses que personne d’autre n’a. Enfin, si, d’autres en ont, mais ils les gardent."
+  },
+  {
+   "id": "ville_mirabelle_hi_03",
+   "who": "Mirabelle Sablon",
+   "role": "Marchande de curiosités",
+   "when": "Salutation",
+   "text": "Un cristal, c’est de la lumière qu’on a oublié de laisser partir. C’est joli, non ? Je l’ai lu quelque part."
+  },
+  {
+   "id": "ville_mirabelle_hi_04",
+   "who": "Mirabelle Sablon",
+   "role": "Marchande de curiosités",
+   "when": "Salutation",
+   "text": "La déco, c’est important ! Une maison sans statue, c’est comme un dîner sans dessert."
+  },
+  {
+   "id": "ville_mirabelle_hi_05",
+   "who": "Mirabelle Sablon",
+   "role": "Marchande de curiosités",
+   "when": "Salutation",
+   "text": "Entre nous, la moitié de mon stock vient des dimensions. L’autre moitié aussi."
+  },
+  {
+   "id": "ville_mirabelle_act_01",
+   "who": "Mirabelle Sablon",
+   "role": "Marchande de curiosités",
+   "when": "Pendant son activité",
+   "text": "Regarde-moi cette merveille ! Ne la touche pas, ne la regarde pas trop longtemps non plus… voilà, c’est bien."
+  },
+  {
+   "id": "ville_mirabelle_act_02",
+   "who": "Mirabelle Sablon",
+   "role": "Marchande de curiosités",
+   "when": "Pendant son activité",
+   "text": "Chaque objet de mon étal a une histoire. Parfois même deux. Parfois ce sont les mêmes, racontées différemment."
+  },
+  {
+   "id": "ville_mirabelle_act_03",
+   "who": "Mirabelle Sablon",
+   "role": "Marchande de curiosités",
+   "when": "Pendant son activité",
+   "text": "Je range, je range, mais mes babioles se déplacent la nuit. Hier, la lanterne était de l’autre côté."
+  },
+  {
+   "id": "ville_mirabelle_ask_01",
+   "who": "Mirabelle Sablon",
+   "role": "Marchande de curiosités",
+   "when": "Demande du jour",
+   "text": "Huit coquillages. Pour des bijoux. C’est tendance, en ce moment, la plage."
+  },
+  {
+   "id": "ville_mirabelle_ask_02",
+   "who": "Mirabelle Sablon",
+   "role": "Marchande de curiosités",
+   "when": "Demande du jour",
+   "text": "Deux cristaux lunaires, les plus beaux. Pour ma vitrine, évidemment."
+  },
+  {
+   "id": "ville_mirabelle_ask_03",
+   "who": "Mirabelle Sablon",
+   "role": "Marchande de curiosités",
+   "when": "Demande du jour",
+   "text": "Trois bleuets. Parce que le bleu va avec tout, et que j’en ai plus."
+  },
+  {
+   "id": "ville_mirabelle_ask_04",
+   "who": "Mirabelle Sablon",
+   "role": "Marchande de curiosités",
+   "when": "Demande du jour",
+   "text": "Quatre pommes de pin. Une fois dorées, ça fait des décorations de fête magnifiques."
+  },
+  {
+   "id": "ville_mirabelle_thx_01",
+   "who": "Mirabelle Sablon",
+   "role": "Marchande de curiosités",
+   "when": "Remerciement",
+   "text": "Magnifique ! Tu as très bon goût. Voilà pour toi, avec toute mon affection."
+  },
+  {
+   "id": "ville_mirabelle_thx_02",
+   "who": "Mirabelle Sablon",
+   "role": "Marchande de curiosités",
+   "when": "Remerciement",
+   "text": "Oh, c’est ravissant ! Tiens, un petit quelque chose. Allez, ne dis pas non."
+  },
+  {
+   "id": "ville_mirabelle_thx_03",
+   "who": "Mirabelle Sablon",
+   "role": "Marchande de curiosités",
+   "when": "Remerciement",
+   "text": "Parfait, parfait, parfait ! Je savais que tu m’apporterais ce qu’il fallait."
+  },
+  {
+   "id": "ville_mirabelle_again_01",
+   "who": "Mirabelle Sablon",
+   "role": "Marchande de curiosités",
+   "when": "Déjà fait aujourd’hui",
+   "text": "Ma belle, mon beau, c’est déjà fait. Mais passe voir l’étalage, il scintille !"
+  },
+  {
+   "id": "ville_mirabelle_again_02",
+   "who": "Mirabelle Sablon",
+   "role": "Marchande de curiosités",
+   "when": "Déjà fait aujourd’hui",
+   "text": "On s’est déjà tout dit aujourd’hui. Reviens demain, je me serai refait une beauté."
+  },
+  {
+   "id": "ville_mirabelle_buy_01",
+   "who": "Mirabelle Sablon",
+   "role": "Marchande de curiosités",
+   "when": "Après un échange",
+   "text": "Un très bon choix ! Ça ira à merveille chez toi."
+  },
+  {
+   "id": "ville_mirabelle_buy_02",
+   "who": "Mirabelle Sablon",
+   "role": "Marchande de curiosités",
+   "when": "Après un échange",
+   "text": "Je te fais un prix d’ami. Si, si, d’ami."
+  },
+  {
+   "id": "ville_mirabelle_buy_03",
+   "who": "Mirabelle Sablon",
+   "role": "Marchande de curiosités",
+   "when": "Après un échange",
+   "text": "Ne le montre pas à tout le monde, ça ferait des jaloux."
+  },
+  {
+   "id": "ville_mirabelle_bark_01",
+   "who": "Mirabelle Sablon",
+   "role": "Marchande de curiosités",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Des merveilles, rien que des merveilles !"
+  },
+  {
+   "id": "ville_mirabelle_bark_02",
+   "who": "Mirabelle Sablon",
+   "role": "Marchande de curiosités",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Chéri, ne touche pas, c’est fragile. Et cher."
+  },
+  {
+   "id": "ville_mirabelle_bark_03",
+   "who": "Mirabelle Sablon",
+   "role": "Marchande de curiosités",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Un peu de poussière, un peu de mystère."
+  },
+  {
+   "id": "ville_mirabelle_bark_04",
+   "who": "Mirabelle Sablon",
+   "role": "Marchande de curiosités",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Ça brille, ça brille… Qui veut briller ?"
+  },
+  {
+   "id": "ville_fulgence_hi_01",
+   "who": "Fulgence Rostand",
+   "role": "Conteur",
+   "when": "Salutation",
+   "text": "Approche, approche, voyageur. Tu veux une histoire ? Une vraie, avec des monstres et tout."
+  },
+  {
+   "id": "ville_fulgence_hi_02",
+   "who": "Fulgence Rostand",
+   "role": "Conteur",
+   "when": "Salutation",
+   "text": "On raconte qu’il y avait une petite fille, un jour, qui a fait pousser une île. Tu connais la suite ? Moi non plus. Je l’invente."
+  },
+  {
+   "id": "ville_fulgence_hi_03",
+   "who": "Fulgence Rostand",
+   "role": "Conteur",
+   "when": "Salutation",
+   "text": "Il y a des îles qui dérivent, d’autres qui restent. Moi, je suis resté. C’est ma façon d’être courageux."
+  },
+  {
+   "id": "ville_fulgence_hi_04",
+   "who": "Fulgence Rostand",
+   "role": "Conteur",
+   "when": "Salutation",
+   "text": "Je connais mille histoires. Neuf cents sont vraies. Les cent autres, je te laisse deviner lesquelles."
+  },
+  {
+   "id": "ville_fulgence_hi_05",
+   "who": "Fulgence Rostand",
+   "role": "Conteur",
+   "when": "Salutation",
+   "text": "Un feu, une histoire, et personne qui parle trop. Voilà tout ce qu’il faut."
+  },
+  {
+   "id": "ville_fulgence_act_01",
+   "who": "Fulgence Rostand",
+   "role": "Conteur",
+   "when": "Pendant son activité",
+   "text": "Hmm, hmm… oui, c’est ça, le dragon arrive à la fin du deuxième acte, pas du premier. Je corrige mon histoire."
+  },
+  {
+   "id": "ville_fulgence_act_02",
+   "who": "Fulgence Rostand",
+   "role": "Conteur",
+   "when": "Pendant son activité",
+   "text": "Assieds-toi, voyageur. Quand je suis assis, c’est que je prépare une légende. Quand je suis debout, que je la raconte."
+  },
+  {
+   "id": "ville_fulgence_act_03",
+   "who": "Fulgence Rostand",
+   "role": "Conteur",
+   "when": "Pendant son activité",
+   "text": "Il faut toujours un peu de vérité dans un mensonge. Et un peu de mensonge dans la vérité. Sinon c’est ennuyeux."
+  },
+  {
+   "id": "ville_fulgence_ask_01",
+   "who": "Fulgence Rostand",
+   "role": "Conteur",
+   "when": "Demande du jour",
+   "text": "Deux torches pour mes soirées. On lit mal une légende dans le noir."
+  },
+  {
+   "id": "ville_fulgence_ask_02",
+   "who": "Fulgence Rostand",
+   "role": "Conteur",
+   "when": "Demande du jour",
+   "text": "Quatre baies. La voix, ça se soigne, et j’ai la gorge sèche."
+  },
+  {
+   "id": "ville_fulgence_ask_03",
+   "who": "Fulgence Rostand",
+   "role": "Conteur",
+   "when": "Demande du jour",
+   "text": "Cinq bâtons pour le feu. Les histoires, ça réchauffe, mais le feu, c’est mieux."
+  },
+  {
+   "id": "ville_fulgence_ask_04",
+   "who": "Fulgence Rostand",
+   "role": "Conteur",
+   "when": "Demande du jour",
+   "text": "Quatre coquillages. Les enfants adorent les écouter, ça les calme."
+  },
+  {
+   "id": "ville_fulgence_thx_01",
+   "who": "Fulgence Rostand",
+   "role": "Conteur",
+   "when": "Remerciement",
+   "text": "Merveilleux ! Voilà de quoi faire durer la soirée. Merci, voyageur."
+  },
+  {
+   "id": "ville_fulgence_thx_02",
+   "who": "Fulgence Rostand",
+   "role": "Conteur",
+   "when": "Remerciement",
+   "text": "Ah, tu es un bon public. Prends ça, un conteur sait remercier."
+  },
+  {
+   "id": "ville_fulgence_thx_03",
+   "who": "Fulgence Rostand",
+   "role": "Conteur",
+   "when": "Remerciement",
+   "text": "Tu mérites bien un chapitre à ton nom. Tiens, en attendant."
+  },
+  {
+   "id": "ville_fulgence_again_01",
+   "who": "Fulgence Rostand",
+   "role": "Conteur",
+   "when": "Déjà fait aujourd’hui",
+   "text": "Merci pour tout à l’heure. J’en ai encore une, mais elle est longue. Reviens demain."
+  },
+  {
+   "id": "ville_fulgence_again_02",
+   "who": "Fulgence Rostand",
+   "role": "Conteur",
+   "when": "Déjà fait aujourd’hui",
+   "text": "Déjà tout apporté ? Tu es efficace. Presque trop pour un conteur."
+  },
+  {
+   "id": "ville_fulgence_bark_01",
+   "who": "Fulgence Rostand",
+   "role": "Conteur",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Il était une fois… non, pas encore."
+  },
+  {
+   "id": "ville_fulgence_bark_02",
+   "who": "Fulgence Rostand",
+   "role": "Conteur",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Une histoire, une ! Qui en veut ?"
+  },
+  {
+   "id": "ville_fulgence_bark_03",
+   "who": "Fulgence Rostand",
+   "role": "Conteur",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Un jour, un homme a perdu sa boussole. C’est elle qui l’a retrouvé."
+  },
+  {
+   "id": "ville_fulgence_bark_04",
+   "who": "Fulgence Rostand",
+   "role": "Conteur",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Et le monde, ce soir-là, avait le goût de tarte."
+  },
+  {
+   "id": "ville_mara_hi_01",
+   "who": "Mara Voss",
+   "role": "Forgeronne du Hall",
+   "when": "Salutation",
+   "text": "Brunhild m’a prêté son enclume le temps que je me refasse la main. Elle dit que je tape trop fort. Elle a peut-être raison."
+  },
+  {
+   "id": "ville_mara_hi_02",
+   "who": "Mara Voss",
+   "role": "Forgeronne du Hall",
+   "when": "Salutation",
+   "text": "Ça sent le charbon, ici. J’avais oublié que j’aimais ça."
+  },
+  {
+   "id": "ville_mara_hi_03",
+   "who": "Mara Voss",
+   "role": "Forgeronne du Hall",
+   "when": "Salutation",
+   "text": "Direction : où on veut. Je l’ai dit à voix haute, tu sais. Ça m’a fait drôle."
+  },
+  {
+   "id": "ville_mara_hi_04",
+   "who": "Mara Voss",
+   "role": "Forgeronne du Hall",
+   "when": "Salutation",
+   "text": "On m’a donné une maison avec un toit qui fuit. C’est la plus belle que j’aie jamais eue."
+  },
+  {
+   "id": "ville_mara_hi_05",
+   "who": "Mara Voss",
+   "role": "Forgeronne du Hall",
+   "when": "Salutation",
+   "text": "Des conseils pour forger ? J’en ai qu’un. Ce qu’on met en premier, c’est ce qui reste."
+  },
+  {
+   "id": "ville_mara_act_01",
+   "who": "Mara Voss",
+   "role": "Forgeronne du Hall",
+   "when": "Pendant son activité",
+   "text": "Plus doucement… plus doucement… ah, ça dévie encore. Brunhild a raison, je tape comme un orage."
+  },
+  {
+   "id": "ville_mara_act_02",
+   "who": "Mara Voss",
+   "role": "Forgeronne du Hall",
+   "when": "Pendant son activité",
+   "text": "Chaque coup, c’est une phrase. Là, je dis « bonjour ». Celui-là, c’est « laisse-moi réfléchir »."
+  },
+  {
+   "id": "ville_mara_act_03",
+   "who": "Mara Voss",
+   "role": "Forgeronne du Hall",
+   "when": "Pendant son activité",
+   "text": "Je refais ma main, un coup après l’autre. Il y a de pires façons de passer une journée."
+  },
+  {
+   "id": "ville_mara_ask_01",
+   "who": "Mara Voss",
+   "role": "Forgeronne du Hall",
+   "when": "Demande du jour",
+   "text": "Il me faut trois lingots de fer. Pas pour une arme, juste pour des charnières."
+  },
+  {
+   "id": "ville_mara_ask_02",
+   "who": "Mara Voss",
+   "role": "Forgeronne du Hall",
+   "when": "Demande du jour",
+   "text": "Mon four a faim. Huit morceaux de charbon, tu veux bien ?"
+  },
+  {
+   "id": "ville_mara_ask_03",
+   "who": "Mara Voss",
+   "role": "Forgeronne du Hall",
+   "when": "Demande du jour",
+   "text": "Quatre lingots de cuivre, s’il te plaît. Je veux faire une cloche, pour le matin."
+  },
+  {
+   "id": "ville_mara_ask_04",
+   "who": "Mara Voss",
+   "role": "Forgeronne du Hall",
+   "when": "Demande du jour",
+   "text": "Douze pierres pour refaire mon foyer. Il est un peu de travers."
+  },
+  {
+   "id": "ville_mara_thx_01",
+   "who": "Mara Voss",
+   "role": "Forgeronne du Hall",
+   "when": "Remerciement",
+   "text": "Ça, c’est de la belle matière. Merci. Je vais en faire quelque chose de bien."
+  },
+  {
+   "id": "ville_mara_thx_02",
+   "who": "Mara Voss",
+   "role": "Forgeronne du Hall",
+   "when": "Remerciement",
+   "text": "T’es sûr ? Bon… alors je te dois une. Tiens."
+  },
+  {
+   "id": "ville_mara_thx_03",
+   "who": "Mara Voss",
+   "role": "Forgeronne du Hall",
+   "when": "Remerciement",
+   "text": "Voilà. Pas de chaînes, cette fois. Juste du travail."
+  },
+  {
+   "id": "ville_mara_again_01",
+   "who": "Mara Voss",
+   "role": "Forgeronne du Hall",
+   "when": "Déjà fait aujourd’hui",
+   "text": "Merci pour tout à l’heure. Là, j’ai plus rien à te demander. Va faire un tour."
+  },
+  {
+   "id": "ville_mara_again_02",
+   "who": "Mara Voss",
+   "role": "Forgeronne du Hall",
+   "when": "Déjà fait aujourd’hui",
+   "text": "Laisse-moi souffler, la forge m’a vidée. On se voit demain."
+  },
+  {
+   "id": "ville_mara_bark_01",
+   "who": "Mara Voss",
+   "role": "Forgeronne du Hall",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Plus lourd, ce marteau. Non… moins lourd. Non."
+  },
+  {
+   "id": "ville_mara_bark_02",
+   "who": "Mara Voss",
+   "role": "Forgeronne du Hall",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Ça sonne comme une cloche, hein ?"
+  },
+  {
+   "id": "ville_mara_bark_03",
+   "who": "Mara Voss",
+   "role": "Forgeronne du Hall",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Je forge des clous. Des clous ! C’est tellement paisible."
+  },
+  {
+   "id": "ville_mara_bark_04",
+   "who": "Mara Voss",
+   "role": "Forgeronne du Hall",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Eli ? Eli, c’est l’heure de manger ?"
+  },
+  {
+   "id": "ville_mara_night_01",
+   "who": "Mara Voss",
+   "role": "Forgeronne du Hall",
+   "when": "Derrière la porte, la nuit",
+   "text": "Hmm… il est quelle heure ? Reviens demain, j’ai les mains en feu."
+  },
+  {
+   "id": "ville_mara_night_02",
+   "who": "Mara Voss",
+   "role": "Forgeronne du Hall",
+   "when": "Derrière la porte, la nuit",
+   "text": "Le four dort, la forgeronne dort. Reviens à l’aube."
+  },
+  {
+   "id": "ville_eli_hi_01",
+   "who": "Eli",
+   "role": "Cuisinier",
+   "when": "Salutation",
+   "text": "Ah, te voilà ! J’ai fait une tarte. Enfin… une page de mon carnet s’est remplie, et j’ai suivi."
+  },
+  {
+   "id": "ville_eli_hi_02",
+   "who": "Eli",
+   "role": "Cuisinier",
+   "when": "Salutation",
+   "text": "Je suis le plus jeune de la maison. Ça veut dire que c’est moi qui lave les assiettes. Mais j’aime bien."
+  },
+  {
+   "id": "ville_eli_hi_03",
+   "who": "Eli",
+   "role": "Cuisinier",
+   "when": "Salutation",
+   "text": "Pétronille m’a appris à saler. Avant, je mettais du sucre partout. Elle dit que c’est « original »."
+  },
+  {
+   "id": "ville_eli_hi_04",
+   "who": "Eli",
+   "role": "Cuisinier",
+   "when": "Salutation",
+   "text": "Naïa me demande de rechanter la chanson. Chaque fois, elle retrouve une note de plus."
+  },
+  {
+   "id": "ville_eli_hi_05",
+   "who": "Eli",
+   "role": "Cuisinier",
+   "when": "Salutation",
+   "text": "Tu as faim ? Dis oui. Dis oui, s’il te plaît, j’ai trop fait."
+  },
+  {
+   "id": "ville_eli_act_01",
+   "who": "Eli",
+   "role": "Cuisinier",
+   "when": "Pendant son activité",
+   "text": "Il manque un truc. Du thym ? Non. Du poivre ? Non. Du beurre. Évidemment, du beurre !"
+  },
+  {
+   "id": "ville_eli_act_02",
+   "who": "Eli",
+   "role": "Cuisinier",
+   "when": "Pendant son activité",
+   "text": "Un instant, je goûte… hmm. Oui. Non. Oui ! Ne me regarde pas comme ça, j’y arrive, à ma façon."
+  },
+  {
+   "id": "ville_eli_act_03",
+   "who": "Eli",
+   "role": "Cuisinier",
+   "when": "Pendant son activité",
+   "text": "Cuisiner, c’est comme écrire : il faut retirer plus qu’on ne rajoute. Je ne retire jamais rien, c’est mon défaut."
+  },
+  {
+   "id": "ville_eli_ask_01",
+   "who": "Eli",
+   "role": "Cuisinier",
+   "when": "Demande du jour",
+   "text": "Dix poignées de baies, ça te dit ? Je veux refaire la tarte du premier jour."
+  },
+  {
+   "id": "ville_eli_ask_02",
+   "who": "Eli",
+   "role": "Cuisinier",
+   "when": "Demande du jour",
+   "text": "Quatre champignons pour un ragoût. Mara dit que le mien est « trop rond en goût ». Je sais pas ce que ça veut dire."
+  },
+  {
+   "id": "ville_eli_ask_03",
+   "who": "Eli",
+   "role": "Cuisinier",
+   "when": "Demande du jour",
+   "text": "Deux morceaux de viande, pour un plat de fête. Y a un anniversaire, mais je dis pas de qui."
+  },
+  {
+   "id": "ville_eli_ask_04",
+   "who": "Eli",
+   "role": "Cuisinier",
+   "when": "Demande du jour",
+   "text": "Trois fleurs jaunes pour décorer la table. Naïa dit que les fleurs, ça se mange pas. Moi je dis qu’on verra."
+  },
+  {
+   "id": "ville_eli_thx_01",
+   "who": "Eli",
+   "role": "Cuisinier",
+   "when": "Remerciement",
+   "text": "Oh, parfait, c’est exactement ça ! Tiens, pour toi. J’espère que tu aimes la cannelle."
+  },
+  {
+   "id": "ville_eli_thx_02",
+   "who": "Eli",
+   "role": "Cuisinier",
+   "when": "Remerciement",
+   "text": "Génial. Mon carnet vient de se remplir tout seul, regarde. Merci !"
+  },
+  {
+   "id": "ville_eli_thx_03",
+   "who": "Eli",
+   "role": "Cuisinier",
+   "when": "Remerciement",
+   "text": "Tu sais quoi ? Ça a le goût de quelque chose. Merci."
+  },
+  {
+   "id": "ville_eli_again_01",
+   "who": "Eli",
+   "role": "Cuisinier",
+   "when": "Déjà fait aujourd’hui",
+   "text": "Merci, ça m’a super aidé ! Je te garde une part pour demain."
+  },
+  {
+   "id": "ville_eli_again_02",
+   "who": "Eli",
+   "role": "Cuisinier",
+   "when": "Déjà fait aujourd’hui",
+   "text": "Ça va, j’ai tout ce qu’il me faut. Repasse plus tard, y aura du gâteau."
+  },
+  {
+   "id": "ville_eli_bark_01",
+   "who": "Eli",
+   "role": "Cuisinier",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Un peu de thym… non, beaucoup de thym."
+  },
+  {
+   "id": "ville_eli_bark_02",
+   "who": "Eli",
+   "role": "Cuisinier",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Il reste de la tarte !"
+  },
+  {
+   "id": "ville_eli_bark_03",
+   "who": "Eli",
+   "role": "Cuisinier",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Mara ? Y a du pain ?"
+  },
+  {
+   "id": "ville_eli_bark_04",
+   "who": "Eli",
+   "role": "Cuisinier",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Chut. Ça mijote."
+  },
+  {
+   "id": "ville_eli_night_01",
+   "who": "Eli",
+   "role": "Cuisinier",
+   "when": "Derrière la porte, la nuit",
+   "text": "Hmm… qui c’est ? Je dors. La pâte aussi, d’ailleurs."
+  },
+  {
+   "id": "ville_eli_night_02",
+   "who": "Eli",
+   "role": "Cuisinier",
+   "when": "Derrière la porte, la nuit",
+   "text": "Reviens demain, j’ai les yeux qui se ferment tout seuls."
+  },
+  {
+   "id": "ville_celestin_hi_01",
+   "who": "Célestin Roche",
+   "role": "Ancien marin",
+   "when": "Salutation",
+   "text": "Gaspard m’héberge. Je lui raconte des histoires de mer. Je sais pas si elles sont vraies, mais il rit au bon moment."
+  },
+  {
+   "id": "ville_celestin_hi_02",
+   "who": "Célestin Roche",
+   "role": "Ancien marin",
+   "when": "Salutation",
+   "text": "Cette boussole montre le nord, maintenant. Ça me rend presque triste. Je m’étais habitué à ce qu’elle soit perdue."
+  },
+  {
+   "id": "ville_celestin_hi_03",
+   "who": "Célestin Roche",
+   "role": "Ancien marin",
+   "when": "Salutation",
+   "text": "Je sais toujours pas qui je suis. Mais ici, personne me le demande. C’est reposant."
+  },
+  {
+   "id": "ville_celestin_hi_04",
+   "who": "Célestin Roche",
+   "role": "Ancien marin",
+   "when": "Salutation",
+   "text": "Un vieux comme moi, ça aime regarder l’eau. Y a toujours quelque chose derrière l’horizon, tu sais."
+  },
+  {
+   "id": "ville_celestin_hi_05",
+   "who": "Célestin Roche",
+   "role": "Ancien marin",
+   "when": "Salutation",
+   "text": "Tu m’as l’air d’avoir des gens qui t’attendent, petit. Va les voir."
+  },
+  {
+   "id": "ville_celestin_act_01",
+   "who": "Célestin Roche",
+   "role": "Ancien marin",
+   "when": "Pendant son activité",
+   "text": "Une ligne, un hameçon, et trente ans de mer dans le dos. Gaspard dit que j’ai la main. Je dis que j’ai l’habitude."
+  },
+  {
+   "id": "ville_celestin_act_02",
+   "who": "Célestin Roche",
+   "role": "Ancien marin",
+   "when": "Pendant son activité",
+   "text": "Le port d’ici, c’est une flaque comparé à ce que j’ai vu. Mais c’est une jolie flaque."
+  },
+  {
+   "id": "ville_celestin_act_03",
+   "who": "Célestin Roche",
+   "role": "Ancien marin",
+   "when": "Pendant son activité",
+   "text": "Je guette l’eau par réflexe. Le jour où elle me surprendra encore, je saurai que je suis vraiment rentré."
+  },
+  {
+   "id": "ville_celestin_ask_01",
+   "who": "Célestin Roche",
+   "role": "Ancien marin",
+   "when": "Demande du jour",
+   "text": "Il me faut trois bouts de corde pour amarrer la barque de Gaspard. Les nœuds, je sais encore."
+  },
+  {
+   "id": "ville_celestin_ask_02",
+   "who": "Célestin Roche",
+   "role": "Ancien marin",
+   "when": "Demande du jour",
+   "text": "Huit planches pour réparer le ponton. Il grince, je l’entends d’ici."
+  },
+  {
+   "id": "ville_celestin_ask_03",
+   "who": "Célestin Roche",
+   "role": "Ancien marin",
+   "when": "Demande du jour",
+   "text": "Six coquillages. Je veux les poser sur le rebord de la fenêtre, pour entendre la mer."
+  },
+  {
+   "id": "ville_celestin_ask_04",
+   "who": "Célestin Roche",
+   "role": "Ancien marin",
+   "when": "Demande du jour",
+   "text": "Dix fibres pour retisser un filet. Gaspard dit que c’est son travail. Je dis que c’est un travail à deux."
+  },
+  {
+   "id": "ville_celestin_thx_01",
+   "who": "Célestin Roche",
+   "role": "Ancien marin",
+   "when": "Remerciement",
+   "text": "Voilà qui fait plaisir à un vieux marin. Merci, petit."
+  },
+  {
+   "id": "ville_celestin_thx_02",
+   "who": "Célestin Roche",
+   "role": "Ancien marin",
+   "when": "Remerciement",
+   "text": "Ah ! Ça, ça tient la route. Prends ça, c’est pour toi."
+  },
+  {
+   "id": "ville_celestin_thx_03",
+   "who": "Célestin Roche",
+   "role": "Ancien marin",
+   "when": "Remerciement",
+   "text": "C’est drôle, mes mains savent encore faire des nœuds. Elles, elles se souviennent."
+  },
+  {
+   "id": "ville_celestin_again_01",
+   "who": "Célestin Roche",
+   "role": "Ancien marin",
+   "when": "Déjà fait aujourd’hui",
+   "text": "On s’est déjà parlé tantôt, non ? Je radote, pardon. Reviens demain."
+  },
+  {
+   "id": "ville_celestin_again_02",
+   "who": "Célestin Roche",
+   "role": "Ancien marin",
+   "when": "Déjà fait aujourd’hui",
+   "text": "Merci, merci. Là, laisse-moi regarder les bateaux."
+  },
+  {
+   "id": "ville_celestin_bark_01",
+   "who": "Célestin Roche",
+   "role": "Ancien marin",
+   "when": "Phrase spontanée (bulle)",
+   "text": "L’aiguille a l’air contente aujourd’hui."
+  },
+  {
+   "id": "ville_celestin_bark_02",
+   "who": "Célestin Roche",
+   "role": "Ancien marin",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Gaspard, ton filet est à l’envers. … Non, c’est moi."
+  },
+  {
+   "id": "ville_celestin_bark_03",
+   "who": "Célestin Roche",
+   "role": "Ancien marin",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Ça sent la marée. Enfin, je crois."
+  },
+  {
+   "id": "ville_celestin_bark_04",
+   "who": "Célestin Roche",
+   "role": "Ancien marin",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Quelqu’un m’a laissé une tarte. Je crois que je l’ai mangée."
+  },
+  {
+   "id": "ville_celestin_night_01",
+   "who": "Célestin Roche",
+   "role": "Ancien marin",
+   "when": "Derrière la porte, la nuit",
+   "text": "Qui frappe ? Les vieux dorment tôt. Reviens à l’aube."
+  },
+  {
+   "id": "ville_celestin_night_02",
+   "who": "Célestin Roche",
+   "role": "Ancien marin",
+   "when": "Derrière la porte, la nuit",
+   "text": "Chut… on dort, ici. Même la boussole."
+  },
+  {
+   "id": "ville_naia_hi_01",
+   "who": "Naïa Sorel",
+   "role": "Astronome",
+   "when": "Salutation",
+   "text": "J’ai écrit ton prénom sur mon bras. Tu m’excuses ? J’aime pas oublier les gens qui sont gentils."
+  },
+  {
+   "id": "ville_naia_hi_02",
+   "who": "Naïa Sorel",
+   "role": "Astronome",
+   "when": "Salutation",
+   "text": "La nuit, j’observe. Le jour, je dors. Les habitants ont fini par arrêter de me réveiller."
+  },
+  {
+   "id": "ville_naia_hi_03",
+   "who": "Naïa Sorel",
+   "role": "Astronome",
+   "when": "Salutation",
+   "text": "Y a des étoiles qui bougent, ici. Pas des planètes. Je sais pas encore ce que c’est."
+  },
+  {
+   "id": "ville_naia_hi_04",
+   "who": "Naïa Sorel",
+   "role": "Astronome",
+   "when": "Salutation",
+   "text": "Eli me chante la chanson chaque soir. Je crois que ça marche : je m’en souviens un peu plus."
+  },
+  {
+   "id": "ville_naia_hi_05",
+   "who": "Naïa Sorel",
+   "role": "Astronome",
+   "when": "Salutation",
+   "text": "Clémence m’a prêté trois livres sur le ciel. Je les ai déjà lus. Je crois. C’est pas facile à dire."
+  },
+  {
+   "id": "ville_naia_act_01",
+   "who": "Naïa Sorel",
+   "role": "Astronome",
+   "when": "Pendant son activité",
+   "text": "Chut… tu entends ? Non ? Les étoiles bruissent quand il fait grand jour, mais très bas. Il faut tendre l’oreille."
+  },
+  {
+   "id": "ville_naia_act_02",
+   "who": "Naïa Sorel",
+   "role": "Astronome",
+   "when": "Pendant son activité",
+   "text": "J’ai noté trois nouvelles positions dans mon carnet. Elles se déplacent. Elles me font des blagues."
+  },
+  {
+   "id": "ville_naia_act_03",
+   "who": "Naïa Sorel",
+   "role": "Astronome",
+   "when": "Pendant son activité",
+   "text": "Je lis une carte du ciel, à l’envers peut-être. Ça marche aussi à l’envers, c’est même plus amusant."
+  },
+  {
+   "id": "ville_naia_ask_01",
+   "who": "Naïa Sorel",
+   "role": "Astronome",
+   "when": "Demande du jour",
+   "text": "Deux cristaux, pour mon télescope. Les lentilles qu’on m’a prêtées sont trop rayées."
+  },
+  {
+   "id": "ville_naia_ask_02",
+   "who": "Naïa Sorel",
+   "role": "Astronome",
+   "when": "Demande du jour",
+   "text": "Trois torches pour éclairer mes cartes. Les étoiles, c’est joli, mais je vois plus mon papier."
+  },
+  {
+   "id": "ville_naia_ask_03",
+   "who": "Naïa Sorel",
+   "role": "Astronome",
+   "when": "Demande du jour",
+   "text": "Cinq pétales. Je veux les presser dans mon carnet, pour me rappeler à quoi ressemble une journée."
+  },
+  {
+   "id": "ville_naia_ask_04",
+   "who": "Naïa Sorel",
+   "role": "Astronome",
+   "when": "Demande du jour",
+   "text": "Trois fleurs bleues. Je crois qu’il y en avait dans un jardin que j’aimais. Je veux voir si ça me dit quelque chose."
+  },
+  {
+   "id": "ville_naia_thx_01",
+   "who": "Naïa Sorel",
+   "role": "Astronome",
+   "when": "Remerciement",
+   "text": "Oh, c’est ça ! C’est exactement ça. Je le savais. Merci, tiens."
+  },
+  {
+   "id": "ville_naia_thx_02",
+   "who": "Naïa Sorel",
+   "role": "Astronome",
+   "when": "Remerciement",
+   "text": "Parfait. Je l’écris tout de suite sur mon bras, comme ça je penserai à te remercier."
+  },
+  {
+   "id": "ville_naia_thx_03",
+   "who": "Naïa Sorel",
+   "role": "Astronome",
+   "when": "Remerciement",
+   "text": "Ça va m’aider à y voir plus clair. Littéralement."
+  },
+  {
+   "id": "ville_naia_again_01",
+   "who": "Naïa Sorel",
+   "role": "Astronome",
+   "when": "Déjà fait aujourd’hui",
+   "text": "Merci ! Je te dirais bien de rester, mais j’ai oublié ce que je voulais dire. Reviens demain, ça reviendra."
+  },
+  {
+   "id": "ville_naia_again_02",
+   "who": "Naïa Sorel",
+   "role": "Astronome",
+   "when": "Déjà fait aujourd’hui",
+   "text": "Là, j’ai tout ce qu’il faut. Va regarder les étoiles, ce soir."
+  },
+  {
+   "id": "ville_naia_bark_01",
+   "who": "Naïa Sorel",
+   "role": "Astronome",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Cette étoile-là, elle est nouvelle… non ? Je crois."
+  },
+  {
+   "id": "ville_naia_bark_02",
+   "who": "Naïa Sorel",
+   "role": "Astronome",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Mon télescope est de travers. Ou alors c’est le ciel."
+  },
+  {
+   "id": "ville_naia_bark_03",
+   "who": "Naïa Sorel",
+   "role": "Astronome",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Trois notes… ré, mi… non, attends."
+  },
+  {
+   "id": "ville_naia_bark_04",
+   "who": "Naïa Sorel",
+   "role": "Astronome",
+   "when": "Phrase spontanée (bulle)",
+   "text": "Bonjour ! … On se connaît ?"
+  },
+  {
+   "id": "ville_naia_night_01",
+   "who": "Naïa Sorel",
+   "role": "Astronome",
+   "when": "Derrière la porte, la nuit",
+   "text": "Hmm… oui ? Non, je dors, je crois. Reviens quand il fera jour."
+  },
+  {
+   "id": "ville_naia_night_02",
+   "who": "Naïa Sorel",
+   "role": "Astronome",
+   "when": "Derrière la porte, la nuit",
+   "text": "Chut. Je rêve d’un truc, je veux pas le perdre."
+  }
+ ]
+}
